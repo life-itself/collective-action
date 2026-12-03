@@ -295,6 +295,8 @@ One more trick of the village. Small groups nest inside bigger ones: households 
 
 Nicky Case, [The Evolution of Trust](https://ncase.me/trust/) (2017, about 30 minutes, CC0). The section on mistakes shows tit-for-tat feuding and the forgiving player winning.
 
+Paradigm, [Pace](https://www.paradigm.xyz/research/pace/) (2026, a few minutes a game). You run an AI lab and choose when to speed up or slow down near a moving safety frontier. It is built on two papers by Drew Fudenberg and Andrew Koh, which find that racing is likelier when rivals can't see each other's progress or doubt each other's rationality: the seeing tool from section 6. See [[Pace (game)]].
+
 Image credits: [assets/SOURCES.md](assets/SOURCES.md).
 
 [^truce]: Ashworth, *Trench Warfare 1914–1918: The Live and Let Live System* (1980); Axelrod, *The Evolution of Cooperation* (1984), ch. 4. Not the Christmas truce of 1914, a single, famous, short episode. The live-and-let-live system ran through 1915–16 on quiet sectors; it was much less common in big offensives.
