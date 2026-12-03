@@ -16,7 +16,8 @@
     "raw/**",
     "docs/**",
     ".beads/**",
-    "NEXT.md"
+    "NEXT.md",
+    "projects/**"
   ],
   "social": [
     {
