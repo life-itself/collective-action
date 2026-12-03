@@ -29,3 +29,4 @@ How the games fit together as a typology: [[Patterns of collective action]].
 - [[Defection is not a deficiency]]
 - [[Collective action problem]] and [[Collective action opportunity]]
 - [[Moloch]], [[Multipolar trap]], [[Race to the bottom]] — the same structure under other names
+- [[Pace (game)]] — a playable AI race, built on [[Fudenberg and Koh on racing to ruin]] and [[Fudenberg and Koh on cooperating against catastrophe]]

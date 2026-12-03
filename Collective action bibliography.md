@@ -73,4 +73,6 @@ These are linked from [[Cooperation at scale]] and [[Cultural evolution]]; none 
 
 - Bauer, Michal, Christopher Blattman, Julie Chytilová, Joseph Henrich, Edward Miguel, and Tamar Mitts. 2016. "Can War Foster Cooperation?" *Journal of Economic Perspectives* 30(3): 249–274. See [[Bauer et al on war and cooperation]].
 - Curtin, Cameron M., Narcedalia Vásquez Martinez, Yunitza Vásquez Vásquez, and Joseph Henrich. "Zapotec cooperative institutions: Exploring the psychological and social mechanisms." Forthcoming. See [[Curtin et al on Zapotec cooperative institutions]].
+- Fudenberg, Drew, and Andrew Koh. 2026. "Racing to Ruin." arXiv:2607.27638. See [[Fudenberg and Koh on racing to ruin]]. Read in part: abstract, introduction and §3–4.
+- Fudenberg, Drew, and Andrew Koh. 2026. "Cooperating against Catastrophe." arXiv:2609.28291. See [[Fudenberg and Koh on cooperating against catastrophe]]. Read in part: abstract, introduction and §2–3.2. Both are the basis of [[Pace (game)]].
 - Kemp, Luke. 2025. *Goliath's Curse.* See [[Kemp on conflict and in-group cooperation]], [[Kemp and the rise of the state as collective action failure]].
