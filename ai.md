@@ -1,5 +1,5 @@
 ---
-title: "It's not madness. It's a trap."
+title: "The AI race: it's not madness, it's a trap"
 description: "Why the people building AI keep racing even as they warn it could go badly wrong, and what could work: the AI race as a collective action problem."
 image: /assets/og-ai.png
 layout: plain
