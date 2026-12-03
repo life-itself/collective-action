@@ -91,12 +91,9 @@ Not evaluated; from Claude's first reply on 2026-11-30, before the SCQ.
 
 ## Next
 
-- Mockup of the climate page and root page: [mockup.html](2601-collective-action-explainer/mockup.html), published privately at https://claude.ai/artifact/FYj6jSixsgwVC3iCRpHv2N. Rufus approved the overall direction, colours and fonts (2026-12-03). The three kinds of trap are left out on purpose (Rufus, 2026-11-30).
-- Domain live (2026-12-03): collectiveaction.fyi registered on Cloudflare and set as the Flowershow site's custom domain (apex CNAME to Vercel, flattened); old subdomain 301-redirects with path and query kept. Still to do: home-page choice (explainer at root vs wiki home) and the `Go deeper` links in `why.html` / `climate.html`.
-- Before building: check the figures flagged `[check]` in the mockup and link every source.
-- Brief: [brief.md](2601-collective-action-explainer/brief.md) (v2, 2026-11-30). The criteria marked (guess) still need Rufus's check.
-
-Moved from life-itself/content `projects/2652-collective-action-explainer.md` on 2026-11-30 (Rufus): the build and source material live in this repo.
+- Live (2026-12-03) at collectiveaction.fyi: home page (`README.md`, planned in [home-page-plan.md](2601-collective-action-explainer/home-page-plan.md)), `/climate`, `/ai`; wiki intro at `/wiki`; `/why` is a "moved" note; site type and nav updated; custom preview cards. Phone width checked, no overflow.
+- Open: arms races page; headline and foot credit choices still Rufus's to confirm; LTP not run and not needed unless the pages stall.
+- Mockup and brief kept for the record: [mockup.html](2601-collective-action-explainer/mockup.html), [brief.md](2601-collective-action-explainer/brief.md). Domain: collectiveaction.fyi on Cloudflare, old subdomain 301-redirects.
 
 ## Appendix
 
