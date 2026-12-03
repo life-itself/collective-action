@@ -1,6 +1,7 @@
 ---
 title: "It's not stupidity. It's a trap."
 description: "Why climate deals keep failing, whoever is in charge, and what could work: climate as a collective action problem."
+image: /assets/og-climate.png
 layout: plain
 showToc: false
 showEditLink: false
