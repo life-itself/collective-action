@@ -272,3 +272,5 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .xp .sources{font-size:.85rem;color:var(--xp-muted);padding-left:1.1rem;display:grid;gap:.2rem}
 .xp .flag{font-family:var(--xp-mono);font-size:.68rem;color:var(--xp-warm);letter-spacing:.03em}
 .xp{padding-bottom:2rem}
+.xp .tldr ol{list-style:decimal}
+.xp .sources{list-style:disc}
