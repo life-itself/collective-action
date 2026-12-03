@@ -62,7 +62,7 @@ showEditLink: false
 </div></section>
 <section><div class="wrap">
 <h2 class="sec">Why climate is the hardest kind we've tried</h2>
-<p>Five questions tell you how hard a trap like this is to escape. Climate does badly on almost all of them.</p>
+<p><a href="/course/6-planetary-leap#2-the-five-questions-on-the-planet">Five questions</a> tell you how hard a trap like this is to escape. Climate does badly on almost all of them.</p>
 <dl class="qs">
 <div class="q"><dt>How many have to cooperate?</dt><dd>About two hundred governments at the table. Eight billion people behind them.</dd><span class="v bad">hard</span></div>
 <div class="q"><dt>Will we meet again?</dt><dd>Yes, every year. Repeat meetings help build trust.</dd><span class="v ok">helps</span></div>
@@ -81,7 +81,7 @@ showEditLink: false
 </div></section>
 <section><div class="wrap">
 <h2 class="sec">We've escaped one before: the ozone hole</h2>
-<p>In 1987 the world agreed to phase out the chemicals eating the ozone layer. It worked. Ten years later Kyoto didn't. The difference is the whole lesson.</p>
+<p>In 1987 the world agreed to phase out the chemicals eating the ozone layer. It worked. Ten years later Kyoto didn't. The difference is <a href="/course/5-modernitys-try#5-montreal-and-kyoto">the whole lesson</a>.</p>
 <div class="cmp-scroll"><table class="cmp">
 <thead><tr><th></th><th class="c">Ozone · Montreal 1987</th><th class="w">Climate · Kyoto 1997</th></tr></thead>
 <tbody>
@@ -97,7 +97,7 @@ showEditLink: false
 <section><div class="wrap">
 <h2 class="sec">What could work</h2>
 <ul class="ways">
-<li><h3>Clubs with a border</h3><p>Countries that cut emissions together, and charge a fee on imports from countries that don't. That gives the deal a stick. The EU's carbon border tax starts charging in 2026. The economist William Nordhaus calls these climate clubs.</p></li>
+<li><h3>Clubs with a border</h3><p>Countries that cut emissions together, and charge a fee on imports from countries that don't. That gives the deal a stick. The EU's carbon border tax starts charging in 2026. The economist William Nordhaus calls these <a href="/course/6-planetary-leap#climate-clubs-in-depth">climate clubs</a>.</p></li>
 <li><h3>Make cooperating cheap</h3><p>Keep pushing down the cost of clean energy, so that doing the right thing is also the cheap thing.</p></li>
 <li><h3>Go first, where others are waiting</h3><p>Some players hold back only because nobody else has moved. A visible first mover changes their sums.</p></li>
 </ul>
@@ -114,8 +114,8 @@ showEditLink: false
 <p>Hard is not the same as hopeless. Humans have escaped traps like this before, at smaller scales. This one needs a breakthrough. Knowing what kind of problem it is comes first.</p>
 </div></section>
 <footer class="foot"><div class="wrap">
-<p class="aka">you may know it as: tragedy of the commons · free-rider problem · prisoner's dilemma · Moloch</p>
-<a class="cta" href="https://collective-action.seedsofrenaissance.org/course">Go deeper: the free course →</a>
+<p class="aka"><a href="/Names%20of%20collective%20action%20problems">you may know it as</a>: tragedy of the commons · free-rider problem · <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a> · Moloch</p>
+<a class="cta" href="/course">Go deeper: the free course →</a>
 <p class="note">Sources</p>
 <ul class="sources">
 <li>Daily temperature streak: <a href="https://climate.copernicus.eu/">Copernicus Climate Change Service, ERA5</a> (Nov 2026 values preliminary)</li>

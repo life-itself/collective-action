@@ -52,14 +52,14 @@ showEditLink: false
 <h2 class="sec">Where it matters now</h2>
 <div class="issues">
 <a class="issue" href="/climate"><span class="tag">read →</span><h3>Climate</h3><p>Why every deal falls short, and what could work.</p></a>
-<div class="issue off"><span class="tag">soon</span><h3>The AI race</h3><p>Everyone says slow down. Nobody can afford to go first.</p></div>
+<a class="issue" href="/ai"><span class="tag">read →</span><h3>The AI race</h3><p>Everyone says slow down. Nobody can afford to go first.</p></a>
 <div class="issue off"><span class="tag">soon</span><h3>Arms races</h3><p>Each side arms because the other might.</p></div>
 </div>
 <p>Hard is not the same as hopeless. Every escape above looked impossible until it happened.</p>
 </div></section>
 <footer class="foot"><div class="wrap">
-<p class="aka">you may know it as: tragedy of the commons · free-rider problem · prisoner's dilemma · coordination failure · Moloch</p>
-<a class="cta" href="https://collective-action.seedsofrenaissance.org/course">Go deeper: the free course →</a>
+<p class="aka"><a href="/Names%20of%20collective%20action%20problems">you may know it as</a>: tragedy of the commons · free-rider problem · <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a> · coordination failure · Moloch</p>
+<a class="cta" href="/course">Go deeper: the free course →</a>
 <p class="note">From Life Itself's collective action wiki and course.</p>
 </div></footer>
 </div>
