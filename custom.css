@@ -1,17 +1,19 @@
-/* Research site house style v0, pilot (life-itself/design: incubator/research-site-style/, project 2640).
+/* Type changed 2026-12-03 (Rufus, project 2601) to match the explainer pages: Archivo for headings and UI, Source Serif 4 for prose, IBM Plex Mono for code.
+   Was: Research site house style v0, pilot (life-itself/design: incubator/research-site-style/, project 2640).
    From the Claude Markdown previewer: one sans (Inter) at 16px on a 1.6 line, a 36em column, headings in the
    same face with the hierarchy carried by space, warm greys with every border and fill a tint of the ink, one
    accent. Titles in the same face, as the viewer and Anthropic's research pages do. js/house.js (loaded
    through config.json "head") adds footnote cards and a contents rail, which replaces the contents panel. */
 
-@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..650&family=JetBrains+Mono:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..650;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap");
 
 :root {
-  --body: 16px;
+  --body: 17px;
   --leading: 1.6;
   --measure: 36em;
-  --sans: "Inter", system-ui, sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --sans: "Archivo", system-ui, sans-serif;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
   --ink: #0b0b0b;
   --ink-2: #52514e;
   --ink-3: #898781;
@@ -24,14 +26,14 @@
   --tick: hsl(0 0% 4% / 25%);
   --paper: #fff;
 
-  --font-body: var(--sans);
+  --font-body: var(--serif);
   --font-heading: var(--sans);
 }
 
-body { font-family: var(--sans); color: var(--ink); background: var(--paper); font-optical-sizing: auto; }
+body { font-family: var(--serif); color: var(--ink); background: var(--paper); font-optical-sizing: auto; }
 
 /* Frame: quieter navbar and footer in the same face. */
-.site-navbar-site-name { font-family: var(--sans); font-weight: 600; letter-spacing: -0.01em; }
+.site-navbar-site-name { font-family: var(--sans); font-weight: 800; font-stretch: 80%; letter-spacing: -0.01em; }
 .site-footer { font-family: var(--sans); }
 
 /* Contents: the rail from js/house.js replaces the right-hand panel, so drop its grid column and centre the text. */
@@ -44,19 +46,19 @@ body { font-family: var(--sans); color: var(--ink); background: var(--paper); fo
 
 /* Page header. */
 .page-header { max-width: var(--measure); }
-.page-header-title { font-family: var(--sans) !important; font-weight: 600 !important; font-size: clamp(30px, 4vw, 40px) !important; line-height: 1.15 !important; letter-spacing: -0.022em !important; color: var(--ink); text-wrap: balance; }
-.page-header-description { font-family: var(--sans); font-size: 1.15rem; line-height: 1.45; color: var(--ink-2); text-wrap: balance; }
+.page-header-title { font-family: var(--sans) !important; font-weight: 800 !important; font-stretch: 78%; font-size: clamp(30px, 4vw, 40px) !important; line-height: 1.15 !important; letter-spacing: -0.022em !important; color: var(--ink); text-wrap: balance; }
+.page-header-description { font-family: var(--serif); font-size: 1.15rem; line-height: 1.45; color: var(--ink-2); text-wrap: balance; }
 
 /* ── Prose ─────────────────────────────────────────────────── */
 .page-body { max-width: var(--measure); }
-.rendered-mdx:not(.is-plain) { font-family: var(--sans) !important; font-size: var(--body) !important; line-height: var(--leading) !important; color: var(--ink); max-width: var(--measure); overflow-wrap: break-word; }
+.rendered-mdx:not(.is-plain) { font-family: var(--serif) !important; font-size: var(--body) !important; line-height: var(--leading) !important; color: var(--ink); max-width: var(--measure); overflow-wrap: break-word; }
 .rendered-mdx:not(.is-plain) :is(p, li, blockquote) { font-size: inherit; line-height: inherit; text-wrap: pretty; }
 .rendered-mdx:not(.is-plain) > * { margin-block: 0; }
 .rendered-mdx:not(.is-plain) > * + * { margin-block-start: 1em; }
 .rendered-mdx:not(.is-plain) :is(h1, h2, h3, h4) { font-family: var(--sans); color: var(--ink); letter-spacing: -0.01em; text-wrap: balance; }
-.rendered-mdx:not(.is-plain) h2 { font-size: 1.6em; line-height: 1.2; font-weight: 460; }
-.rendered-mdx:not(.is-plain) h3 { font-size: 1.25em; line-height: 1.3; font-weight: 540; }
-.rendered-mdx:not(.is-plain) h4 { font-size: 1.05em; line-height: 1.3; font-weight: 540; }
+.rendered-mdx:not(.is-plain) h2 { font-size: 1.6em; line-height: 1.15; font-weight: 800; font-stretch: 85%; }
+.rendered-mdx:not(.is-plain) h3 { font-size: 1.25em; line-height: 1.25; font-weight: 750; font-stretch: 90%; }
+.rendered-mdx:not(.is-plain) h4 { font-size: 1.05em; line-height: 1.3; font-weight: 700; font-stretch: 90%; }
 .rendered-mdx:not(.is-plain) * + h2 { margin-block-start: 2.75em; }
 .rendered-mdx:not(.is-plain) * + h3 { margin-block-start: 2em; }
 .rendered-mdx:not(.is-plain) * + h4 { margin-block-start: 1.667em; }
