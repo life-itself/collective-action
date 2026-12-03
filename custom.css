@@ -274,3 +274,5 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .xp{padding-bottom:2rem}
 .xp .tldr ol{list-style:decimal}
 .xp .sources{list-style:disc}
+.xp .q dt a,.xp .ledger h3 a,.xp .ways h3 a{color:inherit}
+.xp .ppm:not(:empty){font-family:var(--xp-mono)}

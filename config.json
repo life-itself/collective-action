@@ -1,6 +1,6 @@
 {
-  "title": "Collective Action and Cooperation Wiki",
-  "description": "A knowledge base on realising opportunities for coordination — and understanding why we fail.",
+  "title": "Collective Action",
+  "description": "Nobody wants a hotter planet or an AI race, and we're getting both. Why sensible choices add up to disasters nobody chose, and how people have got out before.",
   "logo": "/assets/stag.jpg",
   "favicon": "/assets/stag.jpg",
   "showBacklinks": true,
@@ -26,15 +26,23 @@
     }
   ],
   "nav": {
-    "title": "Collective Action and Cooperation",
+    "title": "collectiveaction.fyi",
     "links": [
       {
-        "label": "Home",
-        "href": "/"
+        "name": "Climate",
+        "href": "/climate"
       },
       {
-        "label": "Course",
+        "name": "AI race",
+        "href": "/ai"
+      },
+      {
+        "name": "Course",
         "href": "/course"
+      },
+      {
+        "name": "Wiki",
+        "href": "/wiki"
       }
     ]
   },
