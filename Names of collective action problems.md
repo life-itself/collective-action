@@ -5,7 +5,7 @@ description: A Rosetta Stone for collective action games. Each structure's stand
 
 # Names of collective action problems
 
-The same structure goes by different names in different fields, and the same name is sometimes used for different structures. This table lines them up. The structure is what decides: write out the payoffs and see which game it is ([[Greed and fear]]).
+The same structure goes by different names in different fields, and the same name is sometimes used for different structures. This table lines them up. The structure is what decides: write out the payoffs and see which game it is ([[Greed and fear]]). For the definition of a collective action problem itself, and the payoff conditions behind it, see [[Collective action problem]].
 
 | Standard name | Economics | Biology | Sociology, political science, psychology | Popular | Course name | Gist |
 |---|---|---|---|---|---|---|
