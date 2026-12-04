@@ -89,7 +89,7 @@ showEditLink: false
 </div>
 </div></section>
 <section id="out" class="tint esc-s"><div class="ca-w"><img class="joined" src="/assets/arntz/joined.svg" alt="Twelve men and women standing in a row, holding hands"></div><div class="ca-w ca-row">
-<div class="hd"><div><h2>What could work</h2><p>Each one makes cutting emissions the sensible choice for each country, not just the right one.</p></div></div>
+<div class="hd"><div><h2>What a deal could look like</h2><p>The end point. Each one makes cutting emissions the sensible choice for each country, not just the right one.</p></div></div>
 <div class="bd">
 <div class="moves">
 <div><h3>Clubs with a border</h3><p>Countries that cut emissions together, and charge a fee on imports from countries that don't. That gives the deal a stick. The EU's carbon border tax starts charging in 2026. The economist William Nordhaus calls these <a href="/course/7-planetary-jump#climate-clubs-in-depth">climate clubs</a>.</p></div>
@@ -97,6 +97,13 @@ showEditLink: false
 <div><h3>Go first, where others are waiting</h3><p>Some players hold back only because nobody else has moved. A visible first mover changes their sums.</p></div>
 <div><h3>Make cheating visible</h3><p>Satellites can now spot methane leaks and burning forests from space. A deal works better when nobody has to take anyone's word for it.</p></div>
 </div>
+</div>
+</div></section>
+<section id="route"><div class="ca-w ca-row">
+<div class="hd"><div><h2>How we get there</h2><p>A treaty with teeth is the last step, not the first. Leaders sign when not signing costs them more at home. So the real question is how that support gets built.</p></div></div>
+<div class="bd">
+<ol class="route"><li><h3>A few who care</h3><p>Scientists first, then campaigners. In 2018 one Swedish schoolgirl sat outside her parliament with a handmade sign. A year later millions of people joined climate strikes around the world.</p></li><li><h3>The many, seeing each other</h3><p>In a survey of 130,000 people in 125 countries, about 69% said they'd give 1% of their income every month to fight climate change. Asked what share of others would, they guessed 43%. Most of the world is willing and thinks it's in the minority. What's missing is seeing each other.</p></li><li><h3>Into power</h3><p>Politicians move when a cause starts winning or losing votes. Cheap clean power helps here too: it creates jobs, firms and towns with something to lose if the deals fail, a lobby on the other side.</p></li><li><h3>Then the deal</h3><p>Only then do climate clubs and border taxes become politically possible, and once they exist, they teach the next generation what's normal.</p></li></ol>
+<p>It's the route Britain took to end its slave trade: from twelve people in a room to a law that changed the game for everyone. The story is told in <a href="/course/6-how-change-happens#6-looking-forward-how-does-change-happen">chapter 6 of our course, how change happens</a>.</p>
 </div>
 </div></section>
 <section id="checks"><div class="ca-w ca-row">

@@ -89,7 +89,7 @@ showEditLink: false
 </div>
 </div></section>
 <section id="out" class="tint esc-s"><div class="ca-w"><img class="joined" src="/assets/arntz/joined.svg" alt="Twelve men and women standing in a row, holding hands"></div><div class="ca-w ca-row">
-<div class="hd"><div><h2>What could work</h2><p>Each one makes cutting the sensible choice for each side, not just the right one.</p></div></div>
+<div class="hd"><div><h2>What a deal could look like</h2><p>The end point. Each one makes cutting the sensible choice for each side, not just the right one.</p></div></div>
 <div class="bd">
 <div class="moves">
 <div><h3>Make the old limits stick</h3><p>Washington and Moscow can each stay under New START's numbers as long as the other does, and let the other check. It costs little and keeps the floor from falling out.</p></div>
@@ -97,6 +97,13 @@ showEditLink: false
 <div><h3>Get the inspectors back</h3><p>Every deal that worked rested on seeing the other side. Satellites help. People on the ground help more.</p></div>
 <div><h3>Take the hair trigger off</h3><p>Fewer missiles ready to fire in minutes, and humans, not machines, deciding on launch. In 2024 the US and Chinese presidents agreed on the second. That matters more as <a href="/ai">AI moves into weapons</a>.</p></div>
 </div>
+</div>
+</div></section>
+<section id="route"><div class="ca-w ca-row">
+<div class="hd"><div><h2>How we get there</h2><p>The treaties are the last step, not the first. Every deal on this page was signed by leaders who had come to feel that not signing would cost them more. Here's how that happened.</p></div></div>
+<div class="bd">
+<ol class="route"><li><h3>A few who care</h3><p>In 1954 an American H-bomb test showered fallout on a Japanese fishing boat, the Lucky Dragon. A group of housewives in Tokyo started a petition against testing. In St Louis, scientists collected children's baby teeth and found strontium-90 from the tests building up in them; mothers' groups like Women Strike for Peace carried the finding into the streets.</p></li><li><h3>The many, seeing each other</h3><p>The Japanese petition gathered tens of millions of signatures. Fallout in milk made the danger personal, and people could see how many others felt the same.</p></li><li><h3>Into power</h3><p>Kennedy felt the pressure. The 1963 test ban outlawed exactly the tests that put fallout in the milk. Twenty years later a million people marched in New York for a nuclear freeze, and a TV film about nuclear war, <i>The Day After</i>, reached a hundred million Americans. Reagan wrote that it left him depressed.</p></li><li><h3>Then the deal</h3><p>Within a few years Reagan and Gorbachev were talking about abolishing nuclear weapons, and in 1987 they scrapped a whole class of missiles. Rules finished what the movements started.</p></li></ol>
+<p>The way back from today's lapsing deals is the same road. It's the route told, through the end of Britain's slave trade, in <a href="/course/6-how-change-happens#6-looking-forward-how-does-change-happen">chapter 6 of our course, how change happens</a>.</p>
 </div>
 </div></section>
 <section id="checks"><div class="ca-w ca-row">

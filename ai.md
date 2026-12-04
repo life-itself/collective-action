@@ -90,7 +90,7 @@ showEditLink: false
 </div>
 </div></section>
 <section id="out" class="tint esc-s"><div class="ca-w"><img class="joined" src="/assets/arntz/joined.svg" alt="Twelve men and women standing in a row, holding hands"></div><div class="ca-w ca-row">
-<div class="hd"><div><h2>What could work</h2><p>Each one makes slowing down the sensible choice for each lab and each country, not just the right one.</p></div></div>
+<div class="hd"><div><h2>What a deal could look like</h2><p>The end point. Each one makes slowing down the sensible choice for each lab and each country, not just the right one.</p></div></div>
 <div class="bd">
 <div class="moves">
 <div><h3>Count the chips</h3><p>Track where advanced chips go and register the giant training runs. If each side can see what the other is building, slowing down stops being a gamble.</p></div>
@@ -98,6 +98,13 @@ showEditLink: false
 <div><h3>A deal between the two that matter</h3><p>In 2024 the US and Chinese presidents agreed that humans, not AI, should decide on using nuclear weapons. It's small. It could also be the first brick of an arms-control deal for AI.</p></div>
 <div><h3>Make care visible</h3><p>Outside testing, audits, and rules that labs show what they have built before they ship it. Then the race can reward care, not just speed.</p></div>
 </div>
+</div>
+</div></section>
+<section id="route"><div class="ca-w ca-row">
+<div class="hd"><div><h2>How we get there</h2><p>A treaty is the last step, not the first. Leaders in Washington and Beijing will sign when not signing costs them more at home. So the real question is how that support gets built.</p></div></div>
+<div class="bd">
+<ol class="route"><li><h3>A few who care</h3><p>Researchers who resigned, insiders who spoke out, the people who signed the 2023 warnings, small groups protesting outside the labs. Their job is the story: this isn't progress, it's a trap, and traps can be escaped.</p></li><li><h3>The many, seeing each other</h3><p>In 2023 polls, most Americans said they'd back a pause on the most powerful AI. The worry is already there. What's missing is people seeing that everyone else shares it. Petitions, open letters, protests and plain conversation are all ways of seeing.</p></li><li><h3>Into power</h3><p>Politicians move when a cause starts winning or losing votes. A smaller group that cares intensely can beat a bigger one that doesn't. And openings come in bursts: a scare, an accident, a startling new model.</p></li><li><h3>Then the deal</h3><p>Only then do counting the chips, outside testing and a US–China deal become possible. Rules finish what culture starts, and then the rules teach the next generation what's normal.</p></li></ol>
+<p>That's how the nuclear race was slowed: a million people marched for a freeze in New York in 1982, five years before Reagan and Gorbachev scrapped a single missile. It's how Britain ended its slave trade, the story told in <a href="/course/6-how-change-happens#6-looking-forward-how-does-change-happen">chapter 6 of our course, how change happens</a>. The deals above are the destination. This is the road.</p>
 </div>
 </div></section>
 <section id="checks"><div class="ca-w ca-row">
