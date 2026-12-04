@@ -53,11 +53,11 @@ showEditLink: false
 <p>Add players and it gets harder: you can't see who skipped, you'll never meet most of them, and your own effort makes no visible difference. Same game. Same people, more or less. What changed was the number.</p>
 </div></section>
 <section id="now" class="band warm"><div class="wrap">
-<h2 class="sec">The two biggest are happening now</h2>
+<h2 class="sec">The biggest are happening now</h2>
 <div class="issues">
 <a class="issue" href="/climate"><span class="tag">read →</span><h3>Climate</h3><p>For 34 years almost every government has agreed it's dangerous. For 34 years emissions have risen.</p></a>
 <a class="issue" href="/ai"><span class="tag">read →</span><h3>The AI race</h3><p>The people building it say it could go badly wrong. Then they build it faster.</p></a>
-<div class="issue off"><span class="tag">soon</span><h3>Arms races</h3><p>Each side arms because the other might.</p></div>
+<a class="issue" href="/arms-race"><span class="tag">read →</span><h3>Arms races</h3><p>Each side arms because the other might. The one we have half escaped.</p></a>
 </div>
 <p>Five questions tell you how hard a trap is to escape. Here's why the kitchen mostly works and the climate doesn't.</p>
 <div class="cmp-scroll"><table class="cmp">

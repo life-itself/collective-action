@@ -52,6 +52,10 @@
         "href": "/ai"
       },
       {
+        "label": "Arms race",
+        "href": "/arms-race"
+      },
+      {
         "name": "Course",
         "href": "/course"
       },
@@ -93,6 +97,10 @@
           {
             "name": "AI race",
             "href": "/ai"
+          },
+          {
+            "name": "Arms race",
+            "href": "/arms-race"
           },
           {
             "name": "Course",
