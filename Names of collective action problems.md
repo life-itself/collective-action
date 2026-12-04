@@ -19,7 +19,7 @@ The same structure goes by different names in different fields, and the same nam
 | Deadlock | — | — | "Altruist's dilemma" (Heckathorn 1996, pp. 258–259) | — | Not a dilemma | Both prefer mutual defection; cooperating would be a mistake |
 | [[Tragedy of the commons]] | Common-pool resource problem; open access | Tragedy of the commons (G. Hardin 1968) | Commons dilemma (Kollock 1998) | Overfishing, overgrazing | Battle line, taking side | n-person prisoner's dilemma where cooperating means restraint |
 | [[Public goods game]] | Public goods problem; linear public goods game (experiments) | Microbial public goods | Public goods dilemma (Kollock 1998) | — | Battle line, building side | n-person prisoner's dilemma where cooperating means contributing |
-| [[Moloch]] | Race to the bottom | — | Arms race; security dilemma | Moloch; [[Multipolar trap]] | Battle line, taking side | Competition pushes each to sacrifice a shared value |
+| [[Moloch]] | Race to the bottom | — | Arms race; security dilemma | Moloch; multipolar trap | Battle line, taking side | Competition pushes each to sacrifice a shared value |
 
 ## Notes on the table
 
@@ -34,5 +34,5 @@ The same structure goes by different names in different fields, and the same nam
 - **"Social dilemma"** is an umbrella term for the whole family, not a synonym for the prisoner's dilemma: Kollock (1998) covers the prisoner's dilemma, assurance and chicken under it.
 - **Privileged group** is only roughly harmony: Olson (p. 50, n. 70) notes that a privileged group could fail if each refuses "on the mistaken assumption that the others would provide it", though he doubts it would last. That is the volunteer's dilemma.
 - **Arms races and the security dilemma** fit the prisoner's dilemma or the stag hunt depending on the payoffs. See [[Prisoner's dilemma vs stag hunt]].
-- **Moloch** is from Scott Alexander, "Meditations on Moloch" (*Slate Star Codex*, 30 July 2014). It is good branding for the battle line. Applied to every collective action problem, it misses the patterns whose fix is assurance or allocation rather than changing everyone's payoffs ([[Patterns of collective action]]).
+- **Moloch** is from Scott Alexander, "Meditations on Moloch" (*Slate Star Codex*, 30 July 2014); see [[Moloch]] for the name's history, examples and escapes. It is good branding for the battle line. Applied to every collective action problem, it misses the patterns whose fix is assurance or allocation rather than changing everyone's payoffs ([[Patterns of collective action]]).
 - **Numbering.** In Rapoport and Guyer's taxonomy of 78 ordinal 2×2 games, the prisoner's dilemma is game 12, assurance 61, chicken 66, the privileged game 6 and the altruist's dilemma 9 (as used by Heckathorn 1996, p. 258).

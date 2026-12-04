@@ -31,8 +31,8 @@ showEditLink: false
 <div class="bd">
 <p>Each of <i>n</i> players chooses to cooperate (contribute, hold back) or defect. Write <i>C(k)</i> for a cooperator's payoff and <i>D(k)</i> for a defector's payoff when <i>k</i> of the other players cooperate. The game is an n-person prisoner's dilemma when (Dawes 1980, restated with <i>k</i> counting the others):</p>
 <ol class="five">
-<li>Defecting pays more whatever the others do: <i>D(k) &gt; C(k)</i> for every <i>k</i> from 0 to <i>n</i>−1.</li>
-<li>Everyone cooperating beats everyone defecting: <i>C(n−1) &gt; D(0)</i>.</li>
+<li><span>Defecting pays more whatever the others do: <i>D(k) &gt; C(k)</i> for every <i>k</i> from 0 to <i>n</i>−1.</span></li>
+<li><span>Everyone cooperating beats everyone defecting: <i>C(n−1) &gt; D(0)</i>.</span></li>
 </ol>
 <p>The first condition makes defection a dominant strategy, so the only equilibrium is that everyone defects. The second says that equilibrium is worse for each player than universal cooperation. Put together, that is the definition above in its sharpest form.</p>
 <p>A worked example: the public goods game, a staple of laboratory experiments. Four players each hold one coin. Each can put it in a shared pot or keep it. The pot is doubled and split equally among all four, whoever paid in.</p>
@@ -63,8 +63,8 @@ showEditLink: false
 <p>In the prisoner's dilemma and in chicken, everyone cooperating is not an equilibrium. In the stag hunt it is, and the problem is getting there. In chicken the equilibria have one player giving way, and the fight is over who. Pure coordination is the easy baseline: nobody gains by breaking the match, so it is a problem only of picking one. Definitions differ on where to draw the line. Russell Hardin (1982) treats collective action as an n-person prisoner's dilemma; Taylor counts chicken but leaves out the stag hunt, on the grounds that rational players pick the better equilibrium (1987, pp. 19, 39). This site uses the wider definition and treats the stag hunt and chicken as real, if different, problems of the same family.</p>
 <p>The prisoner's dilemma comes in two forms with many players, depending on what cooperating means:</p>
 <ul class="five">
-<li><b>Public goods and free riding:</b> cooperating means contributing (money, work, code) to something everyone can use whether or not they paid. Each is tempted to let others pay. Olson's free-rider problem.</li>
-<li><b>Commons and overuse:</b> cooperating means holding back (from fishing, grazing, emitting) on a resource anyone can draw on. Each is tempted to take more. Garrett Hardin's tragedy of the commons (1968): "Freedom in a commons brings ruin to all."</li>
+<li><span><b>Public goods and free riding:</b> cooperating means contributing (money, work, code) to something everyone can use whether or not they paid. Each is tempted to let others pay. Olson's free-rider problem.</span></li>
+<li><span><b>Commons and overuse:</b> cooperating means holding back (from fishing, grazing, emitting) on a resource anyone can draw on. Each is tempted to take more. Garrett Hardin's tragedy of the commons (1968): "Freedom in a commons brings ruin to all."</span></li>
 </ul>
 <p>More on the map of types: <a href="/Patterns%20of%20collective%20action">patterns of collective action</a>, <a href="/Greed%20and%20fear">greed and fear</a> and <a href="/Taking%20and%20building">taking and building</a>. The same structures go by different names in economics, biology and political science: <a href="/Names%20of%20collective%20action%20problems">names of collective action problems</a>.</p>
 </div>
@@ -91,11 +91,11 @@ showEditLink: false
 <p>The standard answers for the commons were private property or control by the state; Hardin's own was "mutual coercion, mutually agreed upon". Elinor Ostrom's <i>Governing the Commons</i> (1990) showed a third. Communities from Swiss alpine villages to Spanish irrigators had run shared resources for centuries with rules they made, monitored and enforced themselves. She drew out the conditions those institutions shared, her design principles; she shared the 2009 Nobel prize in economics (with Oliver Williamson) for the work.</p>
 <p>Across the cases the fixes fall into a few families, and each matches a type:</p>
 <ul class="five">
-<li><b>Change the payoffs</b> for a prisoner's dilemma: sanctions, rewards, selective incentives, taxes and subsidies.</li>
-<li><b>Make cheating visible</b>, so repetition and sanctions have something to work on.</li>
-<li><b>Give assurance</b> for a stag hunt: guarantees, deposit insurance, conditional pledges.</li>
-<li><b>Decide who acts</b> for chicken and the volunteer's dilemma: assignment, rotation, lotteries.</li>
-<li><b>Make cooperating cheap</b>: a substitute or technology that turns the right thing into the easy thing.</li>
+<li><span><b>Change the payoffs</b> for a prisoner's dilemma: sanctions, rewards, selective incentives, taxes and subsidies.</span></li>
+<li><span><b>Make cheating visible</b>, so repetition and sanctions have something to work on.</span></li>
+<li><span><b>Give assurance</b> for a stag hunt: guarantees, deposit insurance, conditional pledges.</span></li>
+<li><span><b>Decide who acts</b> for chicken and the volunteer's dilemma: assignment, rotation, lotteries.</span></li>
+<li><span><b>Make cooperating cheap</b>: a substitute or technology that turns the right thing into the easy thing.</span></li>
 </ul>
 <p>Most fixes have a collective action problem of their own: somebody has to pay for the monitoring and do the punishing. That is the <a href="/Second-order%20free-rider%20problem">second-order free-rider problem</a>, and it is why institutions that last tend to make enforcement cheap and local. Escapes that worked, from a village to the planet, are on the <a href="/#escapes">home page</a> and in <a href="/Governing%20the%20commons">governing the commons</a>.</p>
 </div>
@@ -104,16 +104,16 @@ showEditLink: false
 <div class="hd"><div><h2>Sources and further reading</h2><p>Full annotated list in the <a href="/Collective%20action%20bibliography">bibliography</a>.</p></div></div>
 <div class="bd">
 <ul class="five">
-<li>Dawes, Robyn M. 1980. "Social Dilemmas." <i>Annual Review of Psychology</i> 31: 169–193. The two conditions for an n-person dilemma.</li>
-<li>Hardin, Garrett. 1968. "The Tragedy of the Commons." <i>Science</i> 162: 1243–1248.</li>
-<li>Hardin, Russell. 1982. <i>Collective Action</i>. Johns Hopkins University Press for Resources for the Future.</li>
-<li>Kollock, Peter. 1998. "Social Dilemmas: The Anatomy of Cooperation." <i>Annual Review of Sociology</i> 24: 183–214.</li>
-<li>Olson, Mancur. 1965. <i>The Logic of Collective Action: Public Goods and the Theory of Groups</i>. Harvard University Press.</li>
-<li>Ostrom, Elinor. 1990. <i>Governing the Commons: The Evolution of Institutions for Collective Action</i>. Cambridge University Press.</li>
-<li>Sandler, Todd. 1992. <i>Collective Action: Theory and Applications</i>. University of Michigan Press.</li>
-<li>Schelling, Thomas C. 1978. <i>Micromotives and Macrobehavior</i>, ch. 7. W. W. Norton. Draws n-person dilemmas as payoff curves against the number who cooperate.</li>
-<li>Taylor, Michael. 1987. <i>The Possibility of Cooperation</i>. Cambridge University Press.</li>
-<li>Wikipedia, <a href="https://en.wikipedia.org/wiki/Collective_action_problem">Collective action problem</a>.</li>
+<li><span>Dawes, Robyn M. 1980. "Social Dilemmas." <i>Annual Review of Psychology</i> 31: 169–193. The two conditions for an n-person dilemma.</span></li>
+<li><span>Hardin, Garrett. 1968. "The Tragedy of the Commons." <i>Science</i> 162: 1243–1248.</span></li>
+<li><span>Hardin, Russell. 1982. <i>Collective Action</i>. Johns Hopkins University Press for Resources for the Future.</span></li>
+<li><span>Kollock, Peter. 1998. "Social Dilemmas: The Anatomy of Cooperation." <i>Annual Review of Sociology</i> 24: 183–214.</span></li>
+<li><span>Olson, Mancur. 1965. <i>The Logic of Collective Action: Public Goods and the Theory of Groups</i>. Harvard University Press.</span></li>
+<li><span>Ostrom, Elinor. 1990. <i>Governing the Commons: The Evolution of Institutions for Collective Action</i>. Cambridge University Press.</span></li>
+<li><span>Sandler, Todd. 1992. <i>Collective Action: Theory and Applications</i>. University of Michigan Press.</span></li>
+<li><span>Schelling, Thomas C. 1978. <i>Micromotives and Macrobehavior</i>, ch. 7. W. W. Norton. Draws n-person dilemmas as payoff curves against the number who cooperate.</span></li>
+<li><span>Taylor, Michael. 1987. <i>The Possibility of Cooperation</i>. Cambridge University Press.</span></li>
+<li><span>Wikipedia, <a href="https://en.wikipedia.org/wiki/Collective_action_problem">Collective action problem</a>.</span></li>
 </ul>
 <p>Want the stories and cases behind all this? The free course, <a href="/course">Intro to Collective Action</a>, starts from <a href="/course/1-basics">the basics</a>.</p>
 </div>
