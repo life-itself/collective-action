@@ -229,8 +229,8 @@ This is the dark part, and I want to say it plainly. The thing that did the sele
 
 Then nuclear weapons changed what the contest is. The competition that built every rung so far hasn't stopped. But now, if it goes wrong, it isn't one side that loses. It's everyone.
 
-![Line chart of nuclear warhead stockpiles: the world total climbs to about 70,000 in 1986, then falls to about 12,000](assets/nuclear-warhead-stockpiles-owid.png)
-*The contest turns existential. Nuclear warhead stockpiles, 1945–2026: tens of thousands at the peak, about 12,000 now. Our World in Data, from Federation of American Scientists data. CC BY 4.0.*
+![Line chart of nuclear warheads since 1945: the world total climbs to about 70,000 in 1986, then falls to about 12,000; Russia and the United States hold most](assets/nuclear-warheads.svg)
+*The contest turns existential. Nuclear warhead stockpiles, 1945–2026: tens of thousands at the peak, about 12,000 now. Data: Federation of American Scientists, via [DataHub](https://datahub.io/core/nuclear-warheads) (PDDL). Chart: Life Itself, CC BY 4.0.*
 
 And there's a second reason. Selection needs losers. It worked because there were many groups, and the ones that got it wrong could fail while others carried on. At the planet there is one group. There is no other planet to out-compete, and no second try.
 

@@ -214,8 +214,8 @@ No single weapon did it alone. The most famous example, that the stirrup let kni
 
 Then nuclear weapons changed what the contest is. The competition that built every rung so far hasn't stopped, but now, if it goes wrong, we all die. Not one side losing: everyone. It becomes a new kind of game, played at the scale of the planet. An arms race is a prisoner's dilemma: both sides would be safer disarmed, but each is safer armed whatever the other does. A crisis is a game of chicken: each side gains by standing firm, and if neither backs down, no one is left. The engine that built every state is still running, and now it can end us all.
 
-![Line chart of nuclear warhead stockpiles: the world total climbs to about 70,000 in 1986, then falls to about 12,000](assets/nuclear-warhead-stockpiles-owid.png)
-*The contest turns existential. Nuclear warhead stockpiles, 1945–2026: tens of thousands at the peak, about 12,000 now. Our World in Data, from Federation of American Scientists data. CC BY 4.0.*
+![Line chart of nuclear warheads since 1945: the world total climbs to about 70,000 in 1986, then falls to about 12,000; Russia and the United States hold most](assets/nuclear-warheads.svg)
+*The contest turns existential. Nuclear warhead stockpiles, 1945–2026: tens of thousands at the peak, about 12,000 now. Data: Federation of American Scientists, via [DataHub](https://datahub.io/core/nuclear-warheads) (PDDL). Chart: Life Itself, CC BY 4.0.*
 
 ## 6. When technology dissolves the problem
 

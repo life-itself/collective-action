@@ -312,8 +312,8 @@ So: four rungs climbed. What has actually done the lifting so far, and can it li
 
 In 1963 President Kennedy said he could imagine a world in the 1970s with 15, 20 or 25 nuclear powers.[^kennedy] The Non-Proliferation Treaty opened for signature in 1968. Today there are nine nuclear states. India, Pakistan and Israel never joined; North Korea left. But dozens of states that could have built a bomb didn't. Its stick was real: sanctions, and sometimes force. And it had a protector: US security guarantees made going without a bomb safe for Germany, Japan and South Korea. It held, as a two-tier bargain: five states keep what everyone else gives up.[^npt]
 
-![Line chart of nuclear warhead stockpiles: the world total climbs to about 70,000 in 1986, then falls to about 12,000](assets/nuclear-warhead-stockpiles-owid.png)
-*Fewer bombs than feared, and still thousands. Warhead stockpiles, 1945–2026, peaking around 1986. Our World in Data, from Federation of American Scientists data. CC BY 4.0.*
+![Line chart of nuclear warheads since 1945: the world total climbs to about 70,000 in 1986, then falls to about 12,000; Russia and the United States hold most](assets/nuclear-warheads.svg)
+*Fewer bombs than feared, and still thousands. Warhead stockpiles, 1945–2026, peaking around 1986. Data: Federation of American Scientists, via [DataHub](https://datahub.io/core/nuclear-warheads) (PDDL). Chart: Life Itself, CC BY 4.0.*
 
 ### Focal points
 
