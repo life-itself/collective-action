@@ -13,11 +13,11 @@ showEditLink: false
 <h1>It's not madness. <span class="trap">It's a trap.</span></h1>
 <p class="lede">The people building the most powerful AI say it could go badly wrong. Then they build it faster. Both are true because no lab and no country can afford to slow down alone, and the sum of those sensible choices is a race almost nobody would choose.</p>
 <p class="dp">yes, really. and yes, we've slowed races like this before.</p>
-<a class="btn" href="#out">Skip to the way out ↓</a>
+<a class="btn och" href="#out">Skip to the way out ↓</a>
 </div>
 </div></div>
 <section id="five"><div class="ca-w ca-row">
-<div class="hd"><div><h2>The whole page in five lines</h2><p>For when you have thirty seconds.</p></div></div>
+<div class="hd"><div><h2>In short</h2></div></div>
 <div class="bd"><ol class="five">
 <li><span>Almost everyone at the frontier says we should go carefully. Each keeps racing, because slowing down alone just hands the lead to a rival.</span></li>
 <li><span>That's a collective action problem: we'd all be better off going carefully together, but nobody can afford to go first.</span></li>
@@ -128,7 +128,7 @@ showEditLink: false
 <div class="hd"><div><p class="aka">collectiveaction.fyi</p></div></div>
 <div class="bd">
 <p>Sources: <a href="https://openai.com/index/introducing-openai/">Introducing OpenAI (2015)</a> and <a href="https://openai.com/charter/">the OpenAI Charter (2018)</a> · <a href="https://futureoflife.org/open-letter/pause-giant-ai-experiments/">Pause Giant AI Experiments: an open letter (March 2023)</a> · <a href="https://www.safe.ai/work/statement-on-ai-risk">Statement on AI Risk, Center for AI Safety (May 2023)</a> · superalignment team disbanded, <a href="https://x.com/janleike/status/1791498174659715494">Jan Leike's resignation thread (May 2024)</a> · <a href="https://www.whitehouse.gov/articles/2025/07/white-house-unveils-americas-ai-action-plan/">America's AI Action Plan (July 2025)</a> · US chip export controls, <a href="https://www.bis.gov/">Bureau of Industry and Security (October 2022 onwards)</a> · US–China statement on human control of nuclear weapons, <a href="https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/11/16/readout-of-president-joseph-r-biden-jr-s-meeting-with-president-xi-jinping-of-the-peoples-republic-of-china-3/">White House readout (November 2024)</a> · Big Tech capital spending, company annual reports, rounded · <a href="https://www.paradigm.xyz/writing/the-game-theory-of-ai-pacing">The Game Theory of AI Pacing</a>, Paradigm (2026), on the Fudenberg–Koh models of racing and pacing · <a href="https://www.state.gov/limited-test-ban-treaty/">Limited Test Ban Treaty (1963)</a>.</p>
-<p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg">data storage racks at Pi Data Centers, Amravati</a>, by PiDatacenters, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; turned grey and printed into ochre.</p>
+<p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(3).jpg">the Frontier supercomputer at Oak Ridge National Laboratory</a>, 2022, by OLCF at ORNL, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</p>
 <p>Look things up in the wiki: <a href="/Names%20of%20collective%20action%20problems">the many names for the same problem</a> · <a href="/Pace%20(game)">Pace, a playable AI race</a> · the same trap in <a href="/climate">climate</a> and <a href="/arms-race">arms races</a>.</p>
 <p>By <a href="https://rufuspollock.com">Rufus Pollock</a> of <a href="https://seedsofrenaissance.org">Seeds of Renaissance Research</a> and <a href="https://lifeitself.org">Life Itself</a>.</p>
 </div>

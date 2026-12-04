@@ -444,7 +444,7 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .ca .ca-photo img{mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15);border:3px solid var(--ink)}
 .ca .ca-photo{align-self:center;padding:48px 0}
 @media (max-width:860px){.ca .ca-photo{padding:24px 0 40px}.ca .ca-photo img{max-width:none;margin:0}}
-/* ── Topic pages (climate.md, ai.md) in the Arntz style, 2026-12-04: full-bleed photo heroes (.ca-full + .ca-fire dark / .ca-dc printed into ochre), a graded five-questions list, a big stat, a timeline with bars. ── */
+/* ── Topic pages (climate.md, ai.md) in the Arntz style, 2026-12-04: full-bleed photo heroes (.ca-full + .ca-fire wildfire / .ca-dc Frontier supercomputer, both darkened under the text), a graded five-questions list, a big stat, a timeline with bars. ── */
 .ca .ca-full{position:relative;background-color:#0b0a08;background-repeat:no-repeat;background-size:cover}
 .ca .ca-full .ca-w{grid-template-columns:minmax(0,1fr);min-height:min(86vh,720px);align-items:end}
 .ca .ca-full .ca-t{max-width:44rem;padding:140px 0 64px}
@@ -453,11 +453,10 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .ca .ca-fire h1{color:#fbfaf5}
 .ca .ca-fire .lede{color:#ece6d8}
 .ca .ca-fire .dp{color:#cfc7b6}
-.ca .ca-dc{--cr:"Data centre racks, Amravati · PiDatacenters, CC BY-SA 4.0";background-color:var(--och);background-image:linear-gradient(to right,var(--och) 0,rgb(214 161 43/.94) 40%,rgb(214 161 43/.15) 78%,rgb(214 161 43/0) 100%),linear-gradient(var(--och),var(--och)),url(/assets/hero/datacentre.jpg);background-blend-mode:normal,multiply,normal;background-position:center}
-.ca .ca-dc .ca-w{align-items:center}
-.ca .ca-dc .kick{color:var(--ink)}
-.ca .ca-dc::after{background:var(--och);color:var(--ink);opacity:1;padding:2px 6px}
-.ca .ca-dc .ca-t{padding:72px 0}
+.ca .ca-dc{--cr:"Frontier supercomputer, Oak Ridge, 2022 · OLCF at ORNL, CC BY 2.0";color:#eef1f4;background-image:linear-gradient(to top,rgb(4 7 12/.97) 0,rgb(4 7 12/.85) 32%,rgb(4 7 12/.3) 66%,rgb(4 7 12/.05) 100%),linear-gradient(to right,rgb(4 7 12/.85) 0,rgb(4 7 12/.6) 40%,rgb(4 7 12/0) 70%),url(/assets/hero/frontier.jpg);background-position:50% 30%}
+.ca .ca-dc h1{color:#fbfaf5}
+.ca .ca-dc .lede{color:#e6eaee}
+.ca .ca-dc .dp{color:#c3cad2}
 .ca .grade{list-style:none;margin:0 0 28px;padding:0;border-top:3px solid var(--ink)}
 .ca .grade li{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr) 5.5rem;gap:20px;align-items:baseline;padding:14px 0;margin:0;border-bottom:1px solid var(--rule)}
 .ca .grade b{font:800 18px/1.25 var(--disp);font-stretch:85%}
@@ -481,10 +480,28 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .ca .ca-full .ca-w{min-height:0}
 .ca .ca-fire{background-position:50% 0}
 .ca .ca-fire .ca-t{padding-top:260px}
-.ca .ca-dc{background-image:linear-gradient(to top,var(--och) 0,var(--och) 52%,rgb(214 161 43/0) 82%),linear-gradient(var(--och),var(--och)),url(/assets/hero/datacentre.jpg);background-size:auto,auto,auto 60%;background-position:0 0,0 0,50% 0}
-.ca .ca-dc .ca-t{padding-top:min(56vw,380px)}
+.ca .ca-dc{background-position:40% 0}
+.ca .ca-dc .ca-t{padding-top:260px}
 .ca .grade li{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
 .ca .grade span{grid-column:1/-1}
 .ca .stat{grid-template-columns:1fr;gap:8px}
 .ca .led li.lobby{margin:0 -12px;padding:16px 12px}
+}
+/* ── Phones, all .ca pages, 2026-12-04: looser headlines; timeline number beside the year; grade tag beside the question; stacked tables use the full width for row labels. ── */
+@media (max-width:860px){
+.ca h1{line-height:1;letter-spacing:0}
+.ca h2{line-height:1.05;letter-spacing:0}
+.ca h3{line-height:1.25}
+.ca .led li{grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:22px 0}
+.ca .led li>.yr{grid-column:1;grid-row:1}
+.ca .led li>.res{grid-column:2;grid-row:1;margin-top:0;align-self:baseline}
+.ca .led li>div:not(.yr):not(.res){grid-column:1/-1}
+.ca .res .bar{display:none}
+.ca .ca-fire{background-image:linear-gradient(to top,rgb(8 6 4/.97) 0,rgb(8 6 4/.9) 50%,rgb(8 6 4/.45) 72%,rgb(8 6 4/0) 92%),url(/assets/hero/wildfire.jpg)}
+.ca .ca-dc{background-image:linear-gradient(to top,rgb(4 7 12/.97) 0,rgb(4 7 12/.92) 58%,rgb(4 7 12/.6) 76%,rgb(4 7 12/.1) 95%),url(/assets/hero/frontier.jpg)}
+.ca .grade li>b{grid-column:1;grid-row:1}
+.ca .grade li>i{grid-column:2;grid-row:1}
+.ca .grade li>span{grid-row:2}
+.ca tbody th{width:auto;padding-bottom:4px}
+.ca tr{gap:2px}
 }

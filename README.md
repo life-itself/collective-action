@@ -12,12 +12,12 @@ showEditLink: false
 <h1>Everyone's being rational. <span class="trap">That's the trap.</span></h1>
 <p class="lede">Nobody wants a hotter planet or a reckless race to build AI. We're getting both. But fools and villains don't explain it. Each country, company and person is making the choice that makes sense where they stand, and the sum of those choices is a disaster nobody chose.</p>
 <p class="dp">it's called a collective action problem. and people have escaped it before.</p>
-<a class="btn" href="#five">The whole page in five lines ↓</a>
+<a class="btn" href="#five">The short version ↓</a>
 </div>
 <div class="ca-fig"><img src="/assets/arntz/row.svg" alt="Five identical figures standing in a row"></div>
 </div></div>
 <section id="five"><div class="ca-w ca-row">
-<div class="hd"><div><h2>The whole page in five lines</h2><p>For when you have thirty seconds.</p></div></div>
+<div class="hd"><div><h2>In short</h2></div></div>
 <div class="bd"><ol class="five">
 <li>We keep getting outcomes nobody wants: a hotter planet, an AI race, empty seas.</li>
 <li>Each player is doing what makes sense for them. Added up, it's a disaster. That's a collective action problem.</li>

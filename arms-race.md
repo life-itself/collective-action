@@ -13,7 +13,7 @@ showEditLink: false
 <p class="lede">At the peak, the world held about 70,000 nuclear warheads, enough to end civilisation many times over. Nobody wanted that number. Each side built because the other might, and the sum of those careful choices was a world one mistake away from the end.</p>
 <p class="deadpan">yes, really. and this is the trap we've escaped furthest.</p>
 <div class="tldr">
-<h2>The whole page in five lines</h2>
+<h2>In short</h2>
 <ol>
 <li>Each side arms because the other might. Each is being careful. Together they build a doomsday machine.</li>
 <li>That's a collective action problem: we'd all be safer with fewer weapons, but nobody can afford to disarm first.</li>

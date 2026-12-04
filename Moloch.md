@@ -17,7 +17,7 @@ showEditLink: false
 <div class="ca-fig ca-photo"><img src="/course/1-basics/assets/moloch-metropolis-1927.jpg" alt="A giant machine drawn as a gaping mouth, with a column of workers marching into it, from the film Metropolis"></div>
 </div></div>
 <section id="five"><div class="ca-w ca-row">
-<div class="hd"><div><h2>What is Moloch?</h2><p>The short version, in five lines.</p></div></div>
+<div class="hd"><div><h2>What is Moloch?</h2></div></div>
 <div class="bd"><ol class="five">
 <li><span>Moloch is a trap. Competing players can each get ahead by sacrificing something everyone values, so they all do. With many players and nobody able to stop alone, it's also called a multipolar trap.</span></li>
 <li><span>Once everyone has, nobody is ahead, and the thing they sacrificed is gone.</span></li>

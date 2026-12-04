@@ -17,7 +17,7 @@ showEditLink: false
 </div>
 </div></div>
 <section id="five"><div class="ca-w ca-row">
-<div class="hd"><div><h2>The whole page in five lines</h2><p>For when you have thirty seconds.</p></div></div>
+<div class="hd"><div><h2>In short</h2></div></div>
 <div class="bd"><ol class="five">
 <li><span>We'd all be better off acting together. But each of us does better going it alone, or can't afford to go first.</span></li>
 <li><span>That's a collective action problem. Climate is arguably the biggest one we've ever tried to solve.</span></li>
