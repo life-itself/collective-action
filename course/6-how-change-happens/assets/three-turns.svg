@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1250" role="img" aria-label="Three turns of the spiral side by side, each with the same five slots. Ilahita: push, Abelam raids; problem, villages must merge; culture, a borrowed cult, the Tambaran; rules, grades, initiators and penalties; new scale, a village of 1,500. The horse and empire, about 1000 BCE onwards: push, cavalry and steppe archers; problem, empires of tens of millions can&#x27;t be held by force alone; culture, universal religions; rules, law codes, churches and edicts; new scale, Axial-age empires. Henrich: source, the Church&#x27;s beliefs about marriage; problem, none at first, an accident; rules, Church marriage rules widened over centuries; culture, clans broken up and trust in strangers; new scale, towns, guilds, courts and markets. Here culture is the source and rules come before the wider change.">
+<style>text{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;fill:#1b1916}.m{fill:#5d584f}.f{fill:#9a9387}.r{fill:#c8231c}</style>
+<rect width="1500" height="1250" fill="#fbfaf6"/>
+<text x="60" y="72" font-size="40" font-weight="700">Three turns</text>
+<text x="60" y="114" font-size="26" class="m">Each turn has the same five slots.</text>
+<text x="60" y="200" font-size="30" font-weight="700">Ilahita</text>
+<text x="60" y="234" font-size="22" class="m">Sepik, New Guinea</text>
+<rect x="60" y="270" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="306" font-size="22" class="r">▶</text>
+<text x="112" y="306" font-size="19" class="m" font-weight="700">PUSH</text>
+<text x="84" y="344" font-size="26">Abelam raids</text>
+<line x1="270.0" y1="394" x2="270.0" y2="414" stroke="#1b1916" stroke-width="4"/>
+<path d="M260.0 412L280.0 412L270.0 424z" fill="#1b1916"/>
+<rect x="60" y="432" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="468" font-size="19" class="m" font-weight="700">PROBLEM</text>
+<text x="84" y="506" font-size="26">Villages must merge</text>
+<line x1="270.0" y1="556" x2="270.0" y2="576" stroke="#1b1916" stroke-width="4"/>
+<path d="M260.0 574L280.0 574L270.0 586z" fill="#1b1916"/>
+<rect x="60" y="594" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="630" font-size="19" class="m" font-weight="700">CULTURE</text>
+<text x="84" y="668" font-size="26">A borrowed cult:</text>
+<text x="84" y="700" font-size="26">the Tambaran</text>
+<line x1="270.0" y1="718" x2="270.0" y2="738" stroke="#1b1916" stroke-width="4"/>
+<path d="M260.0 736L280.0 736L270.0 748z" fill="#1b1916"/>
+<rect x="60" y="756" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="792" font-size="19" class="m" font-weight="700">RULES</text>
+<text x="84" y="830" font-size="26">Grades, initiators,</text>
+<text x="84" y="862" font-size="26">penalties</text>
+<line x1="270.0" y1="880" x2="270.0" y2="900" stroke="#1b1916" stroke-width="4"/>
+<path d="M260.0 898L280.0 898L270.0 910z" fill="#1b1916"/>
+<rect x="60" y="918" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="954" font-size="19" class="m" font-weight="700">NEW SCALE</text>
+<text x="84" y="992" font-size="26">A village of 1,500</text>
+<text x="270" y="1074" font-size="21" class="m" font-style="italic" text-anchor="middle">then: the next push, one floor up</text>
+<text x="540" y="200" font-size="30" font-weight="700">The horse and empire</text>
+<text x="540" y="234" font-size="22" class="m">~1000 BCE onwards</text>
+<rect x="540" y="270" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="564" y="306" font-size="22" class="r">▶</text>
+<text x="592" y="306" font-size="19" class="m" font-weight="700">PUSH</text>
+<text x="564" y="344" font-size="26">Cavalry and steppe</text>
+<text x="564" y="376" font-size="26">archers</text>
+<line x1="750.0" y1="394" x2="750.0" y2="414" stroke="#1b1916" stroke-width="4"/>
+<path d="M740.0 412L760.0 412L750.0 424z" fill="#1b1916"/>
+<rect x="540" y="432" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="564" y="468" font-size="19" class="m" font-weight="700">PROBLEM</text>
+<text x="564" y="506" font-size="26">Empires of tens of millions</text>
+<text x="564" y="538" font-size="26">can't be held by force alone</text>
+<line x1="750.0" y1="556" x2="750.0" y2="576" stroke="#1b1916" stroke-width="4"/>
+<path d="M740.0 574L760.0 574L750.0 586z" fill="#1b1916"/>
+<rect x="540" y="594" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="564" y="630" font-size="19" class="m" font-weight="700">CULTURE</text>
+<text x="564" y="668" font-size="26">Universal religions</text>
+<line x1="750.0" y1="718" x2="750.0" y2="738" stroke="#1b1916" stroke-width="4"/>
+<path d="M740.0 736L760.0 736L750.0 748z" fill="#1b1916"/>
+<rect x="540" y="756" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="564" y="792" font-size="19" class="m" font-weight="700">RULES</text>
+<text x="564" y="830" font-size="26">Law codes, churches,</text>
+<text x="564" y="862" font-size="26">edicts</text>
+<line x1="750.0" y1="880" x2="750.0" y2="900" stroke="#1b1916" stroke-width="4"/>
+<path d="M740.0 898L760.0 898L750.0 910z" fill="#1b1916"/>
+<rect x="540" y="918" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="564" y="954" font-size="19" class="m" font-weight="700">NEW SCALE</text>
+<text x="564" y="992" font-size="26">Axial-age empires</text>
+<text x="750" y="1074" font-size="21" class="m" font-style="italic" text-anchor="middle">then: the next push, one floor up</text>
+<text x="1020" y="200" font-size="30" font-weight="700">Henrich: the Church</text>
+<text x="1020" y="234" font-size="22" class="m">medieval Europe</text>
+<rect x="1020" y="270" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="1044" y="306" font-size="22" class="r">▶</text>
+<text x="1072" y="306" font-size="19" class="m" font-weight="700">SOURCE: A BELIEF</text>
+<text x="1044" y="344" font-size="26">The Church's beliefs</text>
+<text x="1044" y="376" font-size="26">about marriage</text>
+<line x1="1230.0" y1="394" x2="1230.0" y2="414" stroke="#1b1916" stroke-width="4"/>
+<path d="M1220.0 412L1240.0 412L1230.0 424z" fill="#1b1916"/>
+<rect x="1020" y="432" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="1044" y="468" font-size="19" class="m" font-weight="700">PROBLEM</text>
+<text x="1044" y="506" font-size="26">None at first:</text>
+<text x="1044" y="538" font-size="26">an accident</text>
+<line x1="1230.0" y1="556" x2="1230.0" y2="576" stroke="#1b1916" stroke-width="4"/>
+<path d="M1220.0 574L1240.0 574L1230.0 586z" fill="#1b1916"/>
+<rect x="1020" y="594" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="1044" y="630" font-size="19" class="r" font-weight="700">RULES</text>
+<text x="1044" y="668" font-size="26">Church marriage rules,</text>
+<text x="1044" y="700" font-size="26">widened over centuries</text>
+<line x1="1230.0" y1="718" x2="1230.0" y2="738" stroke="#1b1916" stroke-width="4"/>
+<path d="M1220.0 736L1240.0 736L1230.0 748z" fill="#1b1916"/>
+<rect x="1020" y="756" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="1044" y="792" font-size="19" class="r" font-weight="700">CULTURE</text>
+<text x="1044" y="830" font-size="26">Clans broken up;</text>
+<text x="1044" y="862" font-size="26">trust in strangers</text>
+<line x1="1230.0" y1="880" x2="1230.0" y2="900" stroke="#1b1916" stroke-width="4"/>
+<path d="M1220.0 898L1240.0 898L1230.0 910z" fill="#1b1916"/>
+<rect x="1020" y="918" width="420" height="118" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="1044" y="954" font-size="19" class="m" font-weight="700">NEW SCALE</text>
+<text x="1044" y="992" font-size="26">Towns, guilds,</text>
+<text x="1044" y="1024" font-size="26">courts, markets</text>
+<text x="1230" y="1074" font-size="21" class="m" font-style="italic" text-anchor="middle">then: the next push, one floor up</text>
+<text x="1020" y="1120" font-size="21" class="r" font-style="italic">Culture is the source here, and</text>
+<text x="1020" y="1148" font-size="21" class="r" font-style="italic">rules come before the wider change.</text>
+<text x="1460" y="1220" font-size="18" class="m" text-anchor="end">Life Itself, CC BY 4.0</text>
+</svg>

@@ -184,6 +184,8 @@ Neither is a perfect match. But notice the shape: the people closest to the dang
 
 ## 6. Three answers, one route
 
+Notice, first, that we ask at all. For most of the climb nobody sat down to solve these problems: chapter 6's verdict was mostly evolved, not designed. Today we set out to solve them on purpose, and for the whole planet at once. That's new.
+
 Ask people how we get out of this, and you'll hear three answers:
 
 - **The widening circle** (culture): change what we want, so the circle takes in everyone.
@@ -220,6 +222,8 @@ That's the extreme. What actually exists is more modest: clubs with a border. Mo
 The weakness? First: who watches the watcher? Every Leviathan in this course was oppressive at the start. Second: AI changes the sums. Chapter 4 said a ruler can't watch everyone. With AI, perhaps one could. A world Leviathan used to be impossible; it may now be possible, and that's not reassuring.
 
 And on the route there's a third. Rules are the middle, not the start. A rule that arrives before the many are ready gets repealed, as Australia's was. Rules with teeth need a circle to bite for.
+
+Take AI. People propose a treaty, or a world body under the UN. We'll need something like that. But I don't think we get it on its own. Underneath it there has to be a change in culture, at chapter 6's two speeds: slowly, a less infatuated attitude to technology; fast, as fear of AI spreads.
 
 ### The tech fix: the price of every step
 
@@ -264,7 +268,7 @@ That's the bet. Push back on it.
 
 ## 7. Your case, your step
 
-Now it's yours. At the end of chapter 6 you named the step your own case is at: few, many, power, rules. Take that word, and the loop you drew, to eight billion.
+Now it's yours. At the end of chapter 6 you named the step your own case is at: few, many, power, rules. Take that word, and the turn you drew, to eight billion.
 
 > [!exercise] Exercise: Your case, your step
 > Take your case to eight billion.

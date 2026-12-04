@@ -17,13 +17,13 @@ Before we try the planet, we stop. This isn't a rung. It's a landing: a place to
   bands      dozens
 ```
 
-Two questions in this chapter. Looking back down the stairs: what got us this far? And looking up: how do we change things now? The first half looks back, at culture, institutions and the loop between them. The second looks forward, mostly through one story: how twelve men in a print shop set out to end Britain's slave trade.
+Two questions in this chapter. Looking back down the stairs: what got us this far? And looking up: how do we change things now? The first half looks back, at culture, institutions and the spiral they climb together. The second looks forward, mostly through one story: how twelve men in a print shop set out to end Britain's slave trade.
 
 > [!summary] In this chapter
 > 1. **The question**: culture, institutions, technology or coercion: what did most of the lifting?
 > 2. **Culture or institution?** Why the line between them is a gradient, not a wall.
-> 3. **Not a ladder: a loop**: why "which came first?" depends on where you start the story.
-> 4. **Your case**: draw your loop.
+> 3. **Not a ladder: a spiral**: the world pushes, culture answers, rules finish; and why "which came first?" is two questions.
+> 4. **Your case**: draw your turn.
 > 5. **Who designed it?** Why the climb so far mostly evolved, and why that way of changing is now closed.
 > 6. **Looking forward**: how does change happen when people make it on purpose?
 > 7. **The few**: twelve men in a print shop.
@@ -90,130 +90,118 @@ Go back to chapter 1's five questions: how many players are there, will you meet
 
 - **Culture** changes what we want and what we punish.
 - **Institutions** write that down, or impose it.
-- **Technology** lets us see, reach, bind a promise, and spread an idea.
+- **Technology** lets us see, reach, bind a promise, and spread an idea. It also makes new problems.
 - **Coercion** supplies someone big enough.
 
-Culture and institutions sit side by side and feed each other all the time. Technology does different jobs. And coercion is less a separate cause than what a role can do when it holds the weapons.
+Culture and institutions sit side by side and feed each other all the time. Technology does different jobs, and not all of them help: hold on to that last line. And coercion is less a separate cause than what a role can do when it holds the weapons.
 
-## 3. Not a ladder: a loop
+## 3. Not a ladder: a spiral
 
 > [!reflect] Reflect: Where does it start?
 > Here's Henrich's story of how Europeans came to trust strangers (chapter 5): the medieval Church's marriage rules → clans broken up → trust in strangers → guilds, towns, courts, markets. Where does it start?
 
-### The chain becomes a loop
+### Round again, one floor up
 
-It looks like it starts with a rule. But where did the rule come from? From Christian belief: a Church with views about marriage and the family. And where does the chain go? Trust in strangers made guilds, towns and markets; those made print, science and wealth. And, on my reading, they fed back into belief: print helped the Reformation spread, and Protestantism, by pushing everyone to read the Bible, deepened the psychology the Church's rules had begun.[^loop]
+It looks like it starts with a rule. But where did the rule come from? From belief. Christians had strong views about marriage: one wife, for life, and, as the centuries went on, no marrying your kin. Nobody held them in order to break up the clans. It was close to an accident.[^source]
 
-In the diagrams that follow, ▶ marks where the story starts.
+On its own the belief changed little. It bit when the Church made it a rule: councils of bishops, widening the ban for seven hundred years, enforced in every parish.
 
-```
-▶ Christian belief (culture)
-    ▼
-  Church marriage rules
-  (norm and rule at once)
-    ▼
-  clans broken up (culture)
-    ▼
-  trust in strangers (culture)
-    ▼
-  guilds, courts, markets
-  (institutions)
-    ▼
-  print, science (technology)
-    └─▶ back to belief, changed:
-        the Reformation
-```
+And where does the chain go? Trust in strangers made guilds, towns and markets; those made print, science and wealth. And they fed back into belief: print helped spread the Reformation, and Protestantism, by getting everyone to read the Bible, deepened what the Church's rules had begun.[^chain]
 
-It isn't a ladder. It's a loop.
+So the chain comes back round to belief. But not to where it began. The Europe of 1500 is not the Europe of 500.
 
-### Three loops, three ways in
+It isn't a ladder. It isn't a circle either. It's a spiral. Think of the stairs we're standing on as a spiral staircase: each turn brings you back to the same side, one floor up.
 
-Start at belief, and culture looks like the cause. Start at the marriage rules, and institutions do. Start at the printing press, and it's technology. The loop is the same; only the starting point has moved.
+Up means scale: more people, more power. It doesn't mean better. And a spiral can unwind: when Rome fell, western Europe went back to small kingdoms for centuries.
 
-Every rung we've climbed is a loop like this.
+### One turn
 
-```
-ILAHITA (chapter 3)
-▶ Abelam raids (a threat)
-    ▼
-  villages merge
-    ▼
-  the Tambaran, copied
-  from the enemy (culture)
-    ▼
-  grades, initiators,
-  penalties (institution)
-    ▼
-  strangers feel like kin
-  (culture)
-    └─▶ a village of 1,500
-        holds off the raids,
-        and refugees join
-```
+A turn has an order. Here it is.
 
-```
-THE FIRST STATES (chapter 4)
-▶ river valleys, grain
-  (the land)
-    ▼
-  tokens, writing, tax rolls
-  (technology)
-    ▼
-  someone can count and take
-  (coercion)
-    ▼
-  law codes, temple, army
-  (institutions)
-    ▼
-  god-kings; later, gods
-  who bind the king (culture)
-    └─▶ more land farmed,
-        more grain to count
-```
+First, **a push**. Something in the world shifts. A rival starts raiding. A new technology arrives. Or the last answer works too well.
 
-Ilahita starts with a threat. The first states start with the land. Henrich's story starts with belief. Move the ▶ and the cause seems to move with it.
+The push makes **a new problem**: a collective action problem that wasn't there before.
 
-So the tension chapter 5 left us with, the trust or the rules, is partly a disagreement about where to start the story. Acemoglu and Robinson start it with power and rules. Henrich starts it with belief.[^ar] I find that a small pleasure: the thing I took for the cause was just where I started looking.
+Then **culture answers**. A few people try something, a belief or a way of doing things, and it spreads.
 
-### The AI race as a loop
+Then **rules finish**. Roles, laws and enforcers make the answer hold.
 
-My draft of it; push back.
+And the result is **a new scale**: more people, more power, new tools. Which, sooner or later, is the next push.
 
-```
-THE AI RACE
-▶ "whoever gets there first
-  wins" (culture)
-    ▼
-  a race for compute
-    ▼
-  chips, data centres
-  (technology)
-    ▼
-  export controls between
-  states (coercion)
-    ▼
-  labs and states that see
-  each other as rivals
-  (culture)
-    └─▶ back to "first wins"
-```
+![One turn of the spiral, drawn top to bottom: a push, a new problem, culture answers, rules finish, a new scale, with an arrow from the new scale to the next push, one floor up](assets/one-turn.svg)
+*One turn of the spiral: the world pushes, culture answers, rules finish, and the new scale is where the next push comes from. Life Itself, CC BY 4.0.*
+
+In a line: **the world pushes, culture answers, rules finish.**
+
+That last arrow is why it's a spiral and not a string of unrelated shocks. Very often the push is the last answer's own success. Farming made the state's problem: thousands of strangers, and grain that could be counted and taken. Empire made the problem of obedience. Growth on coal and oil made climate.
+
+And a push only makes the problem. It doesn't make the answer. Chapter 4 had the Mae Enga of New Guinea: constant war, and no growth in scale at all. Most groups that meet a push don't find an answer.
+
+### Two kinds of start
+
+"Which came first, culture or technology?" I used to find that a muddle. Now I think it's two questions.
+
+**What starts the problem?** A push, and very often it's a technology. There was no nuclear arms race before nuclear weapons. There was no AI race before AI.
+
+**What starts the answer?** Culture. Here's the test: the new way first appears among people with no power to impose it. A handful of refugees with a cult. Teachers with followers and no army. Twelve men in a print shop, as we'll see.
+
+So technology often triggers a collective action problem. Culture is the key to solving one. The view I gave you at the start of the course, the primacy of being, is about answers, not about what comes first.
+
+That leaves the right debate: can technology *solve* a collective action problem? Hold that for chapter 7.
+
+It also explains chapter 5's argument. Henrich cuts the story at belief; Acemoglu and Robinson cut it at power and rules.[^ar] Where you cut it changes what looks like the cause. But that's about storytelling. In the world, the raids came before the cult.
+
+### Three turns
+
+Every rung we've climbed is a turn like this. Three of them.
+
+**Ilahita: a threat.** The Abelam are raiding (the push). A village big enough to be safe is too big to hold together: in the Sepik, villages split at about three hundred (the problem). Refugees bring word of the Tambaran, and Ilahita copies it from the enemy (culture answers). Grades, initiators and penalties make it hold (rules finish). A village of 1,500 holds off the raids, and more refugees join (a new scale).
+
+**The horse and empire: a technology, then the last answer's success.** From about 1000 BCE people learn to fight from horseback, and mounted archers ride out of the steppe (the push). The only defence is to be bigger, and within a few centuries there are empires of tens of millions: Persia, India, China, Rome. But an empire that size, ruling many peoples, can't be held together by force alone. That's the next problem: obedience without a soldier in every village. Who answers it? Teachers with no power at all: the Buddha, Confucius, the Hebrew prophets, later Jesus. Their followers spread. Then emperors make it the rule: Ashoka in India, the Han in China, Theodosius in Rome. The result: empires that last, and faiths that outlast them.[^horse]
+
+**Henrich: a cultural source.** The one we started with, and the clearest case of culture at the root. Here the push doesn't come from outside at all: it is a belief, about marriage and family, that begins in culture almost by accident. Nobody was trying to solve a problem with it. It bites once the Church writes it into rules, and it opens a scale nobody had in mind: a continent of strangers who trust each other. So a push can be a new belief. Sometimes culture is the source of the whole turn.
+
+![Three turns side by side, each drawn top to bottom: Ilahita, pushed by a threat; the horse and empire, pushed by a technology and then by the last answer's success; Henrich, beginning with a cultural source](assets/three-turns.svg)
+*Three turns. Ilahita starts with a threat. The horse and empire starts with a technology, and then with the last answer's own success. Henrich's story starts in culture itself. Life Itself, CC BY 4.0.*
+
+### The AI race: a turn in progress
+
+Now one we're inside. My draft of it; push back.
+
+**The push** is AI that scales. Some time in the last fifteen years it turned out that one kind of AI keeps getting better if you simply give it more chips and more data.
+
+**The new problem** is the race. Labs and states each believe that whoever gets there first wins. Most would rather go slower. None dares to slow down alone.
 
 ![Long rows of server racks in a data centre, lit by ceiling lights](assets/data-centre-server-racks.jpg)
-*The race for compute, made of steel: chips and data centres are where the loop turns into technology. Photo: Carl Lender, CC BY 2.0.*
+*The push, made of steel: more chips and more data, and the model gets better. Photo: Carl Lender, CC BY 2.0.*
 
-Start at the belief and the race is about what labs believe. Start at the chips and it's about technology. Start at the export controls and it's about states. In the second half we'll put it on a route.
+**Culture is beginning to answer**, at two speeds. One is slow: our attitude to technology. We're infatuated with it, and I think we need to be less so. That takes a generation. The other is fast: fear of AI, spreading from person to person in bursts, at certain moments: a startling new model, an open letter signed by the people who build it.
 
-## 4. Your case: draw your loop
+**Rules: not yet.** A few laws at the edges; nothing binds the racers. People are busy designing answers, a technical one and an institutional one. Chapter 7 weighs both.
 
-> [!exercise] Exercise: Draw your loop
-> Take your case. Draw it as a loop of four or five boxes, and label each one: culture, institution, technology, coercion, or the land (ecology: geography, climate, an outside threat, whatever sets the game before anyone acts). Mark the ▶ where your story starts.
+![The AI race as a turn in progress, drawn top to bottom: the push, AI that scales; the problem, the race; culture beginning to answer, slowly and fast; rules, not yet](assets/ai-race-turn.svg)
+*The AI race as a turn in progress: the push has come, the problem is here, culture has begun to answer at two speeds, and there are no rules yet. A draft: push back. Life Itself, CC BY 4.0.*
+
+One more thing about a race: it feeds itself. Each side's sprint is the other side's reason to sprint. That's what makes it so hard to step out of.
+
+So the turn is half made. The second half of this chapter is about how the rest gets made, on purpose.
+
+## 4. Your case: draw your turn
+
+> [!exercise] Exercise: Draw your turn
+> Take your case. Answer four questions, a line or two each:
 >
-> If you have time: where could someone push?
+> 1. **What was the push?** A threat, a technology, the land, or the last answer's own success.
+> 2. **What problem did it make?** Say it as a collective action problem: who would have to hold back, or chip in, and why don't they?
+> 3. **Who is answering?** Is there a few who already do things differently? Has it spread?
+> 4. **Is there a rule yet?** A law, a treaty, a role whose job it is.
 >
-> Keep it in your case notes: section 6 draws a route on this same loop, and chapter 7 uses it again.
+> If you have time: what is technology doing in your case? Making the problem, loosening it, helping to solve it, or making it worse?
+>
+> Keep your turn in your case notes: section 6 picks up at the third question, and chapter 7 uses it again.
 
-![A blank loop: five empty boxes in a circle joined by arrows, each with a line for its type, and a start marker by the top box](assets/loop-template.svg)
-*The blank loop for this exercise. Label each box and mark the ▶ where your story starts. There's a [PNG copy](assets/loop-template.png) to paste into your notes. Diagram: Seeds of Renaissance.*
+![The blank turn for this exercise: four boxes from top to bottom, each with a question and lines to write on: what was the push, what problem did it make, who is answering, is there a rule yet?](assets/turn-template.svg)
+*The blank turn for this exercise: four questions, top to bottom. There's a [PNG copy](assets/turn-template.png) to paste into your notes. Life Itself, CC BY 4.0.*
 
 ## 5. Who designed it?
 
@@ -224,9 +212,11 @@ Start at the belief and the race is about what labs believe. Start at the chips 
 
 Go back to Ilahita. Around 1870 its elders heard about the Tambaran from refugees fleeing the Abelam, a neighbouring people who were expanding by war. They decided to copy it: fight fire with fire. So that part was on purpose. But they copied it wrong, in three ways, and the mistakes are what made it work: groups that cut across the clans, gods for the whole village, more grades of initiation. A century later, when the anthropologist Donald Tuzin showed the elders how neatly the cult wove their village together, they were as surprised as he was.[^tuzin]
 
-That's the pattern down the whole staircase. People were trying things, of course. But nobody sat down and planned the state. A threat, the land and war did the selecting. Groups that could cooperate at scale beat groups that couldn't, and the ones that lost were absorbed, or copied the winners.
+That's the pattern down the whole staircase, turn after turn. A push came. People tried things, of course. But nobody sat down and planned the state. War did the selecting. Groups that could cooperate at scale beat groups that couldn't, and the losers were absorbed, or copied the winners.
 
-War is the clearest case. New military technology raises the scale of war: the chariot, then cavalry, then iron weapons cheap enough to arm a whole army. As the scale of war rises, small groups get absorbed by big ones, and the states that survive are the ones that can raise, feed and pay big armies. The historical sociologist Charles Tilly put it in a line: war made the state, and the state made war.[^tilly] Call it the ratchet: it turns one way, towards bigger groups, and doesn't turn back.
+New military technology raises the scale of war: the chariot, then cavalry, then iron weapons cheap enough to arm a whole army. Small groups get absorbed by big ones, and the states that survive are the ones that can raise, feed and pay big armies. The historical sociologist Charles Tilly put it in a line: war made the state, and the state made war.[^tilly] Call it the ratchet: it turns towards bigger groups, and rarely turns back.
+
+And war tests the answers too. On Turchin's account, the empires that found a faith to bind them were the ones that lasted.
 
 ![Ramesses II in a horse-drawn chariot, drawing a bow, carved and painted on a temple wall](assets/ramesses-ii-chariot-abu-simbel.jpg)
 *Military technology raising the scale of war: Ramesses II in his chariot, attacking a Syrian fortress, from chapter 4. Great temple of Abu Simbel. Photo: Olaf Tausch, CC BY 3.0.*
@@ -240,7 +230,7 @@ This is the dark part, and I want to say it plainly. The thing that did the sele
 Then nuclear weapons changed what the contest is. The competition that built every rung so far hasn't stopped. But now, if it goes wrong, it isn't one side that loses. It's everyone.
 
 ![Line chart of nuclear warhead stockpiles: the world total climbs to about 70,000 in 1986, then falls to about 12,000](assets/nuclear-warhead-stockpiles-owid.png)
-*the contest turns existential. Nuclear warhead stockpiles, 1945–2026: tens of thousands at the peak, about 12,000 now. Our World in Data, from Federation of American Scientists data. CC BY 4.0.*
+*The contest turns existential. Nuclear warhead stockpiles, 1945–2026: tens of thousands at the peak, about 12,000 now. Our World in Data, from Federation of American Scientists data. CC BY 4.0.*
 
 And there's a second reason. Selection needs losers. It worked because there were many groups, and the ones that got it wrong could fail while others carried on. At the planet there is one group. There is no other planet to out-compete, and no second try.
 
@@ -248,11 +238,15 @@ So we can't wait for selection to find the answer.
 
 ### On purpose
 
-The next change has to be made on purpose. That sounds daunting. But we have done it before, more recently than you might think. People have set out to change what a whole society does, and done it, within a lifetime.
+The next turn has to be made on purpose. It's the same turn: a push, a problem, culture answers, rules finish. What changes is who does the selecting. So far it was war. From here it has to be us: persuasion first, then power.
+
+That sounds daunting. But we have done it before, more recently than you might think. People have set out to change what a whole society does, and done it, within a lifetime.
 
 How does that go?
 
 ## 6. Looking forward: how does change happen?
+
+Go back to one turn of the spiral. This half is about its lower part, culture answering and rules finishing, when people do it on purpose. Open that part out and it becomes a route: a few, the many, power, rules, everyone.
 
 > [!poll] Poll: Which comes first?
 > When a society changes its mind, which comes first: most people agreeing, or the law?
@@ -260,7 +254,7 @@ How does that go?
 
 Hold that one too.
 
-The first half looked back. This one looks forward: when people set out to change things on purpose, how does it go? I'm going to tell this half mostly through one story, because it's the best one I know: how Britain ended its slave trade. Other cases will come in from the side. At each step, watch what happens to the game.
+I'm going to tell this half mostly through one story, because it's the best one I know: how Britain ended its slave trade. Other cases will come in from the side. At each step, watch what happens to the game.
 
 <iframe src="assets/four-bands.html" width="100%" height="420" style="border:0" title="The few, the many, the indifferent and the opposed over time: a schematic"></iframe>
 *Schematic, not data: the few, the sympathetic many, the indifferent and the opposed over time. The few grow, sympathy spreads, the law passes, and the indifferent flip. Press play, or step through. Life Itself, CC BY 4.0.*
@@ -388,7 +382,7 @@ The few can tell the story. The many can sign. But to change the rules for every
 So the movement needed a way in, and it had one: William Wilberforce, the MP for Yorkshire, who brought a bill to end the trade to the House of Commons in 1791, lost, and brought it back nearly every year.
 
 ![Unfinished oil portrait of an elderly William Wilberforce, head tilted, against bare canvas](assets/wilberforce-lawrence-1828.jpg)
-*the way in. William Wilberforce, MP, in Thomas Lawrence's unfinished portrait of 1828. National Portrait Gallery, London, public domain.*
+*The way in. William Wilberforce, MP, in Thomas Lawrence's unfinished portrait of 1828. National Portrait Gallery, London, public domain.*
 
 Up to now the course has had two paths, bottom-up and top-down, and they've looked like a choice. Here they turn out to be one path. The bottom-up movement picks up the top-down tool.
 
@@ -410,7 +404,7 @@ A year later the full bill came to the Commons. It passed by 283 votes to 16. On
 Most of us didn't. When England's ban came in, in 2007, plenty of people predicted a law nobody would keep. Within months nearly every pub in the country was complying, and hardly anyone had to be fined.[^smoking]
 
 ![A wavy blue sign painted "No smoking" standing on a table in an empty London pub](assets/no-smoking-sign-london-pub-2007.jpg)
-*the sign that hardly needed enforcing. A London pub that went smoke-free early, May 2007, weeks before the national ban. Photo Mark Hillary, CC BY 2.0.*
+*The sign that hardly needed enforcing. A London pub that went smoke-free early, May 2007, weeks before the national ban. Photo Mark Hillary, CC BY 2.0.*
 
 Why was it so easy? Because of what a law does to the game.
 
@@ -456,7 +450,8 @@ That's the gradient from the start of the chapter, run forwards. A few people's 
         ▼
      culture (everyone)
         │
-        └─▶ round again
+        └─▶ a new scale, and
+            the next turn
 ```
 
 Culture starts. Rules finish.
@@ -522,7 +517,7 @@ France, 2018. Most French people say they want action on the climate. But a rise
 Or *Brown*, in 1954: the US Supreme Court declares segregated schools unconstitutional. Ten years later about one black child in a hundred in the South went to school with white children. What changed that was the Civil Rights Act of 1964, and federal money that could be withheld.[^rosenberg] A ruling with no one to enforce it taught very little.
 
 ![Soldiers of the 101st Airborne with rifles escort a small group of Black students up the steps of Central High School, Little Rock](assets/little-rock-nine-escort-1957.jpg)
-*what enforcing* Brown *took. Paratroopers of the 101st Airborne escort nine Black students into Central High School, Little Rock, September 1957. US Army photo, public domain.*
+*What enforcing* Brown *took. Paratroopers of the 101st Airborne escort nine Black students into Central High School, Little Rock, September 1957. US Army photo, public domain.*
 
 In the game's terms: a law can turn a battle line into no dilemma at all, but only if enough people will play along. A law too far ahead of the many has to be held up by force alone, and chapter 4 showed where that goes.
 
@@ -534,7 +529,7 @@ Take that to the limit, and you get a strict test.
 > You're parachuted into a country with the power to write any rules you like, but none of the culture behind them. Say, a new constitution in Iraq after 2003. Does it work?
 
 ![Close-up of a man's hand, the index finger stained dark with voting ink](assets/iraq-referendum-inked-finger-mosul-2005.jpg)
-*the strict test made concrete. A voter's inked finger after the constitutional referendum, Mosul, 15 October 2005. US Army photo, Spc. Jeffery Sandstrum. Public domain.*
+*The strict test made concrete. A voter's inked finger after the constitutional referendum, Mosul, 15 October 2005. US Army photo, Spc. Jeffery Sandstrum. Public domain.*
 
 Mostly it doesn't. Iraq isn't a clean test: the constitution came with an occupation and a civil war. But the same lesson turns up, more quietly, whenever countries copy institutions wholesale. The anti-corruption agency, the procurement law, the independent central bank arrive on paper and change little in practice.[^mimicry]
 
@@ -609,12 +604,16 @@ But look at what Atatürk was doing. He wasn't only passing laws. He was rewriti
 
 That's chapter 4's lesson again: force never worked alone. The kings needed the gods. An elite can skip the few and the many at the start. It can't skip them at the end. If its rules are going to last, it has to win the culture as well. Even then, what it is really doing is controlling the culture.
 
+And where did Atatürk get the wish in the first place? He grew up in Salonica, the most European city of the Ottoman Empire, went through military schools built on European lines, and read the French thinkers.[^ataturk] The idea reached him the way ideas reach anyone: from other people. So even here the desire came from culture. Only the spreading was done by force.
+
+That does make "culture" hard to lose with, so hold me to the test from the first half: did the new way first appear among people with no power to impose it? For Atatürk's hat, no. That's the exception, and it lasts only where the culture is won afterwards.
+
 ### Rome, and the others
 
 Rome is the mixed case, and it's the one behind chapter 5's Church. For three centuries Christianity was a movement from below: teachers, small communities that looked after each other, a growing minority, perhaps a tenth of the empire by the year 300.[^rome] Then it got its step three, and it was an emperor: Constantine converted in 312. In 380 Theodosius made it the law. A few, a growing many, power, rules, and then the rules carried it to everyone. The route, with an emperor where the parliament would be.
 
 ![The colossal marble head of the emperor Constantine, eyes raised, in the courtyard of the Capitoline Museums](assets/constantine-colossal-head.jpg)
-*step three, in marble. The colossal head of Constantine, about 312–15, Capitoline Museums, Rome. Photo D. Benjamin Miller, public domain.*
+*Step three, in marble. The colossal head of Constantine, about 312–15, Capitoline Museums, Rome. Photo D. Benjamin Miller, public domain.*
 
 Meiji Japan, after 1868, is a top-down change that mostly stuck: a small group around the emperor abolished the samurai, built schools and an army, and remade the country in a generation. They, too, worked on the culture as hard as on the law.
 
@@ -622,11 +621,14 @@ Soviet atheism mostly didn't stick. Seventy years of rules, schools and punishme
 
 ### The wild card
 
-I've said almost nothing about technology in this half, and that's deliberate. In this story it's a wild card. It isn't a step on the route. It changes how hard each step is.
+I've said almost nothing about technology in this half, and that's deliberate. In this story it's a wild card. It isn't a step on the route. It turns up alongside, and it can play four different roles.
 
-- **It loosens the problem.** If less is being asked of people, a smaller coalition will do.
-- **It sees.** Rules can be enforced.
-- **It spreads.** Print, television, social media: fast, and often shallow.
+- **It can trigger the problem.** Nuclear weapons, AI: that was the push in the first half.
+- **It can loosen it.** Cheap solar: less is asked of people, so a smaller coalition will do.
+- **It can help solve it.** It sees, so rules can be enforced. It binds a promise. It spreads an idea: print, television, social media, fast and often shallow.
+- **It can make it worse.** More reach, faster races, and the other side has it too.
+
+When you work through a case, ask which of the four technology is playing. Often it's more than one.
 
 On spreading: the abolitionists had the printing press. The American civil rights movement had television. On 7 March 1965 marchers at Selma, Alabama, were beaten by state troopers, and that night the pictures were in tens of millions of living rooms. The Voting Rights Act was law five months later.[^selma]
 
@@ -636,7 +638,7 @@ https://www.youtube.com/watch?v=snx58o2kwoc&t=0s
 
 Social media spreads faster still, and Egypt shows the catch: it can fill a square before anyone has built an organisation.
 
-Two warnings. Technology serves both sides. And mostly it just turns up: nobody on the route ordered it.
+Two warnings. Technology serves both sides: that's the fourth role. And mostly it just turns up: nobody on the route ordered it.
 
 But sometimes the route makes the technology. Germany had an anti-nuclear and environmental movement in the 1970s: a few. It became a party, the Greens, in 1980. Laws followed, in 1990 with backing across the parties, and in 2000 with the Greens in government, that paid anyone who put solar panels on a roof a fixed price for the power. That made a market, the market brought the factories, and the price of solar power fell and fell, for everyone on earth.[^solar] A movement, then a law, then a technology that loosened the problem for the whole world.
 
@@ -651,13 +653,13 @@ Two polls to come back to, from the start of each half.
 
 The first: what did most of the lifting?
 
-My reading. Look back down the stairs and force, rules and technology often moved first: the raids at Ilahita, the tax rolls in the first states, the Church's rules. Nobody chose the order. But they held only where they formalised a culture already there, or as they became one. The Tambaran lasted as long as people believed in it; the trust the Habsburg bureaucracy built outlived the empire. What lasts is what people come to want.
+My reading. Look back down the stairs and each of the four had its job. A push came first: the raids at Ilahita, the horse on the steppe, an empire grown too big to hold by force, and at the root of Henrich's turn a belief. Nobody chose it. Culture answered: the cult, the teachers. Rules made it hold. And they held only where they formalised a culture already there, or as they became one. The Tambaran lasted as long as people believed in it; the trust the Habsburg bureaucracy built outlived the empire. What lasts is what people come to want.
 
 ### Looking forward
 
 The second: which comes first, opinion or the law?
 
-Each in turn, and in an order. When people set out to change things on purpose, culture starts and rules finish. A few, then the many, then power, then rules, and the rules carry it to everyone.
+Each in turn, and in an order. It's the same turn, made on purpose. When people set out to change things, culture starts and rules finish. A few, then the many, then power, then rules, and the rules carry it to everyone.
 
 That's a thesis, not a law of history. You've seen where it fails. Push on it.
 
@@ -676,8 +678,9 @@ Now look again at every run of the route in this chapter. Each one went through 
 
 > [!key] Key ideas
 > - Institutions are culture that has grown roles. The test: is there a role whose job it is, and would it survive the people now in it?
-> - It's a loop, not a ladder: where you start the story decides what looks like the cause.
-> - The climb so far mostly evolved, with war and competition doing the selecting. With nuclear weapons and one planet, that road is closed. The next change has to be made on purpose.
+> - It's a spiral, not a ladder: the world pushes, culture answers, rules finish, and the new scale brings the next push. Up in scale, not in goodness.
+> - Two kinds of start: technology, or another shift, often triggers the problem. Culture is the key to solving it.
+> - The climb so far mostly evolved, with war and competition doing the selecting. With nuclear weapons and one planet, that road is closed. The next turn has to be made on purpose.
 > - Change made on purpose tends to run a route: a few who care, the sympathy of the many, power, rules, and then the rules carry it to everyone. Culture starts, rules finish.
 > - Most people aren't opposed. They're waiting to see who else moves.
 > - It breaks when the law gets too far ahead of the many, when rules arrive with none of the culture, or when the many move with no one organised. And the other side can run it too.
@@ -692,8 +695,10 @@ Some material from the first run of this chapter now lives on [the first-run int
 
 
 [^culture]: Henrich, *The Secret of Our Success* (2016) and *The WEIRDest People in the World* (2020): culture as information acquired by learning from others (beliefs, values, practices, rituals, know-how, norms). Institutions, on this view, are a product of culture.
-[^loop]: The chain is Henrich's (2020, chs. 5–7 and 9–10; Schulz et al., *Science*, 2019). He argues that Protestantism, by pushing literacy, deepened the psychology the Church's rules began (ch. 1). That print helped the Reformation spread is Elizabeth Eisenstein's argument (*The Printing Press as an Agent of Change*, 1979). Drawing it as a closed loop is our reading.
-[^ar]: Daron Acemoglu and James Robinson, *Why Nations Fail* (2012), ch. 2, rejects the "culture hypothesis". Their later book, *The Narrow Corridor* (2019), draws something closer to a loop, a race between the state and society, though they would still start it with power, not belief.
+[^chain]: The chain is Henrich's (2020, chs. 5–7 and 9–10; Schulz et al., *Science*, 2019). He argues that Protestantism, by pushing literacy, deepened the psychology the Church's rules began (ch. 1). That print helped the Reformation spread is Elizabeth Eisenstein's argument (*The Printing Press as an Agent of Change*, 1979). Reading it as a spiral, back round to belief one floor up, is ours.
+[^source]: Henrich (2020), ch. 5: religious groups across the ancient world tried many different marriage rules, and the Western Church's "marriage and family programme" was the extreme one; it spread because it paid, not because anyone foresaw the result. The rules themselves were made by councils of bishops. The Council of Elvira in Spain (about 305; dates given run from 295 to 314) barred a widower from marrying his dead wife's sister (canon 61). The Council of Epaone in Burgundy (517) issued the first wide incest canons, which reached cousins. The ban reached sixth cousins in the eleventh century. A rival reading is that the rules served the Church's own interest: fewer heirs meant more land left to the Church. That is Jack Goody, *The Development of the Family and Marriage in Europe* (1983); reviewers such as Maurice Bloch (*London Review of Books*, 1984) doubted the evidence for the motive.
+[^ar]: Daron Acemoglu and James Robinson, *Why Nations Fail* (2012), ch. 2, rejects the "culture hypothesis". Their later book, *The Narrow Corridor* (2019), draws a race between the state and society, each driving the other on, though they would still start it with power, not belief.
+[^horse]: Peter Turchin, *Ultrasociety* (2016), ch. 9, as in chapter 4: the bitted bridle and cavalry from about 1000 BCE, then mounted archers from the steppe; the Achaemenid Persian, Mauryan, Han and Roman empires, of 25 to 60 million people each; and multi-ethnic empires that size needing universal religions. Turchin dates the bit and bridle to about 1000 BCE (mounted warfare developed on the Pontic–Caspian steppe between about 1200 and 800 BCE), and the Axial Age to about 800–200 BCE, with the largest empires some centuries after cavalry spread. Ashoka turned to Buddhism in the years after his war on Kalinga, about 261 BCE (his Rock Edict 13). Emperor Wu of Han set up official posts for the Five Classics in 136–135 BCE, the traditional start of Confucianism as state doctrine; how complete that "victory" was is debated. Theodosius made Christianity Rome's religion in 380 (the Edict of Thessalonica). The link from the steppe to the religions is contested: chapter 4 gives the rival account, that rising wealth did it. And the order isn't always culture first. In the first states force and the tax roll seem to have come before the gods who bound the king (chapter 4).
 [^tuzin]: Donald Tuzin, *The Ilahita Arapesh* (1976) and *Social Complexity in the Making* (2001), as told in Henrich (2020), ch. 3, pp. 94–95: the cult copied from the Abelam around 1870, the three copying errors, and the elders' surprise. Chapter 3 has the full story. That groups are selected for their culture ("cultural group selection") is a live hypothesis, not settled; chapter 3 gives the critique.
 [^tilly]: Charles Tilly, "Reflections on the history of European state-making" (1975) and *Coercion, Capital, and European States, AD 990–1990* (1990). Peter Turchin and colleagues, "Disentangling the evolutionary drivers of social complexity", *Science Advances* (2022), using the Seshat databank, find military technology, with farming productivity, the strongest predictor of social complexity. No single weapon did it: Lynn White's claim that the stirrup created feudalism (1962) was answered by Sawyer and Hilton (1963). It's the competition, not the gadget.
 [^hochschild]: The story of the committee throughout this chapter follows Adam Hochschild, *Bury the Chains: The British Struggle to Abolish Slavery* (2005). The twelve: nine Quakers and three Anglicans, among them Clarkson and Granville Sharp. See also Christopher Leslie Brown, *Moral Capital* (2006), on why it started when it did.
@@ -721,6 +726,7 @@ Some material from the first run of this chapter now lives on [the first-run int
 [^doubt]: Brown & Williamson memo, "Smoking and health proposal" (1969). Naomi Oreskes and Erik Conway, *Merchants of Doubt* (2010), on the same method carried over to climate. On Reconstruction and its undoing: Eric Foner, *Reconstruction: America's Unfinished Revolution* (1988).
 [^compensation]: The Slavery Abolition Act 1833 and the Slave Compensation Act 1837. The records are online at University College London's Legacies of British Slavery project. The £20 million was about 40% of government spending that year (total spending in 1833 was £48.8 million: Full Fact, "Slavery Abolition Act loan"; UCL gives the same share).
 [^hat]: The Hat Law of 25 November 1925. Resisters were tried by the Independence Tribunals and some were executed, among them the cleric İskilipli Atıf Hoca, hanged on 4 February 1926 for a pamphlet against the hat written before the law. See Erik Zürcher, *Turkey: A Modern History*.
+[^ataturk]: Andrew Mango, *Atatürk* (1999): born in Salonica in 1881; military schools in Salonica and Monastir, then the War College in Istanbul. At Monastir a classmate, Ali Fethi (Okyar), is said to have introduced him to Voltaire and Rousseau; Comte's positivism shaped Kemalism later. The Meiji leaders were the same: the Iwakura Mission (December 1871 to September 1873) took about half the government's senior leaders on a tour of America and Europe.
 [^rome]: Rodney Stark, *The Rise of Christianity* (1996), for the estimate of about a tenth by 300; it is contested. Other estimates run from 5% to 15% (Bart Ehrman). The emperor Julian tried to reverse the change in 361–63 and failed.
 [^selma]: "Bloody Sunday", 7 March 1965; ABC broke into its Sunday night film to show the footage. The Voting Rights Act was signed on 6 August 1965.
 [^solar]: Gregory Nemet, *How Solar Energy Became Cheap* (2019). The laws are the 1990 feed-in law (*Stromeinspeisungsgesetz*) and the 2000 Renewable Energy Sources Act (EEG); much of the manufacturing then moved to China.
