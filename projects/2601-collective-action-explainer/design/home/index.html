@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>collectiveaction.fyi home (B)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..650;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE plain and energetic, a 1930s picture-statistics poster set as a newspaper page
+   IDEA Gerd Arntz / Isotype: the trap is one figure repeated; the way out is the same figures joined
+   PICTURE the figures: a row in the hero, men as numbers for the scale, joined figures for the escapes
+   COLOUR AND TYPE ochre #d6a12b and ink #171510 on paper #fbfaf5; Archivo 900 condensed headlines; body and nav fonts switchable
+   LAYOUT 1200px grid: section titles in a left third, text at ~65ch in the right two thirds; bands full width */
+:root{--och:#d6a12b;--och-2:#f2e2b6;--ink:#171510;--paper:#fbfaf5;--mut:#5f5a4f;--rule:#d9d3c3;
+--body:"Source Serif 4",Georgia,serif;--navf:"Jost",system-ui,sans-serif;--disp:"Archivo","Arial Narrow",sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 var(--body);overflow-x:clip}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 max(4vw,20px)}
+svg.ic{display:block}
+
+/* navbar (maps to Flowershow .site-navbar) */
+.nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--ink)}
+.nav .w{display:flex;align-items:center;gap:28px;height:64px}
+.wm{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font-family:var(--navf);font-weight:var(--wmw,600);font-size:19px;letter-spacing:var(--wmls,-.005em);font-stretch:var(--wms,100%)}
+.wm .mk{width:32px;height:32px;flex:none}
+.links{display:flex;gap:24px;font-family:var(--navf);font-weight:500;font-size:16px;font-stretch:var(--wms,100%)}
+.links a{text-decoration:none}.links a:hover{text-decoration:underline}
+.srch{display:flex;align-items:center;gap:8px;width:170px;height:34px;padding:0 10px;border:1.5px solid var(--ink);border-radius:4px;font:14px var(--navf);color:var(--mut)}
+.srch kbd{margin-left:auto;font:12px var(--mono)}
+
+/* hero */
+.hero{background:var(--och)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;min-height:min(78vh,640px);align-items:center}
+.hero .t{padding:64px 0 56px}
+h1{font:900 clamp(44px,6vw,80px)/.92 var(--disp);font-stretch:70%;letter-spacing:-.01em;margin:0 0 28px;text-wrap:balance}
+h1 .trap{display:inline-block;margin-top:.16em;background:var(--ink);color:var(--och);padding:.02em .1em .07em}
+.lede{font-size:21px;line-height:1.5;margin:0 0 18px;max-width:34rem}
+.dp{font:15px/1.4 var(--mono);margin:0 0 30px}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);font:800 17px/1 var(--disp);font-stretch:88%;padding:15px 20px;text-decoration:none}
+.btn.och{background:var(--och);color:var(--ink)}
+.hero .fig{align-self:end;padding-top:48px}
+.hero .fig svg{width:100%;height:auto;display:block}
+
+/* sections */
+section{padding:clamp(48px,7vw,96px) 0}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px)}
+.row>.hd{position:relative}
+.row>.hd>div{position:sticky;top:96px}
+h2{font:900 clamp(32px,3.6vw,46px)/.98 var(--disp);font-stretch:72%;letter-spacing:-.005em;margin:0 0 12px;text-wrap:balance}
+.hd p{color:var(--mut);font-size:17px;margin:0}
+.bd>p{max-width:40rem;margin:0 0 18px}
+.bd>p:last-child{margin-bottom:0}
+h3{font:800 22px/1.2 var(--disp);font-stretch:85%;margin:0 0 6px}
+.band{background:var(--och)}
+.band .hd p{color:var(--ink)}
+.tint{background:var(--och-2)}
+
+/* five lines */
+.five{list-style:none;counter-reset:n;margin:0;padding:0;max-width:44rem}
+.five li{counter-increment:n;display:grid;grid-template-columns:2.4rem minmax(0,1fr);padding:12px 0;border-top:1.5px solid var(--ink);font-size:19px}
+.five li:last-child{border-bottom:1.5px solid var(--ink)}
+.five li::before{content:counter(n);font:900 26px/1.1 var(--disp);font-stretch:72%}
+
+/* ledger */
+.led{list-style:none;margin:0 0 28px;padding:0;border-top:3px solid var(--ink)}
+.led li{display:grid;grid-template-columns:7rem minmax(0,1fr) 5rem;gap:20px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.yr{font:500 16px/1.3 var(--mono)}.yr small{display:block;color:var(--mut);font-size:13px}
+.led p{margin:0 0 8px;font-size:17px}
+.led h3 a{text-decoration:none}.led h3 a:hover{text-decoration:underline}
+.why{display:inline;background:var(--och-2);padding:1px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.why b{font-family:var(--disp);font-stretch:85%;font-weight:800}
+.res{text-align:right;font:900 22px/1 var(--disp);font-stretch:72%;text-transform:lowercase}
+.defs{padding:clamp(56px,8vw,112px) 0;border-top:10px solid var(--ink)}
+.kick{font:800 20px/1.2 var(--disp);font-stretch:85%;margin:0 0 14px}
+.def{font:900 clamp(34px,4.6vw,64px)/1.02 var(--disp);font-stretch:72%;margin:0;max-width:22ch;text-wrap:balance}
+
+/* men as numbers */
+.scale{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.scale li{border-top:3px solid var(--ink);padding-top:12px}
+.scale svg{display:block;width:100%;height:auto;margin-bottom:10px}
+.scale b{display:block;font:900 clamp(34px,3.6vw,48px)/1 var(--disp);font-stretch:70%;font-variant-numeric:tabular-nums}
+.scale span{display:block;font-size:16px;line-height:1.35;margin-top:4px}
+
+/* issues */
+.iss{list-style:none;margin:0 0 40px;padding:0;border-top:3px solid var(--ink)}
+.iss a{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) 2rem;gap:24px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.iss a:hover{background:var(--och-2)}
+.iss b{font:900 clamp(28px,3vw,38px)/1 var(--disp);font-stretch:72%}
+.iss span{font-size:17px}
+.iss i{font:900 26px/1 var(--disp);font-style:normal;text-align:right}
+.cmp-s{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:30rem;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid var(--rule)}
+thead th{vertical-align:bottom;font:800 17px/1.2 var(--disp);font-stretch:85%;border-bottom:3px solid var(--ink)}
+thead th.cw{background:var(--och);padding:11px 8px}
+tbody th{font:800 16px/1.3 var(--disp);font-stretch:85%;width:30%}
+td.cw{background:var(--och-2);padding-left:8px}
+
+/* escapes */
+.esc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin:0 0 28px}
+.esc>div{padding:18px 0;border-top:1.5px solid var(--ink)}
+.esc h3 a{text-decoration:none}.esc h3 a:hover{text-decoration:underline}
+.esc p{font-size:16.5px;margin:0}
+.tag{display:inline-block;margin-bottom:8px;font:600 13px/1 var(--mono);background:var(--ink);color:var(--och);padding:5px 7px}
+.esc-s{padding-top:0}
+.joined{display:block;width:100%;max-width:900px;height:auto;margin:0 0 clamp(40px,6vw,80px);padding-top:clamp(48px,7vw,96px)}
+.moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin:0 0 28px}
+.moves>div{border-top:8px solid var(--ink);padding-top:14px}
+.moves p{margin:0;font-size:17px}
+
+/* course */
+.qs3{list-style:none;margin:0 0 32px;padding:0}
+.qs3 li{padding:16px 0;border-top:1.5px solid var(--ink)}
+.qs3 a{text-decoration:none}.qs3 a:hover h3{text-decoration:underline}
+.qs3 p{margin:0;font-size:16.5px;color:var(--mut)}
+
+/* footer (maps to Flowershow .site-footer) */
+footer{background:var(--ink);color:#e9e4d6;padding:56px 0 40px;font-size:16px}
+footer .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px}
+footer .aka{font:14px/1.6 var(--mono);color:#b9b2a0;margin:0 0 14px}
+footer p{margin:0 0 12px;max-width:40rem}
+footer a{color:#fff}
+footer .wm{color:#fff}
+
+/* option switcher (mockup only) */
+.opts{position:fixed;left:12px;bottom:12px;z-index:20;background:#fff;border:1.5px solid var(--ink);border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.18);font:14px/1.3 system-ui,sans-serif;max-width:calc(100vw - 24px)}
+.opts summary{cursor:pointer;padding:10px 14px;font-weight:600}
+.opts .in{padding:4px 14px 14px;display:grid;gap:10px;max-width:420px}
+.opts .g{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.opts .g>span{width:100%;font-size:12px;color:#666}
+.opts button{font:13px system-ui,sans-serif;min-height:34px;padding:6px 10px;border:1px solid #bbb;border-radius:5px;background:#fff;cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.opts button.mkb{padding:4px}
+.opts button.mkb svg{width:26px;height:26px}
+.opts .rec{font-size:12px;color:#666}
+
+@media(max-width:860px){
+.links,.srch{display:none}
+.hero .w{grid-template-columns:1fr;min-height:0;gap:0}
+.hero .t{padding:40px 0 8px}
+.hero .fig{padding-top:24px}
+.hero .fig svg{max-width:420px;margin-left:auto}
+.row,footer .w{grid-template-columns:1fr}
+.row>.hd>div{position:static}
+.led li{grid-template-columns:minmax(0,1fr);gap:4px}
+.yr{display:flex;gap:10px;align-items:baseline}.yr small{display:inline}
+.led .res{grid-row:1;justify-self:end;margin-top:-1.4em}
+.cmp-s table{min-width:0}.cmp-s thead{display:none}.cmp-s tr{display:grid;padding:10px 0;border-bottom:1px solid var(--rule)}.cmp-s th,.cmp-s td{border:0;padding:2px 0;width:auto}.cmp-s td::before{content:attr(data-l) ": ";font:800 15px var(--disp);font-stretch:85%}.cmp-s td.cw{background:none;padding-left:0}
+.scale{grid-template-columns:repeat(2,minmax(0,1fr))}
+.iss a{grid-template-columns:minmax(0,1fr) 2rem;gap:6px 16px}
+.iss span{grid-column:1}
+.iss i{grid-row:1;grid-column:2}
+.esc,.moves{grid-template-columns:1fr}
+}
+@media(max-width:860px){.nav .menu{display:block}}
+.nav .menu{display:none;font:600 15px var(--navf)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="man" viewBox="0 0 24 60"><rect x="6" y="2" width="12" height="5" rx="1.5"/><rect x="6" y="6" width="16" height="2"/><rect x="7.5" y="9" width="9" height="9" rx="3"/><rect x="7" y="20" width="10" height="22"/><rect x="2.8" y="20" width="3.4" height="20" rx="1"/><rect x="17.8" y="20" width="3.4" height="20" rx="1"/><rect x="7" y="42.8" width="4.6" height="17.2"/><rect x="12.4" y="42.8" width="4.6" height="17.2"/></symbol>
+<symbol id="bust" viewBox="0 0 24 24"><rect x="4" y="2" width="14" height="6" rx="2"/><rect x="4" y="7" width="19" height="2.4"/><rect x="5.5" y="10.5" width="11" height="10" rx="3.5"/></symbol>
+<symbol id="m1" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><use href="#man" x="10" y="3" width="12" height="26" fill="#171510"/></symbol>
+<symbol id="m2" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#171510"/><use href="#man" x="10" y="3" width="12" height="26" fill="#d6a12b"/></symbol>
+<symbol id="m3" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><g fill="#171510"><use href="#man" x="2" y="7" width="9.4" height="21"/><use href="#man" x="11.3" y="7" width="9.4" height="21"/><use href="#man" x="20.6" y="7" width="9.4" height="21"/></g></symbol>
+<symbol id="m4" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><g fill="#171510"><use href="#man" x="3" y="5" width="11" height="24"/><use href="#man" x="18" y="5" width="11" height="24"/><rect x="11.8" y="20.6" width="8.4" height="2"/></g></symbol>
+<symbol id="m5" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><use href="#bust" x="4" y="5" width="24" height="24" fill="#171510"/></symbol>
+<symbol id="m6" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#171510"/><text x="16" y="23.5" text-anchor="middle" font-family="Archivo" font-weight="900" font-stretch="70%" font-size="21" fill="#d6a12b" style="font-stretch:70%">ca</text></symbol>
+<pattern id="p200" width="8.8" height="22" patternUnits="userSpaceOnUse"><use href="#man" width="8.8" height="22"/></pattern>
+<pattern id="p10k" width="3.3" height="8.25" patternUnits="userSpaceOnUse"><use href="#man" width="3.3" height="8.25"/></pattern>
+<pattern id="p8bn" width="1.1" height="2.75" patternUnits="userSpaceOnUse"><use href="#man" width="1.1" height="2.75"/></pattern>
+</defs></svg>
+
+<header class="nav"><div class="w">
+<a class="wm" href="#"><svg class="mk ic" viewBox="0 0 32 32"><use class="mkuse" href="#m1"/></svg>collectiveaction.fyi</a>
+<nav class="links" aria-label="Main"><a href="#">Climate</a><a href="#">AI race</a><a href="#">Arms race</a><a href="#">Course</a><a href="#">Wiki</a></nav>
+<span class="srch">Search…<kbd>⌘K</kbd></span>
+<span class="menu">Menu</span>
+</div></header>
+
+<main>
+<div class="hero"><div class="w">
+<div class="t">
+<h1>Everyone's being rational. <span class="trap">That's the trap.</span></h1>
+<p class="lede">Nobody wants a hotter planet or a reckless race to build AI. We're getting both, and you're right to be angry about it. But fools and villains don't explain it. Each country, company and person is making the choice that makes sense where they stand, and the sum of those choices is a disaster nobody chose.</p>
+<p class="dp">it has a name. and people have escaped it before.</p>
+<a class="btn" href="#five">The whole page in five lines ↓</a>
+</div>
+<div class="fig"><svg viewBox="0 0 270 136" role="img" aria-label="Five identical figures standing in a row"><g fill="#171510"><use href="#man" x="0" width="54" height="136"/><use href="#man" x="54" width="54" height="136"/><use href="#man" x="108" width="54" height="136"/><use href="#man" x="162" width="54" height="136"/><use href="#man" x="216" width="54" height="136"/></g></svg></div>
+</div></div>
+
+<section id="five"><div class="w row">
+<div class="hd"><div><h2>The whole page in five lines</h2><p>For when you have thirty seconds.</p></div></div>
+<div class="bd"><ol class="five">
+<li>We keep getting outcomes nobody wants: a hotter planet, an AI race, empty seas.</li>
+<li>Each player is doing what makes sense for them. Added up, it's a disaster. That's a collective action problem.</li>
+<li>So replacing the people in charge rarely fixes it. The game has to change.</li>
+<li>People have changed it before: a Swiss village, the hole in the ozone layer, smallpox.</li>
+<li>The big ones need a breakthrough in cooperation. More blame won't get us there.</li>
+</ol></div>
+</div></section>
+
+<section class="tint"><div class="w row">
+<div class="hd"><div><h2>Three disasters nobody chose</h2><p>A battlefield, a fishery and the internet. Watch for what they have in common.</p></div></div>
+<div class="bd">
+<ol class="led">
+<li><div class="yr">2014<small>Mosul</small></div><div><h3><a href="#">About 1,500 fighters take a city from an army many times their size</a></h3><p>The soldiers weren't cowards. Each saw others leaving, took off his uniform and went too.</p><p class="why"><b>Made sense:</b> nobody wants to be the last one standing.</p></div><div class="res">fell</div></li>
+<li><div class="yr">1992<small>Newfoundland</small></div><div><h3><a href="#">A fishery worked for five centuries is closed</a></h3><p>Cod had fed the coast for generations. Every boat reasoned the same way, and the fish ran out. Some 30,000 people lost their work overnight.</p><p class="why"><b>Made sense:</b> the fish I leave, someone else takes.</p></div><div class="res">closed</div></li>
+<li><div class="yr">2014<small>Heartbleed</small></div><div><h3><a href="#">A bug exposes much of the internet</a></h3><p>The security software much of the web relied on was kept going by about one full-time developer and $2,000 a year in donations. Every big company used it.</p><p class="why"><b>Made sense:</b> why pay for something you already get free?</p></div><div class="res">broke</div></li>
+</ol>
+<p>Nobody in those stories was stupid, and nobody wanted the ending. That's the shape. It has a name.</p>
+</div>
+</div></section>
+
+<section class="defs"><div class="w"><p class="def">A collective action problem: we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p></div></section>
+
+<section class="band"><div class="w row">
+<div class="hd"><div><h2>Same game, bigger number</h2><p>Start with a shared kitchen. Everyone wants it clean; nobody wants to be the one who always cleans. With four flatmates you can talk it through, notice who skips, and nag. It mostly works.</p></div></div>
+<div class="bd">
+<ul class="scale">
+<li><svg viewBox="0 0 88 56" aria-hidden="true"><g fill="#171510"><use href="#man" x="0" width="22" height="55"/><use href="#man" x="22" width="22" height="55"/><use href="#man" x="44" width="22" height="55"/><use href="#man" x="66" width="22" height="55"/></g></svg><b>4</b><span>flatmates and the washing-up</span></li>
+<li><svg viewBox="0 0 88 56" aria-hidden="true"><rect width="88" height="56" fill="url(#p200)"/></svg><b>200</b><span>households and the street's litter</span></li>
+<li><svg viewBox="0 0 88 56" aria-hidden="true"><rect width="88" height="56" fill="url(#p10k)"/></svg><b>10,000</b><span>boats and a shared fishery</span></li>
+<li><svg viewBox="0 0 88 56" aria-hidden="true"><rect width="88" height="56" fill="url(#p8bn)"/></svg><b>8 bn</b><span>people and the climate</span></li>
+</ul>
+<p style="margin-top:28px">Add players and it gets harder: you can't see who skipped, you'll never meet most of them, and your own effort makes no visible difference. Same game. Same people, more or less. What changed was the number.</p>
+</div>
+</div></section>
+
+<section><div class="w row">
+<div class="hd"><div><h2>The biggest are happening now</h2><p>Each has its own page.</p></div></div>
+<div class="bd">
+<ul class="iss">
+<li><a href="#"><b>Climate</b><span>For 34 years almost every government has agreed it's dangerous. For 34 years emissions have risen.</span><i>→</i></a></li>
+<li><a href="#"><b>The AI race</b><span>The people building it say it could go badly wrong. Then they build it faster.</span><i>→</i></a></li>
+<li><a href="#"><b>Arms races</b><span>Each side arms because the other might. The one we have half escaped.</span><i>→</i></a></li>
+</ul>
+<p>Five questions tell you how hard a trap is to escape. Here's why the kitchen mostly works and the climate doesn't.</p>
+<div class="cmp-s"><table>
+<thead><tr><th></th><th>A shared kitchen</th><th class="cw">Climate</th></tr></thead>
+<tbody>
+<tr><th>How many players?</th><td data-l="Kitchen">Four</td><td class="cw" data-l="Climate">Two hundred governments, eight billion people</td></tr>
+<tr><th>Will they meet again?</th><td data-l="Kitchen">Every morning</td><td class="cw" data-l="Climate">Every year</td></tr>
+<tr><th>Can they see who cheats?</th><td data-l="Kitchen">Yes. The pan is right there.</td><td class="cw" data-l="Climate">Partly. Mostly self-reported.</td></tr>
+<tr><th>Can they punish it?</th><td data-l="Kitchen">Yes. Nagging works.</td><td class="cw" data-l="Climate">No</td></tr>
+<tr><th>Can anyone fix it alone?</th><td data-l="Kitchen">Yes, grudgingly</td><td class="cw" data-l="Climate">No</td></tr>
+</tbody></table></div>
+<p style="margin-top:20px">The AI race has far fewer players, which should make it easier. It isn't yet, and <a href="#">that page says why</a>.</p>
+</div>
+</div></section>
+
+<section class="tint esc-s"><div class="w"><svg class="joined" viewBox="0 0 270 70" role="img" aria-label="Five figures standing in a row, joined hand to hand"><g fill="#171510"><use href="#man" x="0" width="28" height="70"/><use href="#man" x="60" width="28" height="70"/><use href="#man" x="120" width="28" height="70"/><use href="#man" x="180" width="28" height="70"/><use href="#man" x="240" width="28" height="70"/><rect x="23" y="44" width="42" height="3"/><rect x="83" y="44" width="42" height="3"/><rect x="143" y="44" width="42" height="3"/><rect x="203" y="44" width="42" height="3"/></g></svg></div><div class="w row">
+<div class="hd"><div><h2>People have got out before</h2><p>Six escapes, from one village to the whole planet.</p></div></div>
+<div class="bd">
+<div class="esc">
+<div><span class="tag">centuries</span><h3><a href="#">Törbel, 1517</a></h3><p>A Swiss village sharing one mountain pasture made a rule: nobody sends up more cows than they can feed through the winter on their own hay. Grass eaten is hard to see. Cows and hay are not.</p></div>
+<div><span class="tag">held</span><h3><a href="#">The trenches, 1915–16</a></h3><p>On quiet stretches of the Western Front, enemy units learned to shoot to miss, because they'd be facing each other again tomorrow. It took orders from high command to stop it.</p></div>
+<div><span class="tag">stopped</span><h3><a href="#">A bank run, 2007</a></h3><p>Queues round the block outside Northern Rock. The government guaranteed every deposit and the queues went home.</p></div>
+<div><span class="tag">holding</span><h3><a href="#">The nuclear test ban, 1963</a></h3><p>Three nuclear powers, two of them bitter rivals, banned the tests each could detect from home. None has tested in the open air since.</p></div>
+<div><span class="tag">recovering</span><h3><a href="#">The ozone hole, 1987</a></h3><p>A treaty with a trade-ban stick, and a cheap substitute made by the same firms. The ozone layer is on track to recover.</p></div>
+<div><span class="tag">gone</span><h3><a href="#">Smallpox, 1980</a></h3><p>It killed perhaps 300 million people in the twentieth century. The US and the Soviet Union worked together to wipe it out, in the middle of the Cold War.</p></div>
+</div>
+<p>These were the doable ones: few players, cheating you could see, a stick, a cheap way out. But each of them looked impossible until it happened.</p>
+</div>
+</div></section>
+
+<section><div class="w row">
+<div class="hd"><div><h2>Change the game, not the people</h2><p>The escapes look different. The moves repeat.</p></div></div>
+<div class="bd">
+<div class="moves">
+<div><h3>Make cheating visible</h3><p>Törbel swapped grass nobody could measure for cows anyone could count. The test ban covered exactly the tests that could be detected.</p></div>
+<div><h3>Give the deal a stick</h3><p>The ozone treaty banned trade with countries that stayed out. A deal nobody can be punished for breaking is a wish.</p></div>
+<div><h3>Make cooperating cheap</h3><p>The ozone deal had a cheap substitute ready. When the right thing is also the cheap thing, going first stops being a sacrifice.</p></div>
+<div><h3>Make it safe to go first</h3><p>A guarantee ended the bank run in days. Many players hold back only because nobody else has moved.</p></div>
+</div>
+<p>Blame asks who the villain is. A more useful question: what would make cooperating the sensible choice for each player?</p>
+<p>Hard is not the same as hopeless. Climate and the AI race are bigger than anything on that list, and they need a breakthrough in cooperation. Knowing what kind of problem it is comes first.</p>
+</div>
+</div></section>
+
+<section class="band"><div class="w row">
+<div class="hd"><div><h2>There's a free course</h2><p>Want to understand it properly? <i>Intro to Collective Action</i>: eight chapters, free to read, with the stories, pictures and sources behind this page.</p></div></div>
+<div class="bd">
+<ul class="qs3">
+<li><a href="#"><h3>Why do armies, playgrounds and dictatorships collapse the same way?</h3><p>Chapter 0: one pattern, from the school bully to the Berlin Wall.</p></a></li>
+<li><a href="#"><h3>Why did enemy soldiers shoot to miss?</h3><p>Chapter 2: what small groups already know about making cooperation hold.</p></a></li>
+<li><a href="#"><h3>Eight billion people and nobody in charge. Where do we push?</h3><p>Chapter 6: rules with teeth, technology, and widening who counts as "us".</p></a></li>
+</ul>
+<a class="btn" href="#">Start the course →</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="w">
+<div><a class="wm" href="#"><svg class="mk ic" viewBox="0 0 32 32"><use class="mkuse" href="#m1"/></svg>collectiveaction.fyi</a></div>
+<div>
+<p class="aka">you may know it as: tragedy of the commons · free-rider problem · prisoner's dilemma · coordination failure · Moloch</p>
+<p>Look things up in the wiki: <a href="#">the many names for the same problem</a> · <a href="#">real cases, sorted by kind of trap</a> · <a href="#">Elinor Ostrom on governing the commons</a> · <a href="#">reading list</a> · <a href="#">all pages</a></p>
+<p>By Rufus Pollock and <a href="#">Life Itself</a>. Sources for every claim are on the pages each case links to.</p>
+</div>
+</div></footer>
+
+<details class="opts"><summary>Mockup options</summary><div class="in">
+<div class="g" id="gb"><span>Body font (reading text)</span></div>
+<div class="g" id="gn"><span>Navbar and wordmark font</span></div>
+<div class="g" id="gm"><span>Mark (logo and favicon)</span></div>
+<div class="rec">My picks: Newsreader body · Jost nav · mark 1. Jost is a Futura revival, and Futura was the Isotype lettering.</div>
+</div></details>
+
+<script>
+{
+const B=[['Source Serif 4 (now)','"Source Serif 4",Georgia,serif'],['IBM Plex Serif','"IBM Plex Serif",Georgia,serif'],['Newsreader','"Newsreader",Georgia,serif'],['Literata','"Literata",Georgia,serif'],['Jost (sans)','"Jost",system-ui,sans-serif'],['IBM Plex Sans','"IBM Plex Sans",system-ui,sans-serif']];
+const N=[['Jost','"Jost",system-ui,sans-serif','600','-.005em','100%'],['Archivo condensed','"Archivo",sans-serif','800','0','80%'],['IBM Plex Sans','"IBM Plex Sans",sans-serif','600','-.01em','100%'],['IBM Plex Mono','"IBM Plex Mono",monospace','500','-.02em','100%']];
+const M=['m1','m2','m3','m4','m5','m6'];
+const r=document.documentElement.style;
+function grp(id,items,label,apply,start){const g=document.getElementById(id);items.forEach((it,i)=>{const b=document.createElement('button');b.type='button';label(b,it,i);b.addEventListener('click',()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');apply(it,i)});b.setAttribute('aria-pressed',i===start?'true':'false');g.appendChild(b)});apply(items[start],start)}
+grp('gb',B,(b,it)=>{b.textContent=it[0];b.style.fontFamily=it[1]},it=>r.setProperty('--body',it[1]),2);
+grp('gn',N,(b,it)=>{b.textContent=it[0];b.style.fontFamily=it[1]},it=>{r.setProperty('--navf',it[1]);r.setProperty('--wmw',it[2]);r.setProperty('--wmls',it[3]);r.setProperty('--wms',it[4])},0);
+grp('gm',M,(b,it,i)=>{b.className='mkb';b.setAttribute('aria-label','Mark '+(i+1));b.innerHTML='<svg viewBox="0 0 32 32"><use href="#'+it+'"/></svg>'},it=>document.querySelectorAll('.mkuse').forEach(u=>u.setAttribute('href','#'+it)),0);
+}
+</script>
+<script>{if(innerWidth>900)document.querySelector(".opts").open=true}</script>
+</body>
+</html>

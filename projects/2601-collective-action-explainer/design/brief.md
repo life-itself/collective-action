@@ -70,3 +70,14 @@ Decisions, in his words where they matter:
 - **Colours must change.** "the blue is horrible... the blue doesn't work". The red: "I kind of like the red... very strong, very almost like blood. It's maybe a bit intense." Think of a site style the way sshhole had yellow on black.
 
 So the fixed list loses the warm/cool hex values: colour is now open. Fonts and Earthrise stay.
+
+## Rufus's pick and round-2 notes (2026-12-04)
+
+- **Direction B, Arntz.** "like the landing page." Likes the Arntz hero h1 font. "i really like men as numbers."
+- Did not like A's black cover.
+- **Mark:** drop the Earthrise image as favicon and navbar logo; "maybe use the arntz man somehow"; try a few logo icon options. Earthrise can go elsewhere, "e.g. on course landing page".
+- **Fix:** "that's the trap" needs space from the line above.
+- **Fonts:** "we need a better font for navbar and wordmark". Body: "I wonder if we try plex serif or something or just a main font that has a bit more quality or character (do we go for serif or sans ... maybe try a few options there)".
+- Then roll out.
+
+Mockup with switchers for body font, nav font and mark: `home/index.html`.
