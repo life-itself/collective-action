@@ -19,11 +19,11 @@ showEditLink: false
 <section id="five"><div class="ca-w ca-row">
 <div class="hd"><div><h2>What is Moloch?</h2><p>The short version, in five lines.</p></div></div>
 <div class="bd"><ol class="five">
-<li>Moloch is a trap. Competing players can each get ahead by sacrificing something everyone values, so they all do. With many players and nobody able to stop alone, it's also called a multipolar trap.</li>
-<li>Once everyone has, nobody is ahead, and the thing they sacrificed is gone.</li>
-<li>The name comes from Scott Alexander's 2014 essay <i>Meditations on Moloch</i>, which took it from Allen Ginsberg's <i>Howl</i>, which took it from the Bible's Molech, linked to child sacrifice.</li>
-<li>It's the same structure economists call a collective action problem, a prisoner's dilemma or a race to the bottom.</li>
-<li>People have escaped it, and the escapes use the same few moves.</li>
+<li><span>Moloch is a trap. Competing players can each get ahead by sacrificing something everyone values, so they all do. With many players and nobody able to stop alone, it's also called a multipolar trap.</span></li>
+<li><span>Once everyone has, nobody is ahead, and the thing they sacrificed is gone.</span></li>
+<li><span>The name comes from Scott Alexander's 2014 essay <i>Meditations on Moloch</i>, which took it from Allen Ginsberg's <i>Howl</i>, which took it from the Bible's Molech, linked to child sacrifice.</span></li>
+<li><span>It's the same structure economists call a collective action problem, a prisoner's dilemma or a race to the bottom.</span></li>
+<li><span>People have escaped it, and the escapes use the same few moves.</span></li>
 </ol></div>
 </div></section>
 <section id="name" class="tint"><div class="ca-w ca-row">
