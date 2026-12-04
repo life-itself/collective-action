@@ -66,9 +66,6 @@
     ]
   },
   "sidebar": {
-    "paths": [
-      "/course"
-    ],
     "orderBy": "path"
   },
   "contentHide": [
@@ -81,7 +78,10 @@
     "/course/4-strangers-and-states/assets",
     "/course/5-modernitys-try/assets",
     "/course/5b-what-did-the-lifting/assets",
-    "/course/6-planetary-leap/assets"
+    "/course/6-planetary-leap/assets",
+    "/sandbox",
+    "/assets",
+    "/js"
   ],
   "head": "<script defer src=\"/js/house.js\"></script>",
   "siteName": "Collective Action",
