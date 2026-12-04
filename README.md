@@ -1,15 +1,15 @@
 ---
-title: "Collective action problems: everyone's being sensible, that's the trap"
+title: "Collective action problems: everyone's being rational, that's the trap"
 description: "Nobody wants a hotter planet or an AI race, and we're getting both. Why sensible choices add up to disasters nobody chose, and how people have got out before."
-image: /assets/og-home.png
+image: /assets/og-home.png?v=2
 layout: plain
 showToc: false
 showEditLink: false
 ---
-<div class="xp">
+<div class="xp xp-home">
 <div class="hero"><div class="wrap">
 <div class="eyebrow">collective action</div>
-<h1>Everyone's being sensible. <em>That's the trap.</em></h1>
+<h1>Everyone's being rational. <em>That's the trap.</em></h1>
 <p class="lede">Nobody wants a hotter planet or a reckless race to build AI. We're getting both, and you're right to be angry about it. But fools and villains don't explain it. Each country, company and person is making the choice that makes sense where they stand, and the sum of those choices is a disaster nobody chose.</p>
 <p class="deadpan">it has a name. and people have escaped it before.</p>
 <div class="tldr">
@@ -23,7 +23,7 @@ showEditLink: false
 </ol>
 </div>
 </div></div>
-<section id="disasters"><div class="wrap">
+<section id="disasters" class="band warm"><div class="wrap">
 <h2 class="sec">Three disasters nobody chose</h2>
 <p>A battlefield, a fishery and the internet. Watch for what they have in common.</p>
 <div class="ledger-head" aria-hidden="true"><span>Year</span><span>What happened, and why it made sense</span><span>Result</span></div>
@@ -52,7 +52,7 @@ showEditLink: false
 </ul>
 <p>Add players and it gets harder: you can't see who skipped, you'll never meet most of them, and your own effort makes no visible difference. Same game. Same people, more or less. What changed was the number.</p>
 </div></section>
-<section id="now"><div class="wrap">
+<section id="now" class="band warm"><div class="wrap">
 <h2 class="sec">The two biggest are happening now</h2>
 <div class="issues">
 <a class="issue" href="/climate"><span class="tag">read →</span><h3>Climate</h3><p>For 34 years almost every government has agreed it's dangerous. For 34 years emissions have risen.</p></a>
@@ -72,10 +72,10 @@ showEditLink: false
 </table></div>
 <p>The AI race has far fewer players, which should make it easier. It isn't yet, and <a href="/ai">that page says why</a>.</p>
 </div></section>
-<section id="escapes"><div class="wrap">
+<section id="escapes" class="band cool"><div class="wrap">
 <h2 class="sec">People have got out before</h2>
 <p>Six escapes, from one village to the whole planet.</p>
-<dl class="qs">
+<dl class="qs cards">
 <div class="q"><dt><a href="/course/2-village-toolkit">Törbel, 1517</a></dt><dd>A Swiss village sharing one mountain pasture made a rule: nobody sends up more cows than they can feed through the winter on their own hay. Grass eaten is hard to see. Cows and hay are not. The rule was still in force centuries later.</dd><span class="v ok">centuries</span></div>
 <div class="q"><dt><a href="/course/2-village-toolkit">The trenches, 1915–16</a></dt><dd>On quiet stretches of the Western Front, enemy units learned to shoot to miss, because they'd be facing each other again tomorrow. It took orders from high command to stop it.</dd><span class="v mid">held</span></div>
 <div class="q"><dt><a href="/course/1-basics">A bank run, 2007</a></dt><dd>Queues round the block outside Northern Rock: if everyone else is taking their money out, you'd better too. The government guaranteed every deposit and the queues went home.</dd><span class="v ok">stopped</span></div>
@@ -85,10 +85,10 @@ showEditLink: false
 </dl>
 <p>These were the doable ones: few players, cheating you could see, a stick, a cheap way out. But each of them looked impossible until it happened.</p>
 </div></section>
-<section><div class="wrap">
+<section id="moves" class="band cool"><div class="wrap">
 <h2 class="sec">Change the game, not the people</h2>
 <p>The escapes look different. The moves repeat.</p>
-<ul class="ways">
+<ul class="ways grid2">
 <li><h3>Make cheating visible</h3><p>Törbel swapped grass nobody could measure for cows anyone could count. The test ban covered exactly the tests that could be detected.</p></li>
 <li><h3>Give the deal a stick</h3><p>The ozone treaty banned trade with countries that stayed out. A deal nobody can be punished for breaking is a wish.</p></li>
 <li><h3>Make cooperating cheap</h3><p>The ozone deal had a cheap substitute ready. When the right thing is also the cheap thing, going first stops being a sacrifice.</p></li>
@@ -100,7 +100,7 @@ showEditLink: false
 <section id="course"><div class="wrap">
 <h2 class="sec">Want to understand it properly? There's a free course.</h2>
 <p><i>Intro to Collective Action</i>: eight chapters, free to read, with the stories, pictures and sources behind this page. Three ways in:</p>
-<ul class="ways">
+<ul class="ways grid3">
 <li><h3><a href="/course/0-intro">Why do armies, playgrounds and dictatorships collapse the same way?</a></h3><p>Chapter 0: one pattern, from the school bully to the Berlin Wall.</p></li>
 <li><h3><a href="/course/2-village-toolkit">Why did enemy soldiers shoot to miss?</a></h3><p>Chapter 2: what small groups already know about making cooperation hold.</p></li>
 <li><h3><a href="/course/6-planetary-leap">Eight billion people and nobody in charge. Where do we push?</a></h3><p>Chapter 6: rules with teeth, technology, and widening who counts as "us".</p></li>

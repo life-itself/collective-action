@@ -276,3 +276,23 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .xp .sources{list-style:disc}
 .xp .q dt a,.xp .ledger h3 a,.xp .ways h3 a{color:inherit}
 .xp .ppm:not(:empty){font-family:var(--xp-mono)}
+
+/* ── Wide landing layout (home page; reusable on any landing page via .xp-home). Pattern, Rufus 2026-12-04: reading text stays in a ~44rem column; the hero, bands and parallel items use the full ~64rem width; warm bands = the trap, cool bands = the way out. ── */
+.xp-home{--xp-wide:64rem;--xp-read:44rem;--xp-warm-band:#f7ece8;--xp-cool-band:#e9f0f6}
+.xp-home .hero .wrap,.xp-home section .wrap,.xp-home .foot .wrap{max-width:var(--xp-wide)}
+.xp-home h1{font-size:clamp(2.8rem,9vw,6.2rem);max-width:15ch}
+.xp-home .lede,.xp-home .deadpan,.xp-home .tldr,.xp-home section .wrap>p,.xp-home .def,.xp-home .ledger,.xp-home .ledger-head,.xp-home .cmp-scroll,.xp-home .scale,.xp-home .foot p{max-width:var(--xp-read)}
+.xp-home section.band .wrap{border-top:0}
+.xp-home section.band+section:not(.band) .wrap{border-top:0}
+.xp-home section.band.warm{background:var(--xp-warm-band)}
+.xp-home section.band.cool{background:var(--xp-cool-band)}
+.xp-home section.band .wrap{padding-block:3rem}
+.xp-home .ledger li.lobby{background:transparent}
+.xp-home .qs.cards{border-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem}
+.xp-home .qs.cards .q{display:flex;flex-direction:column;gap:.5rem;background:var(--xp-surface);border:1px solid var(--xp-rule);padding:1.1rem;border-bottom:1px solid var(--xp-rule)}
+.xp-home .qs.cards .q dt{font-size:1.2rem}
+.xp-home .qs.cards .q .v{align-self:flex-start;order:-1}
+.xp-home .ways.grid2,.xp-home .ways.grid3{display:grid;gap:1.25rem 2rem}
+.xp-home .ways.grid2{grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+.xp-home .ways.grid3{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.xp-home .issues{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
