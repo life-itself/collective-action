@@ -4,6 +4,9 @@ description: The last rung, eight billion people, where the five questions fail 
 chapter: 6
 ---
 
+> [!note] The first-run version
+> This is the last chapter as taught in the first run of the course (October–November 2026). The course now has [Chapter 7: The planetary jump](../7-planetary-jump/) in its place.
+
 [The interlude](../5b-what-did-the-lifting/) ended on a question. Culture, institutions and technology drive each other in a loop, and where you start the story decides what looks like the cause. So at eight billion, where can we push on the loop?
 
 This chapter is rung 5, the last: eight billion people, one atmosphere, and a technology race that may decide what comes after us. We run chapter 1's five questions on the AI race and on climate, look at the two times we've already cooperated as a planet, and face the dark point of the course: there's still an outside, and it's our children. Then three answers, and my bet on which is most plausible. It ends where the course began, with the organ and the kitchen, and with the chance to become a planetary species.

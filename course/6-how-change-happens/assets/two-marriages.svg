@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-label="Line chart of Gallup polls. US approval of marriage between Black and White Americans rose from 4% in 1958 to 20% in 1968, the year after the Supreme Court's Loving v. Virginia ruling in 1967, passed half in 1997 and reached 94% in 2021: the law led. US support for legal same-sex marriage rose from 27% in 1996 to 53% in 2011 and 60% in May 2015, a month before Obergefell v. Hodges, and 71% in 2023: the law followed.">
+<style>text{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;fill:#1b1916}.m{fill:#5d584f}</style>
+<rect width="1200" height="820" fill="#fbfaf6"/>
+<text x="60" y="62" font-size="36" font-weight="700">Two marriages: law can lead, law can follow</text>
+<text x="60" y="102" font-size="24" class="m">Share of Americans who approve, Gallup polls</text>
+<line x1="130" y1="640.0" x2="1060" y2="640.0" stroke="#1b1916" stroke-width="3"/>
+<text x="116" y="648.0" font-size="22" text-anchor="end" class="m">0%</text>
+<line x1="130" y1="515.0" x2="1060" y2="515.0" stroke="#d8d1c3" stroke-width="1.5"/>
+<text x="116" y="523.0" font-size="22" text-anchor="end" class="m">25%</text>
+<line x1="130" y1="390.0" x2="1060" y2="390.0" stroke="#5d584f" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="116" y="398.0" font-size="22" text-anchor="end" class="m">50%</text>
+<line x1="130" y1="265.0" x2="1060" y2="265.0" stroke="#d8d1c3" stroke-width="1.5"/>
+<text x="116" y="273.0" font-size="22" text-anchor="end" class="m">75%</text>
+<line x1="130" y1="140.0" x2="1060" y2="140.0" stroke="#d8d1c3" stroke-width="1.5"/>
+<text x="116" y="148.0" font-size="22" text-anchor="end" class="m">100%</text>
+<text x="138" y="380.0" font-size="20" class="m">half</text>
+<line x1="196.4" y1="640" x2="196.4" y2="648" stroke="#1b1916" stroke-width="2"/>
+<text x="196.4" y="676" font-size="22" text-anchor="middle" class="m">1960</text>
+<line x1="329.3" y1="640" x2="329.3" y2="648" stroke="#1b1916" stroke-width="2"/>
+<text x="329.3" y="676" font-size="22" text-anchor="middle" class="m">1970</text>
+<line x1="462.1" y1="640" x2="462.1" y2="648" stroke="#1b1916" stroke-width="2"/>
+<text x="462.1" y="676" font-size="22" text-anchor="middle" class="m">1980</text>
+<line x1="595.0" y1="640" x2="595.0" y2="648" stroke="#1b1916" stroke-width="2"/>
+<text x="595.0" y="676" font-size="22" text-anchor="middle" class="m">1990</text>
+<line x1="727.9" y1="640" x2="727.9" y2="648" stroke="#1b1916" stroke-width="2"/>
+<text x="727.9" y="676" font-size="22" text-anchor="middle" class="m">2000</text>
+<line x1="860.7" y1="640" x2="860.7" y2="648" stroke="#1b1916" stroke-width="2"/>
+<text x="860.7" y="676" font-size="22" text-anchor="middle" class="m">2010</text>
+<line x1="993.6" y1="640" x2="993.6" y2="648" stroke="#1b1916" stroke-width="2"/>
+<text x="993.6" y="676" font-size="22" text-anchor="middle" class="m">2020</text>
+<line x1="289.4" y1="130" x2="289.4" y2="640" stroke="#1b1916" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
+<text x="299.4" y="146" font-size="22" font-weight="700" text-anchor="start">Loving v. Virginia, 1967</text>
+<line x1="927.1" y1="130" x2="927.1" y2="640" stroke="#1b1916" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
+<text x="917.1" y="146" font-size="22" font-weight="700" text-anchor="end">Obergefell v. Hodges, 2015</text>
+<polyline points="169.9,620.0 302.7,540.0 355.9,495.0 435.6,460.0 502.0,425.0 608.3,400.0 648.1,400.0 688.0,320.0 754.4,315.0 767.7,275.0 781.0,260.0 820.9,255.0 874.0,210.0 900.6,205.0 1006.9,170.0" fill="none" stroke="#c8231c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169.9" cy="620.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="302.7" cy="540.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="355.9" cy="495.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="435.6" cy="460.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="502.0" cy="425.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="608.3" cy="400.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="648.1" cy="400.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="688.0" cy="320.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="754.4" cy="315.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="767.7" cy="275.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="781.0" cy="260.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="820.9" cy="255.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="874.0" cy="210.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="900.6" cy="205.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="1006.9" cy="170.0" r="6.5" fill="#c8231c" stroke="#fbfaf6" stroke-width="2"/>
+<polyline points="674.7,505.0 781.0,430.0 794.3,455.0 860.7,420.0 874.0,375.0 913.9,365.0 927.1,340.0 1006.9,290.0 1033.4,285.0" fill="none" stroke="#184f95" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="674.7" cy="505.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="781.0" cy="430.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="794.3" cy="455.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="860.7" cy="420.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="874.0" cy="375.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="913.9" cy="365.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="927.1" cy="340.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="1006.9" cy="290.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="1033.4" cy="285.0" r="6.5" fill="#184f95" stroke="#fbfaf6" stroke-width="2"/>
+<text x="316.0" y="330.0" font-size="24" font-weight="700" style="fill:#c8231c">Marriage between</text>
+<text x="316.0" y="360.0" font-size="24" font-weight="700" style="fill:#c8231c">Black and White Americans</text>
+<text x="674.7" y="555.0" font-size="24" font-weight="700" style="fill:#184f95">Same-sex marriage</text>
+<text x="169.9" y="602.0" font-size="22" text-anchor="middle">4%</text>
+<text x="316.7" y="564.0" font-size="22" text-anchor="start">20%: the law led</text>
+<text x="1020.9" y="178.0" font-size="22" text-anchor="start">94%</text>
+<text x="660.7" y="513.0" font-size="22" text-anchor="end">27%</text>
+<text x="941.1" y="370.0" font-size="22" text-anchor="start">60%: the law followed</text>
+<text x="1047.4" y="293.0" font-size="22" text-anchor="start">71%</text>
+<text x="60" y="752" font-size="18" class="m">Source: Gallup (news.gallup.com): approve of marriage between Black and White people, 1958–2021;</text>
+<text x="60" y="782" font-size="18" class="m">same-sex marriages should be valid in law, 1996–2023. Dots are the polls found; lines join them.</text>
+<text x="1140" y="782" font-size="18" text-anchor="end" class="m">Life Itself, CC BY 4.0</text>
+</svg>

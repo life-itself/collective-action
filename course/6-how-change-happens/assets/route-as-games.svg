@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1080" role="img" aria-label="The route as games, five steps top to bottom. 1, the few: starting a movement is a public good and going first is chicken; what changes: a few already care, and are few enough to hold together. 2, the many: a stag hunt among conditional cooperators; people see how many others agree. 3, power: a keen minority against an indifferent majority; the movement takes hold of the state. 4, rules: law changes the payoffs and punishing is restored; the battle line becomes a stag hunt, or no dilemma. 5, everyone: no one is the sucker and the law says what most people think; the rule becomes a norm. Culture starts, rules finish.">
+<style>text{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;fill:#1b1916}.m{fill:#5d584f}</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b1916"/></marker></defs>
+<rect width="1200" height="1080" fill="#fbfaf6"/>
+<text x="60" y="66" font-size="38" font-weight="700">The route as games</text>
+<text x="60" y="140" font-size="22" font-weight="700" class="m" letter-spacing="1">STEP</text>
+<text x="380" y="140" font-size="22" font-weight="700" class="m" letter-spacing="1">THE GAME</text>
+<text x="800" y="140" font-size="22" font-weight="700" class="m" letter-spacing="1">WHAT CHANGES</text>
+<line x1="60" y1="158" x2="1140" y2="158" stroke="#d8d1c3" stroke-width="3"/>
+<rect x="60" y="185" width="270" height="104" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="248.0" font-size="22" class="m">1</text>
+<text x="112" y="249.0" font-size="34" font-weight="700">The few</text>
+<text x="380" y="231.0" font-size="26">Starting is a public good;</text>
+<text x="380" y="265.0" font-size="26">going first is chicken</text>
+<text x="800" y="231.0" font-size="26" class="m">A few already care, and</text>
+<text x="800" y="265.0" font-size="26" class="m">are few enough to hold</text>
+<line x1="195" y1="293" x2="195" y2="337" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<line x1="380" y1="317.0" x2="1140" y2="317.0" stroke="#d8d1c3" stroke-width="1.5"/>
+<rect x="60" y="345" width="270" height="104" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="408.0" font-size="22" class="m">2</text>
+<text x="112" y="409.0" font-size="34" font-weight="700">The many</text>
+<text x="380" y="391.0" font-size="26">A stag hunt among</text>
+<text x="380" y="425.0" font-size="26">conditional cooperators</text>
+<text x="800" y="391.0" font-size="26" class="m">People see how many</text>
+<text x="800" y="425.0" font-size="26" class="m">others agree</text>
+<line x1="195" y1="453" x2="195" y2="497" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<line x1="380" y1="477.0" x2="1140" y2="477.0" stroke="#d8d1c3" stroke-width="1.5"/>
+<rect x="60" y="505" width="270" height="104" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="568.0" font-size="22" class="m">3</text>
+<text x="112" y="569.0" font-size="34" font-weight="700">Power</text>
+<text x="380" y="551.0" font-size="26">A keen minority against</text>
+<text x="380" y="585.0" font-size="26">an indifferent majority</text>
+<text x="800" y="551.0" font-size="26" class="m">The movement takes</text>
+<text x="800" y="585.0" font-size="26" class="m">hold of the state</text>
+<line x1="195" y1="613" x2="195" y2="657" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<line x1="380" y1="637.0" x2="1140" y2="637.0" stroke="#d8d1c3" stroke-width="1.5"/>
+<rect x="60" y="665" width="270" height="104" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="728.0" font-size="22" class="m">4</text>
+<text x="112" y="729.0" font-size="34" font-weight="700">Rules</text>
+<text x="380" y="711.0" font-size="26">Law changes the payoffs;</text>
+<text x="380" y="745.0" font-size="26">punishing is restored</text>
+<text x="800" y="711.0" font-size="26" class="m">The battle line becomes a</text>
+<text x="800" y="745.0" font-size="26" class="m">stag hunt, or no dilemma</text>
+<line x1="195" y1="773" x2="195" y2="817" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<line x1="380" y1="797.0" x2="1140" y2="797.0" stroke="#d8d1c3" stroke-width="1.5"/>
+<rect x="60" y="825" width="270" height="104" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="84" y="888.0" font-size="22" class="m">5</text>
+<text x="112" y="889.0" font-size="34" font-weight="700">Everyone</text>
+<text x="380" y="871.0" font-size="26">No one is the sucker; the</text>
+<text x="380" y="905.0" font-size="26">law says what most think</text>
+<text x="800" y="871.0" font-size="26" class="m">The rule becomes</text>
+<text x="800" y="905.0" font-size="26" class="m">a norm</text>
+<text x="44" y="253.0" font-size="40" text-anchor="end" style="fill:#e5201c">▶</text>
+<text x="60" y="1000" font-size="28" font-weight="700">Culture starts, rules finish.</text>
+<text x="1140" y="1050" font-size="18" text-anchor="end" class="m">Life Itself, CC BY 4.0</text>
+</svg>

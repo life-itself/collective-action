@@ -77,11 +77,13 @@
     "/course/3-manufactured-tribe/assets",
     "/course/4-strangers-and-states/assets",
     "/course/5-modernitys-try/assets",
-    "/course/5b-what-did-the-lifting/assets",
-    "/course/6-planetary-leap/assets",
     "/sandbox",
     "/assets",
-    "/js"
+    "/js",
+    "/course/6-how-change-happens/assets",
+    "/course/7-planetary-jump/assets",
+    "/course/5b-what-did-the-lifting",
+    "/course/6-planetary-leap"
   ],
   "head": "<script defer src=\"/js/house.js\"></script>",
   "siteName": "Collective Action",

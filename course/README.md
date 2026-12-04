@@ -15,13 +15,13 @@ The course runs as a ladder. First, a portable tool for diagnosing collective ac
 4. [Chapter 3: The manufactured tribe](3-manufactured-tribe/) – how we stretched kinship to strangers.
 5. [Chapter 4: Strangers and states](4-strangers-and-states/) – how rulers who could punish and gods who could see made states of strangers.
 6. [Chapter 5: Modernity's try](5-modernitys-try/) – nations, trust in strangers, the rule of law and treaties, up to the global.
-7. [Interlude: What did the lifting?](5b-what-did-the-lifting/) – culture, institutions or technology: what got strangers to cooperate, and why it is a loop, not a ladder.
-8. [Chapter 6: The planetary leap](6-planetary-leap/) – eight billion, no outside, and three places to push.
+7. [Chapter 6: How change happens](6-how-change-happens/) – what did the lifting so far, and how change is made on purpose: a few who care, the many, power, rules, everyone.
+8. [Chapter 7: The planetary jump](7-planetary-jump/) – eight billion, no one above the nations to win, and where your part is.
 
 **[Start with Chapter 0 →](0-intro/)**
 
 ## About the course
 
-The 2026 run was a prototype: five live sessions, 28 October to 3 November. Course page: [seedsofrenaissance.org/courses/collective-action](https://seedsofrenaissance.org/courses/collective-action).
+The 2026 run was a prototype: five live sessions, 28 October to 3 November. Since then chapters 6 and 7 have been rewritten; the first-run versions are still online: [the interlude](5b-what-did-the-lifting/) and [the planetary leap](6-planetary-leap/). Course page: [seedsofrenaissance.org/courses/collective-action](https://seedsofrenaissance.org/courses/collective-action).
 
 The rest of this wiki holds the concepts the course draws on, such as the [[Prisoner's Dilemma]], the [[Stag hunt]] and [[Patterns of collective action]]. Research behind the course (candidate examples and cases) is in [research/](research/).

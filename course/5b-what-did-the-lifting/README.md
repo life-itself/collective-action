@@ -4,6 +4,9 @@ description: A look back down the ladder at what got strangers to cooperate, cul
 chapter: 5b
 ---
 
+> [!note] The first-run version
+> This is the interlude as taught in the first run of the course (October–November 2026). The course now has [Chapter 6: How change happens](../6-how-change-happens/) in its place. This page stays for its extra material: ratings and stranger trust, markets, the Kuba, and the cases of imposed rules.
+
 Four rungs climbed. Bands of dozens, villages of thousands, states of millions, nations of hundreds of millions and treaties between them. At each rung we asked the same three questions: what did it restore, who did the lifting, and who was left outside.
 
 [Chapter 5](../5-modernitys-try/) ended on a tension it couldn't resolve. Henrich says trust in strangers came first and the rules followed. Acemoglu and Robinson say the rules came first and the trust followed. Before we try the last rung, the planet, it's worth stepping off the ladder for a moment and asking the question underneath that tension. What actually did the lifting?

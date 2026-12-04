@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="The route at the planet. Three nations side by side, A, B and C, each running the route from top to bottom: few, many, power, rules. Arrows run sideways from A's rules to B's and from B's to C's, labelled clubs, copying. Above the three nations is an empty dashed box: no one to win.">
+<style>text{font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;fill:#1b1916}.m{fill:#5d584f}</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b1916"/></marker></defs>
+<rect width="1200" height="900" fill="#fbfaf6"/>
+<text x="60" y="66" font-size="38" font-weight="700">The route at the planet</text>
+<rect x="400" y="110" width="400" height="96" fill="none" stroke="#5d584f" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="600" y="168" font-size="30" text-anchor="middle" class="m">no one to win</text>
+<text x="250" y="284" font-size="30" font-weight="700" text-anchor="middle">Nation A</text>
+<rect x="145.0" y="320" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="250" y="369.0" font-size="30" text-anchor="middle">few</text>
+<line x1="250" y1="400" x2="250" y2="436" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="145.0" y="444" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="250" y="493.0" font-size="30" text-anchor="middle">many</text>
+<line x1="250" y1="524" x2="250" y2="560" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="145.0" y="568" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="250" y="617.0" font-size="30" text-anchor="middle">power</text>
+<line x1="250" y1="648" x2="250" y2="684" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="145.0" y="692" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="250" y="741.0" font-size="30" text-anchor="middle" font-weight="700">rules</text>
+<text x="131.0" y="372.0" font-size="34" text-anchor="end" style="fill:#e5201c">▶</text>
+<text x="600" y="284" font-size="30" font-weight="700" text-anchor="middle">Nation B</text>
+<rect x="495.0" y="320" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="600" y="369.0" font-size="30" text-anchor="middle">few</text>
+<line x1="600" y1="400" x2="600" y2="436" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="495.0" y="444" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="600" y="493.0" font-size="30" text-anchor="middle">many</text>
+<line x1="600" y1="524" x2="600" y2="560" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="495.0" y="568" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="600" y="617.0" font-size="30" text-anchor="middle">power</text>
+<line x1="600" y1="648" x2="600" y2="684" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="495.0" y="692" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="600" y="741.0" font-size="30" text-anchor="middle" font-weight="700">rules</text>
+<text x="481.0" y="372.0" font-size="34" text-anchor="end" style="fill:#e5201c">▶</text>
+<text x="950" y="284" font-size="30" font-weight="700" text-anchor="middle">Nation C</text>
+<rect x="845.0" y="320" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="950" y="369.0" font-size="30" text-anchor="middle">few</text>
+<line x1="950" y1="400" x2="950" y2="436" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="845.0" y="444" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="950" y="493.0" font-size="30" text-anchor="middle">many</text>
+<line x1="950" y1="524" x2="950" y2="560" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="845.0" y="568" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="950" y="617.0" font-size="30" text-anchor="middle">power</text>
+<line x1="950" y1="648" x2="950" y2="684" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<rect x="845.0" y="692" width="210" height="76" fill="#ffffff" stroke="#1b1916" stroke-width="4"/>
+<text x="950" y="741.0" font-size="30" text-anchor="middle" font-weight="700">rules</text>
+<text x="831.0" y="372.0" font-size="34" text-anchor="end" style="fill:#e5201c">▶</text>
+<line x1="361.0" y1="730.0" x2="485.0" y2="730.0" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<line x1="711.0" y1="730.0" x2="835.0" y2="730.0" stroke="#1b1916" stroke-width="4" marker-end="url(#h)"/>
+<text x="600" y="826" font-size="28" text-anchor="middle" class="m">clubs, copying</text>
+<text x="1140" y="870" font-size="18" text-anchor="end" class="m">Life Itself, CC BY 4.0</text>
+</svg>

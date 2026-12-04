@@ -371,4 +371,4 @@ Image credits: [assets/SOURCES.md](assets/SOURCES.md).
 
 ---
 
-[← Chapter 4: Strangers and states](../4-strangers-and-states/) · [Course home](../) · [Next: Interlude, What did the lifting? →](../5b-what-did-the-lifting/)
+[← Chapter 4: Strangers and states](../4-strangers-and-states/) · [Course home](../) · [Next: Chapter 6, How change happens →](../6-how-change-happens/)

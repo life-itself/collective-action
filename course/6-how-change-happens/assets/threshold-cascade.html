@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threshold cascade: will it tip?</title>
+<style>
+  :root { --ink:#1b1916; --muted:#5d584f; --line:#d8d1c3; --paper:#fbfaf6;
+    --join:#c8231c; --few:#7d130e; --opp:#2f5d8a; --oppbg:#dbe5ef; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hanken Grotesk","Helvetica Neue",Arial,system-ui,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:12px 12px 8px; }
+  .wrap { display:flex; flex-wrap:wrap; gap:14px 20px; align-items:flex-start; }
+  .grid { display:grid; grid-template-columns:repeat(10, 1fr); gap:3px; width:min(100%, 330px); flex:0 0 auto; }
+  .p { aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-size:11px; font-variant-numeric:tabular-nums;
+       background:#fff; border:1.5px solid var(--line); color:var(--muted); border-radius:3px; transition:background .25s, color .25s; }
+  .p.j { background:var(--join); border-color:var(--join); color:#fff; }
+  .p.f { background:var(--few); border-color:var(--few); color:#fff; font-weight:700; }
+  .p.o { background:var(--oppbg); border-color:var(--opp); color:var(--opp); font-weight:700; }
+  .p.new { box-shadow:0 0 0 2px var(--ink) inset; }
+  .side { flex:1 1 300px; min-width:260px; }
+  h1 { font-size:1.15rem; margin:0 0 6px; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:0 0 8px; }
+  label { font-size:.95rem; }
+  input[type=range] { width:150px; accent-color:var(--few); }
+  output { font-weight:700; font-variant-numeric:tabular-nums; min-width:1.6em; display:inline-block; }
+  button { font:inherit; font-size:.92rem; padding:6px 12px; border:2px solid var(--ink); background:#fff; color:var(--ink); border-radius:4px; cursor:pointer; }
+  button:hover { background:#f1ede4; }
+  button.primary { background:var(--ink); color:#fff; }
+  button[aria-pressed=true] { background:var(--opp); border-color:var(--opp); color:#fff; }
+  button:disabled { opacity:.45; cursor:default; }
+  button:focus-visible, input:focus-visible { outline:3px solid var(--opp); outline-offset:2px; }
+  .count { font-size:1.05rem; margin:4px 0 2px; font-variant-numeric:tabular-nums; }
+  .count b { font-size:1.35rem; }
+  .verdict { font-weight:700; min-height:1.4em; margin:0 0 6px; }
+  .key { font-size:.8rem; color:var(--muted); margin:0 0 6px; display:flex; flex-wrap:wrap; gap:4px 12px; }
+  .key span::before { content:""; display:inline-block; width:10px; height:10px; margin-right:4px; vertical-align:-1px; border-radius:2px; background:var(--c); border:1px solid var(--b, var(--c)); }
+  p.ex { font-size:.9rem; line-height:1.45; color:var(--ink); margin:10px 0 4px; max-width:46em; }
+  .credit { font-size:.75rem; color:var(--muted); text-align:right; }
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <div class="grid" id="grid" role="img" aria-label="A grid of 100 people. Each square shows how many others must have joined before that person joins."></div>
+    <div class="side">
+      <h1>Will it tip?</h1>
+      <div class="row">
+        <label for="few">The few (committed at the start)</label>
+        <input id="few" type="range" min="0" max="25" step="1" value="5" aria-describedby="fewout">
+        <output id="fewout" for="few">5</output>
+      </div>
+      <div class="row">
+        <button id="run" class="primary" type="button">Run</button>
+        <button id="law" type="button">Pass a law</button>
+        <button id="reset" type="button">Reset</button>
+      </div>
+      <div class="row">
+        <button id="back" type="button" aria-pressed="false">Backlash</button>
+        <button id="opp" type="button" aria-pressed="false">Organised opposition</button>
+      </div>
+      <p class="count" aria-live="polite"><b id="n">0</b> of 100 have joined <span id="rnd"></span></p>
+      <p class="verdict" id="verdict" aria-live="polite"></p>
+      <p class="key"><span style="--c:var(--few)">the few</span><span style="--c:var(--join)">joined</span><span style="--c:#fff;--b:var(--line)">waiting</span><span style="--c:var(--oppbg);--b:var(--opp)">opposition (never joins)</span></p>
+    </div>
+  </div>
+  <p class="ex">Each square is a person, and its number is their threshold: how many others must have joined before they will. The few need no one. Press Run: each round, everyone whose threshold has been met joins, which may meet the next person's. Sometimes it runs right through the town; move the slider by one or two and it can stall. A law lowers everyone's threshold (it shows where the country stands, and it punishes), but with too few it still stalls. Backlash raises a third of the thresholds; an organised opposition never joins and raises its neighbours'. After Granovetter (1978). A toy model, not data.</p>
+  <p class="credit">Life Itself, CC BY 4.0</p>
+</main>
+<script>
+(function () {
+  var N = 100, W = 10;
+  // Seeded random: same town every time.
+  function rng(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  var r = rng(42), base = [];
+  for (var i = 0; i < N; i++) {
+    var g = Math.sqrt(-2 * Math.log(r() + 1e-9)) * Math.cos(2 * Math.PI * r());
+    base.push(Math.max(1, Math.min(95, Math.round(35 + 15 * g))));
+  }
+  var r2 = rng(7), order = [];
+  for (i = 0; i < N; i++) order.push(i);
+  order.sort(function () { return r2() - 0.5; });
+  // The opposition block: rows 2-5, columns 5-7 (12 people).
+  var block = {};
+  for (var y = 2; y < 6; y++) for (var x = 4; x < 7; x++) block[y * W + x] = true;
+
+  var st;
+  var el = { grid: document.getElementById("grid"), few: document.getElementById("few"), fewout: document.getElementById("fewout"),
+    run: document.getElementById("run"), law: document.getElementById("law"), reset: document.getElementById("reset"),
+    back: document.getElementById("back"), opp: document.getElementById("opp"), n: document.getElementById("n"),
+    rnd: document.getElementById("rnd"), verdict: document.getElementById("verdict") };
+  var cells = [];
+  for (i = 0; i < N; i++) { var d = document.createElement("div"); d.className = "p"; el.grid.appendChild(d); cells.push(d); }
+
+  function nearBlock(i) {
+    var x = i % W, y = Math.floor(i / W);
+    for (var k in block) { var bx = k % W, by = Math.floor(k / W); if (Math.max(Math.abs(bx - x), Math.abs(by - y)) <= 2) return true; }
+    return false;
+  }
+  function eff(i) {
+    var t = base[i];
+    if (st.backlash && i % 3 === 0) t += 25;
+    if (st.opp && nearBlock(i)) t += 40;
+    if (st.law) t = Math.round(t * 0.7);
+    return Math.min(99, Math.max(1, t));
+  }
+  function isOpp(i) { return st.opp && block[i]; }
+
+  function reset() {
+    stopTimer();
+    var few = +el.few.value, committed = {};
+    st = st || { backlash: false, opp: false };
+    st.law = false; st.round = 0; st.joined = {}; st.fresh = {}; st.done = false; st.committed = committed;
+    var k = 0;
+    for (var j = 0; j < N && k < few; j++) { var p = order[j]; if (st.opp && block[p]) continue; committed[p] = true; st.joined[p] = true; k++; }
+    el.law.disabled = false; el.law.textContent = "Pass a law";
+    el.verdict.textContent = few === 0 ? "No one goes first." : "";
+    draw();
+  }
+  function count() { return Object.keys(st.joined).length; }
+  function draw() {
+    for (var i = 0; i < N; i++) {
+      var c = cells[i], cls = "p";
+      if (isOpp(i)) { cls += " o"; c.textContent = "×"; }
+      else {
+        c.textContent = st.committed[i] ? "0" : eff(i);
+        if (st.committed[i]) cls += " f"; else if (st.joined[i]) cls += " j";
+        if (st.fresh[i]) cls += " new";
+      }
+      c.className = cls;
+    }
+    el.n.textContent = count();
+    el.rnd.textContent = st.round ? "· round " + st.round : "";
+  }
+  var timer = null;
+  function stopTimer() { if (timer) clearTimeout(timer); timer = null; el.run.disabled = false; }
+  function stepRound() {
+    var s = count(), add = [];
+    for (var i = 0; i < N; i++) if (!st.joined[i] && !isOpp(i) && eff(i) <= s) add.push(i);
+    st.fresh = {};
+    if (!add.length) { finish(); return false; }
+    add.forEach(function (i) { st.joined[i] = true; st.fresh[i] = true; });
+    st.round++; draw();
+    return true;
+  }
+  function finish() {
+    stopTimer(); st.fresh = {}; draw();
+    var n = count(), possible = N - (st.opp ? Object.keys(block).length : 0);
+    if (n >= possible) el.verdict.textContent = "It tipped: everyone who could join has joined.";
+    else if (n >= possible * 0.6) el.verdict.textContent = "It tipped, then stopped at a wall: " + (possible - n) + " still waiting.";
+    else el.verdict.textContent = n === 0 ? "No one goes first: nothing happens." : "It stalled at " + n + ". Nobody else's threshold is met.";
+  }
+  function run() {
+    if (timer) return;
+    el.verdict.textContent = "Running…";
+    el.run.disabled = true;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    (function loop() {
+      if (stepRound()) timer = setTimeout(loop, reduce ? 0 : 450); else timer = null;
+    })();
+  }
+  el.few.addEventListener("input", function () { el.fewout.textContent = el.few.value; reset(); });
+  el.run.addEventListener("click", run);
+  el.reset.addEventListener("click", reset);
+  el.law.addEventListener("click", function () {
+    st.law = true; el.law.disabled = true; el.law.textContent = "Law passed";
+    draw();
+    if (st.round > 0 || el.verdict.textContent) { stopTimer(); run(); }
+  });
+  function toggle(btn, key) {
+    btn.addEventListener("click", function () {
+      st[key] = !st[key]; btn.setAttribute("aria-pressed", String(st[key])); reset();
+    });
+  }
+  toggle(el.back, "backlash"); toggle(el.opp, "opp");
+  reset();
+})();
+</script>
+</body>
+</html>

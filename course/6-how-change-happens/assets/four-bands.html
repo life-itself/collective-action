@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four bands: how a law tips the indifferent (schematic)</title>
+<style>
+  :root { --ink:#1b1916; --muted:#5d584f; --line:#d8d1c3; --paper:#fbfaf6;
+    --few:#c8231c; --many:#e09a1a; --ind:#cfc9bd; --opp:#2f5d8a; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Hanken Grotesk","Helvetica Neue",Arial,system-ui,sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 14px 14px 10px; }
+  h1 { font-size: 1.25rem; margin: 0 0 2px; }
+  .sub { color:var(--muted); margin:0 0 10px; font-size:.95rem; }
+  .legend { display:flex; flex-wrap:wrap; gap:6px 16px; margin:0 0 8px; padding:0; list-style:none; font-size:.92rem; }
+  .legend li { display:flex; align-items:center; gap:6px; }
+  .sw { width:14px; height:14px; border-radius:50%; display:inline-block; }
+  .legend b { font-variant-numeric: tabular-nums; }
+  svg { width:100%; height:auto; display:block; }
+  .bar { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:8px; }
+  button { font:inherit; font-size:.95rem; padding:7px 14px; border:2px solid var(--ink); background:#fff; color:var(--ink); border-radius:4px; cursor:pointer; }
+  button:hover { background:#f1ede4; }
+  button:focus-visible { outline:3px solid var(--opp); outline-offset:2px; }
+  .stage { color:var(--muted); font-size:.95rem; min-height:1.3em; }
+  .foot { display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px; margin-top:6px; font-size:.8rem; color:var(--muted); }
+  .note { font-weight:700; color:var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Four bands in a crowd</h1>
+  <p class="sub">A few who care, a sympathetic many, an indifferent majority, and the opposed. Watch what a law does to the grey.</p>
+  <ul class="legend" aria-label="Key">
+    <li><span class="sw" style="background:var(--few)"></span>The few (committed) <b id="n-few"></b></li>
+    <li><span class="sw" style="background:var(--many)"></span>The many (sympathetic) <b id="n-many"></b></li>
+    <li><span class="sw" style="background:var(--ind)"></span>The indifferent <b id="n-ind"></b></li>
+    <li><span class="sw" style="background:var(--opp)"></span>The opposed <b id="n-opp"></b></li>
+  </ul>
+  <svg id="v" viewBox="0 0 720 400" role="img" aria-labelledby="vdesc">
+    <desc id="vdesc">Schematic: a crowd of 200 dots. At the start a handful are committed, a few dozen sympathetic, most are grey and indifferent, and a block is opposed. The committed grow a little and sympathy spreads. Then the law passes, and the grey dots flip fast to go along with it; a few of the opposed come round too. Below, a stacked strip shows the shares over time with a line where the law passes.</desc>
+    <g id="crowd"></g>
+    <g id="chart" transform="translate(20,262)"></g>
+  </svg>
+  <div class="bar">
+    <button id="play" type="button">Play</button>
+    <button id="step" type="button">Step through</button>
+    <span class="stage" id="stage" aria-live="polite"></span>
+  </div>
+  <div class="foot"><span class="note">Schematic, not data.</span><span>Life Itself, CC BY 4.0</span></div>
+</main>
+<script>
+(function () {
+  var NS = "http://www.w3.org/2000/svg";
+  var COL = ["#c8231c", "#e09a1a", "#cfc9bd", "#2f5d8a"]; // few, many, indifferent, opposed
+  var T = 12, LAW = 7.5;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Seeded random so the crowd is the same every time.
+  var s = 11;
+  function rnd() { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+  // Crowd: 25 x 8 jittered grid.
+  var N = 200, cols = 25, dots = [];
+  for (var i = 0; i < N; i++) {
+    var c = i % cols, r = Math.floor(i / cols);
+    dots.push({ x: 30 + c * 27.5 + (rnd() - 0.5) * 10, y: 22 + r * 28 + (rnd() - 0.5) * 10, ev: [] });
+  }
+  // Opposed: a cluster on the right. Others assigned at random.
+  var idx = [];
+  for (i = 0; i < N; i++) idx.push(i);
+  var opposed = idx.filter(function (k) { return (k % cols) >= 20 && Math.floor(k / cols) >= 2; }).slice(0, 28);
+  var rest = shuffle(idx.filter(function (k) { return opposed.indexOf(k) < 0; }));
+  var few = rest.slice(0, 6), many = rest.slice(6, 30), ind = rest.slice(30);
+  opposed.forEach(function (k) { dots[k].ev.push([0, 3]); });
+  few.forEach(function (k) { dots[k].ev.push([0, 0]); });
+  many.forEach(function (k) { dots[k].ev.push([0, 1]); });
+  ind.forEach(function (k) { dots[k].ev.push([0, 2]); });
+  // 1-4s: the few grow slightly.
+  ind.slice(0, 6).forEach(function (k, j) { dots[k].ev.push([1 + j * 0.5, 0]); });
+  // 2-7s: sympathy spreads, slowly.
+  ind.slice(6, 56).forEach(function (k, j) { dots[k].ev.push([2 + 5 * Math.pow(j / 50, 0.9) + rnd() * 0.15, 1]); });
+  // 8-9.5s: after the law, the grey flip fast (all but a handful).
+  ind.slice(56, ind.length - 4).forEach(function (k) { dots[k].ev.push([7.9 + rnd() * 1.4, 1]); });
+  // 9.5-11s: some of the opposed come round.
+  shuffle(opposed.slice()).slice(0, 7).forEach(function (k) { dots[k].ev.push([9.5 + rnd() * 1.6, 1]); });
+
+  function band(d, t) { var b = d.ev[0][1]; for (var k = 1; k < d.ev.length; k++) if (d.ev[k][0] <= t) b = d.ev[k][1]; return b; }
+  function counts(t) { var n = [0, 0, 0, 0]; dots.forEach(function (d) { n[band(d, t)]++; }); return n; }
+
+  // Build crowd.
+  var crowd = document.getElementById("crowd");
+  dots.forEach(function (d) {
+    var el = document.createElementNS(NS, "circle");
+    el.setAttribute("cx", d.x.toFixed(1)); el.setAttribute("cy", d.y.toFixed(1)); el.setAttribute("r", 9);
+    if (!reduce) el.style.transition = "fill .35s";
+    crowd.appendChild(el); d.el = el;
+  });
+
+  // Build the stacked share strip (0..T seconds across 680px, 100px tall).
+  var chart = document.getElementById("chart"), CW = 680, CH = 96, STEPS = 240;
+  var series = [];
+  for (i = 0; i <= STEPS; i++) series.push(counts(T * i / STEPS));
+  var order = [0, 1, 2, 3];
+  var paths = order.map(function (b) {
+    var top = [], bot = [];
+    for (var k = 0; k <= STEPS; k++) {
+      var n = series[k], below = 0;
+      for (var q = 0; q < b; q++) below += n[q];
+      var x = CW * k / STEPS;
+      bot.push(x.toFixed(1) + "," + (CH * below / N).toFixed(1));
+      top.push(x.toFixed(1) + "," + (CH * (below + n[b]) / N).toFixed(1));
+    }
+    return "M" + bot.join("L") + "L" + top.reverse().join("L") + "Z";
+  });
+  var clip = document.createElementNS(NS, "clipPath"); clip.id = "reveal";
+  var clipRect = document.createElementNS(NS, "rect");
+  clipRect.setAttribute("x", 0); clipRect.setAttribute("y", -2); clipRect.setAttribute("height", CH + 4); clipRect.setAttribute("width", 0);
+  clip.appendChild(clipRect); chart.appendChild(clip);
+  var frame = document.createElementNS(NS, "rect");
+  frame.setAttribute("width", CW); frame.setAttribute("height", CH); frame.setAttribute("fill", "#fff"); frame.setAttribute("stroke", "#d8d1c3"); frame.setAttribute("stroke-width", 1.5);
+  chart.appendChild(frame);
+  var g = document.createElementNS(NS, "g"); g.setAttribute("clip-path", "url(#reveal)"); chart.appendChild(g);
+  paths.forEach(function (p, b) { var el = document.createElementNS(NS, "path"); el.setAttribute("d", p); el.setAttribute("fill", COL[b]); g.appendChild(el); });
+  // The law line.
+  var lx = CW * LAW / T;
+  var law = document.createElementNS(NS, "g");
+  law.innerHTML = '<line x1="' + lx + '" y1="-12" x2="' + lx + '" y2="' + (CH + 6) + '" stroke="#1b1916" stroke-width="3"/>' +
+    '<text x="' + (lx + 8) + '" y="-2" font-size="16" font-weight="700" fill="#1b1916" font-family="inherit">the law passes</text>';
+  chart.appendChild(law);
+  var tl = document.createElementNS(NS, "g");
+  tl.innerHTML = '<text x="0" y="' + (CH + 22) + '" font-size="14" fill="#5d584f">before</text>' +
+    '<text x="' + CW + '" y="' + (CH + 22) + '" font-size="14" fill="#5d584f" text-anchor="end">after</text>' +
+    '<text x="' + (CW / 2 - 120) + '" y="' + (CH + 22) + '" font-size="14" fill="#5d584f" text-anchor="middle">time →</text>';
+  chart.appendChild(tl);
+
+  var stageEl = document.getElementById("stage");
+  var stages = [[0, "Start: a handful care; most people are indifferent."], [4.2, "The few grow a little."], [7.4, "Sympathy spreads, slowly. Most are still grey."], [LAW + 0.05, "The law passes."], [T, "After the law: the indifferent go along with it, fast. A few of the opposed come round."]];
+  function stageFor(t) { var m = stages[0][1]; stages.forEach(function (st) { if (t >= st[0] - 0.01) m = st[1]; }); return m; }
+
+  function render(t) {
+    dots.forEach(function (d) { d.el.setAttribute("fill", COL[band(d, t)]); });
+    clipRect.setAttribute("width", (CW * Math.min(t, T) / T).toFixed(1));
+    law.style.opacity = t >= LAW ? 1 : 0.18;
+    var n = counts(t);
+    ["few", "many", "ind", "opp"].forEach(function (k, j) { document.getElementById("n-" + k).textContent = n[j]; });
+    var msg = stageFor(t);
+    if (stageEl.textContent !== msg) stageEl.textContent = msg;
+  }
+
+  var playBtn = document.getElementById("play"), stepBtn = document.getElementById("step");
+  var raf = null, t0 = 0, cur = 0, stepIdx = 0;
+  function stop() { if (raf) cancelAnimationFrame(raf); raf = null; }
+  function tick(now) {
+    cur = Math.min(T, (now - t0) / 1000);
+    render(cur);
+    if (cur < T) raf = requestAnimationFrame(tick);
+    else { raf = null; playBtn.textContent = "Replay"; }
+  }
+  playBtn.addEventListener("click", function () {
+    stop(); playBtn.textContent = "Replay";
+    if (reduce) { cur = T; stepIdx = stages.length - 1; render(T); return; }
+    t0 = performance.now(); raf = requestAnimationFrame(tick);
+  });
+  stepBtn.addEventListener("click", function () {
+    stop();
+    stepIdx = (stepIdx + 1) % stages.length;
+    cur = stages[stepIdx][0]; render(cur);
+    playBtn.textContent = "Replay";
+  });
+
+  if (reduce) { stepIdx = stages.length - 1; render(T); playBtn.textContent = "Show end"; }
+  else { stepIdx = 0; render(0); }
+})();
+</script>
+</body>
+</html>
