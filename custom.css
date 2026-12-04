@@ -172,8 +172,9 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 
 /* ── Explainer pages (climate.md, why.md; project 2601). Everything scoped under .xp so the wiki is untouched. ── */
 .xp{
-  --xp-bg:#f5f6f4; --xp-surface:#ffffff; --xp-ink:#16212b; --xp-muted:#5b6670; --xp-rule:#d9ddd9;
-  --xp-warm:#c8412a; --xp-warm-soft:#f6e1da; --xp-cool:#2a6a9e; --xp-cool-soft:#dde9f3;
+  /* 2026-12-04: palette moved to the home page's ochre and ink (Rufus: the blue "is horrible", the red "almost like blood"). warm = the trap (deep ochre), cool = the way out (ink). */
+  --xp-bg:#fbfaf5; --xp-surface:#ffffff; --xp-ink:#171510; --xp-muted:#5f5a4f; --xp-rule:#d9d3c3;
+  --xp-warm:#a8740f; --xp-warm-soft:#f2e2b6; --xp-cool:#171510; --xp-cool-soft:#ece7da;
   --xp-display:"Archivo","Arial Narrow",system-ui,sans-serif;
   --xp-body:"Newsreader",Georgia,"Times New Roman",serif;
   --xp-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -195,7 +196,7 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .xp .hero .wrap{padding-block:3rem 1.5rem}
 .xp .eyebrow{font-family:var(--xp-mono);font-size:.8rem;color:var(--xp-muted);letter-spacing:.04em}
 .xp h1{font-family:var(--xp-display);font-weight:900;font-stretch:72%;font-size:clamp(2.8rem,10vw,5.2rem);line-height:.95;letter-spacing:-.02em;margin:.5rem 0 1.25rem;text-wrap:balance}
-.xp h1 em{font-style:normal;color:var(--xp-warm)}
+.xp h1 em{font-style:normal;display:inline-block;background:var(--xp-ink);color:#d6a12b;padding:.02em .1em .07em;margin-top:.12em}
 .xp .lede{font-size:1.3rem;line-height:1.5;margin:0 0 1rem}
 .xp .deadpan{font-family:var(--xp-mono);font-size:.95rem;color:var(--xp-muted);margin:0}
 .xp .tldr{background:var(--xp-surface);border:1px solid var(--xp-rule);border-left:4px solid var(--xp-cool);padding:1.25rem 1.25rem 1.25rem 1.5rem;margin:1.5rem 0 0}
@@ -281,7 +282,7 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .xp .hero.photo{--w:min(100vw,1440px);position:relative;color:#eef1f4;background-color:#05070a;background-image:linear-gradient(to bottom,rgba(5,7,10,0) 0,rgba(5,7,10,0) 30%,rgba(5,7,10,.6) 50%,rgba(5,7,10,.88) 68%,#05070a 100%),var(--ph);background-size:var(--w) calc(var(--w)*var(--ph-r));background-position:top center;background-repeat:no-repeat}
 .xp .hero.photo .wrap{padding-top:calc(var(--w)*var(--ph-top))}
 .xp .hero.photo h1{color:#f6f2ec}
-.xp .hero.photo h1 em{color:#ff7356}
+.xp .hero.photo h1 em{background:#d6a12b;color:#171510}
 .xp .hero.photo .lede{color:#e3e7eb}
 .xp .hero.photo .eyebrow,.xp .hero.photo .deadpan{color:#aeb8c2}
 .xp .hero.photo .tldr{color:var(--xp-ink)}
@@ -297,6 +298,7 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .site-navbar-site-name { font-family: var(--nav); font-weight: 600; font-size: 19px; letter-spacing: -0.005em; color: #171510; }
 .site-navbar-links-container { flex: 1 1 auto; justify-content: flex-end; margin-right: 1.25rem; }
 .site-navbar-link { font-family: var(--nav); font-weight: 500; font-size: 16px; color: #171510; }
+.site-navbar-search-container { flex: 0 0 auto; }
 .search-button { font-family: var(--nav); }
 .site-footer { font-family: var(--nav); }
 
