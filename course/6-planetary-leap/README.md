@@ -1,4 +1,5 @@
 ---
+image: assets/ozone-hole-1979-2023-nasa.png
 title: "Chapter 6: The planetary leap"
 description: The last rung, eight billion people, where the five questions fail at punishing, the outside has moved from space to time, and three answers (rules with teeth, a tech fix, a widening circle) offer places to push, with the widening circle the most plausible.
 chapter: 6

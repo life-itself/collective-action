@@ -1,4 +1,5 @@
 ---
+image: assets/rude-depart-des-volontaires-1792.jpg
 title: "Chapter 5: Modernity's try"
 description: How strangers came to trust each other across a nation and then tried to cooperate across the globe, through the nation, impersonal trust, the rule of law and treaties, and where that stops with no one above the nations.
 chapter: 5

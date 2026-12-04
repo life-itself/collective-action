@@ -1,4 +1,5 @@
 ---
+image: assets/earthrise-apollo8-1968.jpg
 title: "Chapter 7: The planetary jump"
 description: The last rung, eight billion people, where the five questions fail at punishing and there is no one above the nations to win, so the route runs country by country, then sideways, and a widening circle, rules with teeth and a tech fix turn out to be parts of one route, with a part in it for you.
 chapter: 7

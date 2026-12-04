@@ -1,4 +1,5 @@
 ---
+image: assets/ramesses-ii-chariot-abu-simbel.jpg
 title: "Chapter 4: Strangers and states"
 description: How millions of strangers came to cooperate in the first states, through rulers who could punish and gods who could see, why force never worked alone, and who paid the bill.
 chapter: 4

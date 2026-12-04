@@ -1,4 +1,5 @@
 ---
+image: assets/leipzig-monday-demonstration-23-oct-1989.jpg
 title: "Chapter 6: How change happens"
 description: What got us this far, culture, institutions, technology or force, why it mostly evolved, and the route change takes when people make it on purpose, from a few who care to rules that carry it to everyone.
 chapter: 6
