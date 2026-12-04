@@ -1,5 +1,5 @@
 ---
-image: 0-intro/assets/berlin-wall-potsdamer-platz-1989.jpg
+image: /course/0-intro/assets/berlin-wall-potsdamer-platz-1989.jpg
 title: "Intro to Collective Action: the course"
 description: Why cooperation fails, how it succeeds, and how it scales, from arms races and the commons to AI, climate and the metacrisis.
 layout: plain

@@ -1,5 +1,5 @@
 ---
-image: assets/chigi-vase-hoplites.jpg
+image: /course/1-basics/assets/chigi-vase-hoplites.jpg
 title: "Chapter 1: The basics"
 description: What a collective action problem is, the three patterns it comes in, what makes the same pattern easy or hard, and why scale is the hard part.
 chapter: 1

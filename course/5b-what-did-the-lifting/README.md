@@ -1,5 +1,5 @@
 ---
-image: assets/haus-tambaran-maprik.jpg
+image: /course/5b-what-did-the-lifting/assets/haus-tambaran-maprik.jpg
 title: "Chapter 5b (interlude): What did the lifting?"
 description: A look back down the ladder at what got strangers to cooperate, culture, institutions, technology or force, and why the answer is a loop, not a ladder.
 chapter: 5b

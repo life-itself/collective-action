@@ -1,5 +1,5 @@
 ---
-image: assets/haka-all-blacks-wales-2019.jpg
+image: /course/3-manufactured-tribe/assets/haka-all-blacks-wales-2019.jpg
 title: "Chapter 3: The manufactured tribe"
 description: How groups too big for everyone to know each other hold together by making strangers feel like kin, through ritual, fictive kinship and costly signals, and who that leaves outside.
 chapter: 3

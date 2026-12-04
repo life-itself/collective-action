@@ -1,5 +1,5 @@
 ---
-image: assets/le-brun-horatius-cocles.jpg
+image: /course/0-intro/assets/le-brun-horatius-cocles.jpg
 title: "Chapter 0: Intro and motivation"
 description: Why collective action matters, from a school playground to the planet, and the frame we'll use for the rest of the course.
 chapter: 0

@@ -1,5 +1,5 @@
 ---
-image: assets/trench-german-1915.jpg
+image: /course/2-village-toolkit/assets/trench-german-1915.jpg
 title: "Chapter 2: The village toolkit"
 description: How small groups make cooperation hold, the tools a village uses to answer the five questions, and why they don't stretch past people who know each other.
 chapter: 2
