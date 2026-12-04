@@ -6,133 +6,131 @@ layout: plain
 showToc: false
 showEditLink: false
 ---
-<div class="xp">
-<div class="hero photo ph-moloch"><div class="wrap">
-<div class="eyebrow">collective action / ai</div>
-<h1>It's not madness. It's a <em>trap.</em></h1>
+<div class="ca">
+<div class="ca-hero ca-full ca-dc"><div class="ca-w">
+<div class="ca-t">
+<p class="kick">The AI race · a collective action problem</p>
+<h1>It's not madness. <span class="trap">It's a trap.</span></h1>
 <p class="lede">The people building the most powerful AI say it could go badly wrong. Then they build it faster. Both are true because no lab and no country can afford to slow down alone, and the sum of those sensible choices is a race almost nobody would choose.</p>
-<p class="deadpan">yes, really. and yes, we've slowed races like this before.</p>
-<div class="tldr">
-<h2>The whole page in five lines</h2>
-<ol>
-<li>Almost everyone at the frontier says we should go carefully. Each keeps racing, because slowing down alone just hands the lead to a rival.</li>
-<li>That's a collective action problem: we'd all be better off going carefully together, but nobody can afford to go first.</li>
-<li>It's why pause letters, safety pledges and summits keep giving way, whoever is in charge.</li>
-<li>It should be easier than climate: few players, and the chips can be counted. We've slowed arms races before.</li>
-<li>The way out is seeing what the others are doing, and a deal that makes slowing down safe. More blame won't do it.</li>
-</ol>
+<p class="dp">yes, really. and yes, we've slowed races like this before.</p>
+<a class="btn" href="#out">Skip to the way out ↓</a>
 </div>
 </div></div>
-<section><div class="wrap">
-<h2 class="sec">Yes, it's reckless. Here's why it keeps happening.</h2>
+<section id="five"><div class="ca-w ca-row">
+<div class="hd"><div><h2>The whole page in five lines</h2><p>For when you have thirty seconds.</p></div></div>
+<div class="bd"><ol class="five">
+<li><span>Almost everyone at the frontier says we should go carefully. Each keeps racing, because slowing down alone just hands the lead to a rival.</span></li>
+<li><span>That's a collective action problem: we'd all be better off going carefully together, but nobody can afford to go first.</span></li>
+<li><span>It's why pause letters, safety pledges and summits keep giving way, whoever is in charge.</span></li>
+<li><span>It should be easier than climate: few players, and the chips can be counted. We've slowed arms races before.</span></li>
+<li><span>The way out is seeing what the others are doing, and a deal that makes slowing down safe. More blame won't do it.</span></li>
+</ol></div>
+</div></section>
+<section id="reckless" class="tint"><div class="ca-w ca-row">
+<div class="hd"><div><h2>Yes, it's reckless. Here's why it keeps happening.</h2></div></div>
+<div class="bd">
 <p>If you're alarmed by the AI race, you have reason to be. In 2023 the heads of the leading labs signed a one-line statement: reducing the risk of extinction from AI should be a global priority, alongside pandemics and nuclear war. Since then they have spent more, shipped faster and cut corners on safety. Some of that is hypocrisy.</p>
 <p>But hypocrisy doesn't explain why it happens in every lab, in the US and in China, including labs founded by people worried about exactly this. When the same failure keeps happening with different people in charge, look for the structure underneath. It has a name.</p>
-<p class="def">A collective action problem: we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p>
+</div>
 </div></section>
-<section><div class="wrap">
-<h2 class="sec">How careful people built a race</h2>
-<p>Each step below made sense to the people who took it, where they stood. Watch the number on the right.</p>
-<div class="ledger-head" aria-hidden="true"><span>Year</span><span>What happened, and why it made sense</span><span>Spend $bn</span></div>
-<ol class="ledger">
-<li><div class="yr">2015<small>OpenAI</small></div>
-<div><h3>A lab is founded to keep AI safe</h3><p>OpenAI starts as a nonprofit, to make sure powerful AI benefits everyone and isn't left to one company.</p><p class="why"><b>Made sense:</b> if someone is going to build it, better the careful ones.</p></div>
-<div class="ppm">~25<span class="bar" style="width:4%"></span></div></li>
-<li><div class="yr">2018<small>the charter</small></div>
-<div><h3>A promise to stop racing at the end</h3><p>OpenAI's charter says that if a safety-conscious rival gets close to the finish first, OpenAI will stop competing and help it.</p><p class="why"><b>Made sense:</b> a promise about the finish line costs nothing until you're near it.</p></div>
-<div class="ppm">~65<span class="bar" style="width:11%"></span></div></li>
-<li><div class="yr">2019–21<small>the labs</small></div>
-<div><h3>The careful ones need money, and their own lab</h3><p>OpenAI takes billions from Microsoft. Staff worried it's moving too fast leave and found Anthropic, which also has to build frontier models to matter.</p><p class="why"><b>Made sense:</b> you can't study the frontier, or steer it, from behind.</p></div>
-<div class="ppm">~130<span class="bar" style="width:22%"></span></div></li>
-<li><div class="yr">2022<small>ChatGPT</small></div>
-<div><h3>The race goes public</h3><p>ChatGPT reaches a hundred million users in two months. Google declares a "code red". The same autumn the US cuts China off from the most advanced chips.</p><p class="why"><b>Made sense at home:</b> whoever ships first gets the users; whoever has the chips gets the lead.</p></div>
-<div class="ppm">~150<span class="bar" style="width:25%"></span></div></li>
-<li><div class="yr">2023<small>the letter</small></div>
-<div><h3>Thousands call for a six-month pause. Nobody pauses.</h3><p>An open letter asks every lab to stop training bigger models for six months. Two months later the lab heads sign their own warning, the one above. Then everyone keeps going.</p><p class="why"><b>Made sense:</b> signing costs nothing. Pausing alone hands the lead to whoever didn't.</p></div>
-<div class="ppm">~150<span class="bar" style="width:25%"></span></div></li>
-<li class="lobby"><div class="yr">All along<small>the finish line</small></div>
-<div><h3>The belief: whoever gets there first wins, maybe everything</h3><p>Most of us cooperate because we'll meet again: cheat today and you pay tomorrow. But if you believe there's a finish line, tomorrow stops counting. The closer you think the line is, the less any promise is worth, yours or your rival's. That belief, <a href="/course/2-village-toolkit#the-finish-line-a-draft-answer">on our reading</a>, is what turns a few sensible labs into a race. And the few who'd win big set the pace and fund the lobbying against rules. The rest of us carry the risk.</p></div>
-<div class="ppm"></div></li>
-<li><div class="yr">2024<small>safety</small></div>
-<div><h3>Safety teams shrink and leave</h3><p>OpenAI's team for controlling future superhuman AI is disbanded; its leaders quit, one saying safety had "taken a backseat to shiny products".</p><p class="why"><b>Made sense:</b> safety work slows you down, and products pay the bills.</p></div>
-<div class="ppm">~230<span class="bar" style="width:38%"></span></div></li>
-<li><div class="yr">2025<small>nations</small></div>
-<div><h3>Governments join the race</h3><p>A Chinese lab, DeepSeek, shows China is months behind, not years. The US launches a plan to "win the AI race", and the White House hails a $500bn private data-centre push. The world AI summit, started to talk about safety, is renamed to talk about "action".</p><p class="why"><b>Made sense at home:</b> no government wants to be the one that lost.</p></div>
-<div class="ppm">~400<span class="bar" style="width:67%"></span></div></li>
-<li class="now"><div class="yr">2026<small>now</small></div>
-<div><h3>The labs loosen their own brakes</h3><p>OpenAI rewrites its safety rules so it can adjust them if a rival ships without safeguards. Anthropic drops its promise to pause, saying no lab can slow down on its own. That's the trap, named by the people inside it. It's also a convenient excuse.</p></div>
-<div class="ppm">~600<span class="bar" style="width:100%"></span><small>est.</small></div></li>
+<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p><p class="aka-big">You may know it as an arms race, a race to the bottom, the <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a>, a multipolar trap or <a href="/Moloch">Moloch</a>. <a href="/Names%20of%20collective%20action%20problems">They're the same family.</a></p></div></section>
+<section id="story"><div class="ca-w ca-row">
+<div class="hd"><div><h2>How careful people built a race</h2><p>Each step made sense to the people who took it, where they stood. Watch the number on the right: what the biggest tech firms spend each year, in billions of dollars.</p></div></div>
+<div class="bd">
+<ol class="led">
+<li><div class="yr">2015<small>OpenAI</small></div><div><h3>A lab is founded to keep AI safe</h3><p>OpenAI starts as a nonprofit, to make sure powerful AI benefits everyone and isn't left to one company.</p><p class="why"><b>Made sense:</b> if someone is going to build it, better the careful ones.</p></div><div class="res">~25<span class="bar" style="--w:4%"></span></div></li>
+<li><div class="yr">2018<small>the charter</small></div><div><h3>A promise to stop racing at the end</h3><p>OpenAI's charter says that if a safety-conscious rival gets close to the finish first, OpenAI will stop competing and help it.</p><p class="why"><b>Made sense:</b> a promise about the finish line costs nothing until you're near it.</p></div><div class="res">~65<span class="bar" style="--w:11%"></span></div></li>
+<li><div class="yr">2019–21<small>the labs</small></div><div><h3>The careful ones need money, and their own lab</h3><p>OpenAI takes billions from Microsoft. Staff worried it's moving too fast leave and found Anthropic, which also has to build frontier models to matter.</p><p class="why"><b>Made sense:</b> you can't study the frontier, or steer it, from behind.</p></div><div class="res">~130<span class="bar" style="--w:22%"></span></div></li>
+<li><div class="yr">2022<small>ChatGPT</small></div><div><h3>The race goes public</h3><p>ChatGPT reaches a hundred million users in two months. Google declares a "code red". The same autumn the US cuts China off from the most advanced chips.</p><p class="why"><b>Made sense at home:</b> whoever ships first gets the users; whoever has the chips gets the lead.</p></div><div class="res">~150<span class="bar" style="--w:25%"></span></div></li>
+<li><div class="yr">2023<small>the letter</small></div><div><h3>Thousands call for a six-month pause. Nobody pauses.</h3><p>An open letter asks every lab to stop training bigger models for six months. Two months later the lab heads sign their own warning, the one above. Then everyone keeps going.</p><p class="why"><b>Made sense:</b> signing costs nothing. Pausing alone hands the lead to whoever didn't.</p></div><div class="res">~150<span class="bar" style="--w:25%"></span></div></li>
+<li class="lobby"><div class="yr">All along<small>the finish line</small></div><div><h3>The belief: whoever gets there first wins, maybe everything</h3><p>Most of us cooperate because we'll meet again: cheat today and you pay tomorrow. But if you believe there's a finish line, tomorrow stops counting. The closer you think the line is, the less any promise is worth, yours or your rival's. That belief, <a href="/course/2-village-toolkit#the-finish-line-a-draft-answer">on our reading</a>, is what turns a few sensible labs into a race. And the few who'd win big set the pace and fund the lobbying against rules. The rest of us carry the risk.</p></div><div class="res"></div></li>
+<li><div class="yr">2024<small>safety</small></div><div><h3>Safety teams shrink and leave</h3><p>OpenAI's team for controlling future superhuman AI is disbanded; its leaders quit, one saying safety had "taken a backseat to shiny products".</p><p class="why"><b>Made sense:</b> safety work slows you down, and products pay the bills.</p></div><div class="res">~230<span class="bar" style="--w:38%"></span></div></li>
+<li><div class="yr">2025<small>nations</small></div><div><h3>Governments join the race</h3><p>A Chinese lab, DeepSeek, shows China is months behind, not years. The US launches a plan to "win the AI race", and the White House hails a $500bn private data-centre push. The world AI summit, started to talk about safety, is renamed to talk about "action".</p><p class="why"><b>Made sense at home:</b> no government wants to be the one that lost.</p></div><div class="res">~400<span class="bar" style="--w:67%"></span></div></li>
+<li class="now"><div class="yr">2026<small>now</small></div><div><h3>The labs loosen their own brakes</h3><p>OpenAI rewrites its safety rules so it can adjust them if a rival ships without safeguards. Anthropic drops its promise to pause, saying no lab can slow down on its own. That's the trap, named by the people inside it. It's also a convenient excuse.</p></div><div class="res">~600<span class="bar" style="--w:100%"></span><small>est.</small></div></li>
 </ol>
 <p class="note">Spend is the yearly capital spending of the four biggest US tech firms (Microsoft, Alphabet, Amazon, Meta), rounded; little of it was for AI before 2022, most of it is now. Almost nobody in this story set out to build a reckless race.</p>
+</div>
 </div></section>
-<section><div class="wrap">
-<h2 class="sec">Why the AI race is so hard to stop</h2>
-<p><a href="/course/6-planetary-leap#2-the-five-questions-on-the-planet">Five questions</a> tell you how hard a trap like this is to escape. The AI race does better than climate on the first and third. Few players should make it easier; the belief in a finish line makes it harder.</p>
-<dl class="qs">
-<div class="q"><dt>How many have to cooperate?</dt><dd>Few: two big countries and a handful of labs. That should make it easier.</dd><span class="v ok">helps</span></div>
-<div class="q"><dt>Will we meet again?</dt><dd>Yes, for years. But if you think there's a finish line, the future stops counting.</dd><span class="v mid">partly</span></div>
-<div class="q"><dt>Can we see who cheats?</dt><dd>Partly. Chips, data centres and power use can be counted. What's being trained, and how carefully, can't.</dd><span class="v mid">partly</span></div>
-<div class="q"><dt>Can we punish cheats?</dt><dd>No. A country can rein in its own labs. Nobody can rein in the US or China.</dd><span class="v bad">fails</span></div>
-<div class="q"><dt>Can anyone fix it alone?</dt><dd>No. If one lab or one country stops, the others carry on.</dd><span class="v bad">no</span></div>
-</dl>
+<section id="hard" class="tint"><div class="ca-w ca-row">
+<div class="hd"><div><h2>Why the AI race is so hard to stop</h2><p><a href="/course/7-planetary-jump#2-the-five-questions-on-the-planet">Five questions</a> tell you how hard a trap like this is to escape. Few players should make it easier; the belief in a finish line makes it harder.</p></div></div>
+<div class="bd">
+<ul class="grade">
+<li><b>How many have to cooperate?</b><span>Few: two big countries and a handful of labs. That should make it easier.</span><i class="ok">helps</i></li>
+<li><b>Will we meet again?</b><span>Yes, for years. But if you think there's a finish line, the future stops counting.</span><i class="mid">partly</i></li>
+<li><b>Can we see who cheats?</b><span>Partly. Chips, data centres and power use can be counted. What's being trained, and how carefully, can't.</span><i class="mid">partly</i></li>
+<li><b>Can we punish cheats?</b><span>No. A country can rein in its own labs. Nobody can rein in the US or China.</span><i class="no">fails</i></li>
+<li><b>Can anyone fix it alone?</b><span>No. If one lab or one country stops, the others carry on.</span><i class="no">no</i></li>
+</ul>
 <p>Capability is visible; care is not. Everyone can see who has the best model. Nobody outside can see how carefully it was built. So the race rewards what shows, and safety is the corner that gets cut.</p>
 <p>And the risk lands on people who aren't in the race: everyone else. Eight billion people carry the downside of a contest run by a few hundred.</p>
+</div>
 </div></section>
-<section><div class="wrap">
-<h2 class="sec">There's a chokepoint</h2>
+<section id="chokepoint" class="band"><div class="ca-w ca-row">
+<div class="hd"><div><h2>There's a chokepoint</h2><p>A trap is easier to escape when you can see who's cheating.</p></div></div>
+<div class="bd">
 <div class="stat"><b>1</b><span>company, ASML in the Netherlands, makes the machines that print the most advanced chips.</span></div>
 <p>Carbon comes out of billions of chimneys and exhausts. Frontier AI runs on millions of specialised chips in a few dozen giant data centres. Nvidia designs most of them; TSMC in Taiwan makes most of them. That's countable.</p>
-<p>A trap is easier to escape when you can see who's cheating. Here, you mostly can. Someone still has to agree to look.</p>
+<p>Here, you can mostly see who's racing. Someone still has to agree to look.</p>
+</div>
 </div></section>
-<section><div class="wrap">
-<h2 class="sec">We've slowed races before</h2>
-<p>In the Cold War the US and the Soviet Union each built weapons because the other might. Neither trusted the other. They still made deals that held, because they found ways to check.</p>
-<div class="cmp-scroll"><table class="cmp">
-<thead><tr><th></th><th class="c">Nuclear test ban · 1963</th><th class="w">AI race · today</th></tr></thead>
+<section id="before"><div class="ca-w ca-row">
+<div class="hd"><div><h2>We've slowed races before</h2><p>In the Cold War the US and the Soviet Union each built weapons because the other might. Neither trusted the other. They still made deals that held, because they found ways to check.</p></div></div>
+<div class="bd">
+<div class="cmp"><table>
+<thead><tr><th></th><th class="cw">Nuclear test ban · 1963</th><th>AI race · today</th></tr></thead>
 <tbody>
-<tr><th>Who had to act</th><td>Three nuclear powers</td><td>Two countries, a handful of labs</td></tr>
-<tr><th>Could you see cheating?</th><td>Yes. Tests in the air show up worldwide.</td><td>Partly. Chips yes, care no.</td></tr>
-<tr><th>A stick?</th><td>Your rival restarts testing</td><td>Not yet. Chip export controls, aimed at one side.</td></tr>
-<tr><th>A way to stop safely?</th><td>Yes. Test underground instead.</td><td>Not yet</td></tr>
-<tr><th>Result</th><td>No atmospheric tests by the signers since</td><td>Spending doubling every couple of years</td></tr>
+<tr><th>Who had to act</th><td class="cw" data-l="Test ban">Three nuclear powers</td><td data-l="AI race">Two countries, a handful of labs</td></tr>
+<tr><th>Could you see cheating?</th><td class="cw" data-l="Test ban">Yes. Tests in the air show up worldwide.</td><td data-l="AI race">Partly. Chips yes, care no.</td></tr>
+<tr><th>A stick?</th><td class="cw" data-l="Test ban">Your rival restarts testing</td><td data-l="AI race">Not yet. Chip export controls, aimed at one side.</td></tr>
+<tr><th>A way to stop safely?</th><td class="cw" data-l="Test ban">Yes. Test underground instead.</td><td data-l="AI race">Not yet</td></tr>
+<tr><th>Result</th><td class="cw" data-l="Test ban">No atmospheric tests by the signers since</td><td data-l="AI race">Spending doubling every couple of years</td></tr>
 </tbody>
 </table></div>
-<p>The later arms-control treaties went further: whole classes of missiles were destroyed, with inspectors on each other's soil. "Trust, but verify." Rivals who fear each other can still slow down, if they can watch.</p>
+<p>The later arms-control treaties went further: whole classes of missiles were destroyed, with inspectors on each other's soil. "Trust, but verify." Rivals who fear each other can still slow down, if they can watch. <a href="/arms-race">The full story of the nuclear arms race.</a></p>
+</div>
 </div></section>
-<section><div class="wrap">
-<h2 class="sec">What could work</h2>
-<ul class="ways">
-<li><h3>Count the chips</h3><p>Track where advanced chips go and register the giant training runs. If each side can see what the other is building, slowing down stops being a gamble.</p></li>
-<li><h3>Go at the speed of safety</h3><p>Not a pause forever, but an agreement that the leaders stay close to what we know how to make safe, and move up together as safety research catches up. Economists who model the race find this can hold, if each side can see the other quickly. <a href="/Pace%20(game)">You can play their model as a game.</a></p></li>
-<li><h3>A deal between the two that matter</h3><p>In 2024 the US and Chinese presidents agreed that humans, not AI, should decide on using nuclear weapons. It's small. It could also be the first brick of an arms-control deal for AI.</p></li>
-<li><h3>Make care visible</h3><p>Outside testing, audits, and rules that labs show what they have built before they ship it. Then the race can reward care, not just speed.</p></li>
-</ul>
+<section id="out" class="tint esc-s"><div class="ca-w"><img class="joined" src="/assets/arntz/joined.svg" alt="Twelve men and women standing in a row, holding hands"></div><div class="ca-w ca-row">
+<div class="hd"><div><h2>What could work</h2><p>Each one makes slowing down the sensible choice for each lab and each country, not just the right one.</p></div></div>
+<div class="bd">
+<div class="moves">
+<div><h3>Count the chips</h3><p>Track where advanced chips go and register the giant training runs. If each side can see what the other is building, slowing down stops being a gamble.</p></div>
+<div><h3>Go at the speed of safety</h3><p>Not a pause forever, but an agreement that the leaders stay close to what we know how to make safe, and move up together as safety research catches up. Economists who model the race find this can hold, if each side can see the other quickly. <a href="/Pace%20(game)">You can play their model as a game.</a></p></div>
+<div><h3>A deal between the two that matter</h3><p>In 2024 the US and Chinese presidents agreed that humans, not AI, should decide on using nuclear weapons. It's small. It could also be the first brick of an arms-control deal for AI.</p></div>
+<div><h3>Make care visible</h3><p>Outside testing, audits, and rules that labs show what they have built before they ship it. Then the race can reward care, not just speed.</p></div>
+</div>
+</div>
 </div></section>
-<section><div class="wrap">
-<h2 class="sec">What this changes</h2>
-<p>Blame asks which CEO is the villain. This asks a more useful question: what would make slowing down the sensible choice for each lab and each country? Use it on any AI plan you read.</p>
-<ol class="checks">
-<li>Who's in? Does it include both the US and China?</li>
-<li>How will we know if someone races ahead?</li>
-<li>What happens if they do?</li>
-<li>What makes it safe to slow down first?</li>
+<section id="checks"><div class="ca-w ca-row">
+<div class="hd"><div><h2>What this changes</h2><p>Blame asks which CEO is the villain. This asks a more useful question: what would make slowing down the sensible choice for each lab and each country?</p></div></div>
+<div class="bd">
+<p>Use these four questions on any AI plan you read:</p>
+<ol class="five">
+<li><span>Who's in? Does it include both the US and China?</span></li>
+<li><span>How will we know if someone races ahead?</span></li>
+<li><span>What happens if they do?</span></li>
+<li><span>What makes it safe to slow down first?</span></li>
 </ol>
-<p>Hard is not the same as hopeless. With so few players and a supply chain you can count, this trap should be easier to escape than climate. It needs a breakthrough in cooperation, and soon. Knowing what kind of problem it is comes first.</p>
+<p style="margin-top:24px">Hard is not the same as hopeless. With so few players and a supply chain you can count, this trap should be easier to escape than climate. It needs a breakthrough in cooperation, and soon. Knowing what kind of problem it is comes first.</p>
+</div>
 </div></section>
-<footer class="foot"><div class="wrap">
-<p class="aka"><a href="/Names%20of%20collective%20action%20problems">you may know it as</a>: arms race · race to the bottom · <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a> · multipolar trap · Moloch</p>
-<a class="cta" href="/course">Go deeper: the free course →</a>
-<p class="note">Sources</p>
-<ul class="sources">
-<li><a href="https://openai.com/index/introducing-openai/">Introducing OpenAI (2015)</a> and <a href="https://openai.com/charter/">the OpenAI Charter (2018)</a></li>
-<li><a href="https://futureoflife.org/open-letter/pause-giant-ai-experiments/">Pause Giant AI Experiments: an open letter (March 2023)</a></li>
-<li><a href="https://www.safe.ai/work/statement-on-ai-risk">Statement on AI Risk, Center for AI Safety (May 2023)</a></li>
-<li>Superalignment team disbanded: <a href="https://x.com/janleike/status/1791498174659715494">Jan Leike's resignation thread (May 2024)</a></li>
-<li><a href="https://www.whitehouse.gov/articles/2025/07/white-house-unveils-americas-ai-action-plan/">America's AI Action Plan (July 2025)</a></li>
-<li>US chip export controls: <a href="https://www.bis.gov/">Bureau of Industry and Security (October 2022 onwards)</a></li>
-<li>US–China statement on human control of nuclear weapons: <a href="https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/11/16/readout-of-president-joseph-r-biden-jr-s-meeting-with-president-xi-jinping-of-the-peoples-republic-of-china-3/">White House readout (November 2024)</a></li>
-<li>Big Tech capital spending: company annual reports, rounded</li>
-<li><a href="https://www.paradigm.xyz/writing/the-game-theory-of-ai-pacing">The Game Theory of AI Pacing</a>, Paradigm (2026), on the Fudenberg–Koh models of racing and pacing</li>
-<li><a href="https://www.state.gov/limited-test-ban-treaty/">Limited Test Ban Treaty (1963)</a></li>
+<section id="course" class="band"><div class="ca-w ca-row">
+<div class="hd"><div><h2>Go deeper: the free course</h2><p><i>Intro to Collective Action</i>: eight chapters, free to read, from game theory basics to cooperation at planetary scale.</p></div></div>
+<div class="bd">
+<ul class="qs3">
+<li><a href="/course/2-village-toolkit#the-finish-line-a-draft-answer"><h3>Why does a finish line break cooperation?</h3><p>Chapter 2: why we cooperate when we'll meet again, and what happens when we think we won't.</p></a></li>
+<li><a href="/course/7-planetary-jump#the-ai-race-on-the-route"><h3>Two countries, a handful of labs. Where do we push?</h3><p>Chapter 7: the AI race at planetary scale, and the route out.</p></a></li>
+<li><a href="/course/1-basics"><h3>Is it a prisoner's dilemma, a stag hunt or chicken?</h3><p>Chapter 1: the basic traps, and how to tell them apart.</p></a></li>
 </ul>
-</div></footer>
+<a class="btn" href="/course">Start the course →</a>
+</div>
+</div></section>
+<section class="ca-foot"><div class="ca-w ca-row">
+<div class="hd"><div><p class="aka">collectiveaction.fyi</p></div></div>
+<div class="bd">
+<p>Sources: <a href="https://openai.com/index/introducing-openai/">Introducing OpenAI (2015)</a> and <a href="https://openai.com/charter/">the OpenAI Charter (2018)</a> · <a href="https://futureoflife.org/open-letter/pause-giant-ai-experiments/">Pause Giant AI Experiments: an open letter (March 2023)</a> · <a href="https://www.safe.ai/work/statement-on-ai-risk">Statement on AI Risk, Center for AI Safety (May 2023)</a> · superalignment team disbanded, <a href="https://x.com/janleike/status/1791498174659715494">Jan Leike's resignation thread (May 2024)</a> · <a href="https://www.whitehouse.gov/articles/2025/07/white-house-unveils-americas-ai-action-plan/">America's AI Action Plan (July 2025)</a> · US chip export controls, <a href="https://www.bis.gov/">Bureau of Industry and Security (October 2022 onwards)</a> · US–China statement on human control of nuclear weapons, <a href="https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/11/16/readout-of-president-joseph-r-biden-jr-s-meeting-with-president-xi-jinping-of-the-peoples-republic-of-china-3/">White House readout (November 2024)</a> · Big Tech capital spending, company annual reports, rounded · <a href="https://www.paradigm.xyz/writing/the-game-theory-of-ai-pacing">The Game Theory of AI Pacing</a>, Paradigm (2026), on the Fudenberg–Koh models of racing and pacing · <a href="https://www.state.gov/limited-test-ban-treaty/">Limited Test Ban Treaty (1963)</a>.</p>
+<p>Photo: <a href="https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg">data storage racks at Pi Data Centers, Amravati</a>, by PiDatacenters, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; turned grey and printed into ochre.</p>
+<p>Look things up in the wiki: <a href="/Names%20of%20collective%20action%20problems">the many names for the same problem</a> · <a href="/Pace%20(game)">Pace, a playable AI race</a> · the same trap in <a href="/climate">climate</a> and <a href="/arms-race">arms races</a>.</p>
+<p>By <a href="https://rufuspollock.com">Rufus Pollock</a> of <a href="https://seedsofrenaissance.org">Seeds of Renaissance Research</a> and <a href="https://lifeitself.org">Life Itself</a>.</p>
+</div>
+</div></section>
 </div>
