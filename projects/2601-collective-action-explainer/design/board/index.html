@@ -86,7 +86,7 @@ a{color:var(--cool)}
 <div class="tl"><h3>Also before: your 30 November mockup</h3><div class="take"><span class="k">keep →</span> what you liked: heavy black Archivo with the one red word, mono links at the right of a thin top bar, plain grey ground.</div><div class="leave"><span class="k">leave →</span> one 44rem strip as the whole page at desktop width. Right for an article, too thin for a front door.</div></div></figure></div>
 
 <h2>Mood board</h2>
-<p>Six references and one anti-reference. Pictures to react to, not options. Each has one thing to take and one to leave.</p>
+<p>Five references and one anti-reference (<i>The Evolution of Trust</i> was here; dropped on your reaction). Each has one thing to take and one to leave.</p>
 
 <div class="two">
 <figure class="ref"><img src="ai2027.jpg" alt="AI 2027 scrolled down: text column and a big grid of squares comparing compute on the left, the live status panel on the right">
@@ -99,8 +99,7 @@ a{color:var(--cool)}
 <div class="tl"><h3>Whole Earth Catalog, fall 1969</h3><div class="take"><span class="k">take →</span> one small Earth in a field of black and a single line of type. The scale makes the point, the same lineage as Earthrise.</div><div class="leave"><span class="k">leave →</span> the type is an afterthought; our headline has to hit.</div></div></figure>
 <figure class="ref"><img src="arntz.jpg" alt="Gerd Arntz, 1931: five identical black figures of unemployed men standing in a row on ochre">
 <div class="tl"><h3>Gerd Arntz, "the unemployed", 1931 (for Otto Neurath's Isotype)</h3><div class="take"><span class="k">take →</span> the same figure repeated says "everyone is in the same position". Flat, heavy, one colour. Our 4 → 8 bn scale and "each player" could be drawn this way.</div><div class="leave"><span class="k">leave →</span> the ochre; ours would be ink with the trap red.</div></div></figure>
-<figure class="ref"><img src="trust.jpg" alt="The Evolution of Trust by Nicky Case: hand-drawn title ringed by a network of small identical characters">
-<div class="tl"><h3>The Evolution of Trust (Nicky Case)</h3><div class="take"><span class="k">take →</span> the closest peer: the same game-theory trap, explained plainly with wit. Many identical small players, linked, around one title: the subject drawn as a picture.</div><div class="leave"><span class="k">leave →</span> the hand-drawn, game-like look and the play button; you've ruled out explorables.</div></div></figure>
+
 </div>
 
 <h2>Anti-reference</h2>
@@ -109,12 +108,164 @@ a{color:var(--cool)}
 <div class="tl"><h3>The docs layout (Docusaurus)</h3><div class="leave"><span class="k">leave →</span> sidebar left, contents right, the page squeezed in between. You've said no to this. Also avoid the startup tics: three cards in a row, gradients, tracked capitals.</div></div></figure>
 </div>
 
-<h2>What I need from you</h2>
+<h2>Your reaction (4 December)</h2>
+<ul class="notes">
+<li><b>Out:</b> <i>The Evolution of Trust</i>, "intentionally very playful and kind of a bit almost childlike".</li>
+<li><b>In:</b> the Whole Earth Catalog and Gerd Arntz, "these have real energy to them". The Whole Earth type is "just beautiful", if "a bit off", like a typewriter.</li>
+<li><b>Layout:</b> the two halves from sshhole and AI 2027, without the black terminal look.</li>
+<li><b>Colour:</b> "the blue is horrible". The red is "very almost like blood… maybe a bit intense". Think of the whole site's colour the way sshhole has yellow on black.</li>
+</ul>
+
+<h2>Directions</h2>
+<p>Two ways to read the feel. (A third, "Highlighter", black on white with a yellow highlighter pen on key sentences, was cut after critique as too close to today's site; the highlighter can live on as an emphasis device in either.) All three share what you've agreed: a first screen in two halves, links on the right of the navbar, the Earthrise mark, and Archivo, Source Serif and Plex Mono. They differ in colour, in the picture and in one signature element. No blue anywhere. Each is the top of the home page at desktop width, then one section, then the specifics.</p>
+
+<style>
+.spec{margin:36px 0 12px}
+.spec>h3{font-size:26px;margin:0 0 4px}
+.spec>.one{margin:0 0 14px;color:var(--mut);max-width:52rem}
+.fr{border:1px solid var(--rule);border-radius:6px;overflow:hidden;color-scheme:light}
+.fr .nav{display:flex;align-items:center;gap:18px;padding:12px 24px;font:500 14px/1 Archivo,sans-serif}
+.fr .nav .wm{display:flex;align-items:center;gap:9px;font-weight:800;font-stretch:80%;font-size:16px;margin-right:auto}
+.fr .nav .wm i{width:24px;height:24px;border-radius:5px;background:url(earthrise.jpg) 58% 28%/240% auto;display:block}
+.fr .nav .lk{display:flex;gap:18px}
+.fr .nav .sr{width:120px;height:26px;border-radius:5px;border:1px solid currentColor;opacity:.35}
+.fr .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:460px}
+.fr .hero .t{padding:48px 40px 40px;display:flex;flex-direction:column;justify-content:center}
+.fr .hero .pic{position:relative;overflow:hidden;min-height:300px}
+.fr .hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fr .hl{margin:0 0 18px;font-family:Archivo,sans-serif;line-height:1;letter-spacing:-.01em;text-wrap:balance}
+.fr .sf{font:19px/1.5 "Source Serif 4",serif;margin:0 0 14px;max-width:34rem}
+.fr .dp{font:14px/1.4 "IBM Plex Mono",monospace;margin:0 0 22px;opacity:.75}
+.fr .cta{align-self:flex-start;font:800 16px/1 Archivo,sans-serif;font-stretch:90%;padding:13px 18px;text-decoration:none}
+.fr .sec{padding:36px 40px 40px}
+.fr .sec h4{font:800 28px/1.1 Archivo,sans-serif;font-stretch:85%;margin:0 0 6px}
+.fr .sec p{font:17px/1.55 "Source Serif 4",serif;max-width:40rem;margin:0 0 18px}
+.fr .scale{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:end}
+.fr .scale b{display:block;font-family:Archivo,sans-serif;line-height:.9;font-variant-numeric:tabular-nums}
+.fr .scale span{display:block;font:15px/1.35 "Source Serif 4",serif;margin-top:6px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px 28px;margin-top:16px;font-size:15.5px}
+.meta h5{font:700 13px/1 Archivo,sans-serif;margin:0 0 6px;color:var(--mut)}
+.meta p{margin:0 0 6px}
+.sw{display:flex;gap:6px;flex-wrap:wrap}
+.sw span{display:flex;flex-direction:column;justify-content:flex-end;width:74px;height:58px;padding:5px;border-radius:4px;border:1px solid var(--rule);font:500 11px/1.2 "IBM Plex Mono",monospace}
+.rec-tag{display:inline-block;font:700 13px/1 Archivo,sans-serif;background:var(--ink);color:var(--bg);padding:5px 8px;border-radius:3px;vertical-align:middle;margin-left:8px}
+
+/* A Whole Earth */
+.A{background:#fafaf8;color:#121212}
+.A .nav{background:#0c0c0b;color:#e9e8e3}
+.A .hero{background:#0c0c0b;color:#f1efe9}
+.A .hl{font-weight:600;font-stretch:125%;font-size:clamp(30px,3.6vw,46px);letter-spacing:.005em;line-height:1.08}
+.A .hl em{font-style:normal;color:#ffd84d}
+.A .sf{color:#d8d6cf}
+.A .pic.earth{background:#0c0c0b;display:flex;align-items:center;justify-content:center}
+.A .pic.earth img{position:static;width:clamp(56px,7vw,96px);height:auto;mix-blend-mode:lighten;margin-top:-12%}
+.A .pic.earth small{position:absolute;bottom:18px;right:22px;font:12px/1 "IBM Plex Mono",monospace;color:#6f6e69}
+.A .cta{background:#f1efe9;color:#0c0c0b}
+.A .scale b{font-weight:600;font-stretch:125%}
+.A .scale li:nth-child(1) b{font-size:28px}.A .scale li:nth-child(2) b{font-size:38px}.A .scale li:nth-child(3) b{font-size:50px}.A .scale li:nth-child(4) b{font-size:66px}
+.A .scale li:nth-child(4) span{border-color:#ffd84d;border-top-width:6px}
+.A .scale span{border-top:2px solid #121212;padding-top:8px;margin-top:10px}
+
+/* B Arntz */
+.B{background:#fbfaf5;color:#171510}
+.B .nav{background:#fbfaf5;border-bottom:2px solid #171510}
+.B .hero{background:#d6a12b;color:#171510}
+.B .hl{font-weight:900;font-stretch:70%;font-size:clamp(40px,5.2vw,68px);line-height:.92}
+.B .hl em{font-style:normal;background:#171510;color:#d6a12b;padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.B .cta{background:#171510;color:#fbfaf5}
+.B .pic.fig{display:flex;align-items:flex-end;justify-content:center;padding:40px 24px 0}
+.B .pic.fig svg{width:100%;height:auto;max-height:400px;position:static}
+.B .scale svg{display:block;width:100%;height:auto}
+.B .scale li{border-top:3px solid #171510;padding-top:10px}
+.B .scale b{font-weight:900;font-stretch:72%;font-size:34px}
+.B .scale li:last-child b{background:#d6a12b;padding:0 4px;display:inline-block}
+
+/* C Highlighter */
+.C{background:#fff;color:#14161a}
+.C .nav{border-bottom:1px solid #e3e4e6}
+.C .hero{background:#fff}
+.C .hl{font-weight:900;font-stretch:72%;font-size:clamp(40px,5.2vw,68px);line-height:.94}
+.C .hl em{font-style:normal;background:linear-gradient(transparent 12%,#ffd84d 12%,#ffd84d 88%,transparent 88%);padding:0 .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.C .pic{margin:28px 28px 28px 0;border-radius:4px;background:#000}
+.C .cta{background:#14161a;color:#fff}
+.C .led{list-style:none;margin:0;padding:0;border-top:2px solid #14161a;max-width:46rem}
+.C .led li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid #e3e4e6}
+.C .led .y{font:500 15px/1.3 "IBM Plex Mono",monospace}
+.C .led h6{font:800 18px/1.25 Archivo,sans-serif;font-stretch:90%;margin:0 0 4px}
+.C .led p{font-size:15.5px;margin:0}
+.C .led mark{background:#ffd84d;color:inherit;padding:0 .15em}
+
+@media(max-width:760px){
+.fr .hero{grid-template-columns:1fr}
+.fr .hero .pic{min-height:240px;order:-1}
+.C .pic{margin:16px 16px 0}
+.fr .nav .lk,.fr .nav .sr{display:none}
+.fr .hero .t,.fr .sec{padding:28px 20px}
+.fr .scale{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fr .scale b{white-space:nowrap}.A .scale li:nth-child(3) b{font-size:34px}.A .scale li:nth-child(4) b{font-size:44px}
+}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="man" viewBox="0 0 24 60"><rect x="6" y="2" width="12" height="5" rx="1.5"/><rect x="6" y="6" width="16" height="2"/><rect x="7.5" y="9" width="9" height="9" rx="3"/><rect x="7" y="20" width="10" height="22"/><rect x="2.8" y="20" width="3.4" height="20" rx="1"/><rect x="17.8" y="20" width="3.4" height="20" rx="1"/><rect x="7" y="42.8" width="4.6" height="17.2"/><rect x="12.4" y="42.8" width="4.6" height="17.2"/></symbol>
+</defs></svg>
+
+<!-- A -->
+<section class="spec">
+<h3>A. Whole Earth<span class="rec-tag">recommended</span></h3>
+<p class="one">Grave and spacious, like the 1969 cover: a tiny Earth in a field of black, and wide lettering. The only colours are the Earth itself and one yellow, sshhole's yellow on black, for the trap. No red, no blue. The full Earthrise photo stays for the share card and the issue pages.</p>
+<div class="fr A">
+<div class="nav"><span class="wm"><i></i>collectiveaction.fyi</span><span class="lk"><span>Climate</span><span>AI race</span><span>Arms race</span><span>Course</span><span>Wiki</span></span><span class="sr"></span></div>
+<div class="hero"><div class="t">
+<p class="hl">Everyone's being rational. <em>That's the trap.</em></p>
+<p class="sf">Nobody wants a hotter planet or a reckless race to build AI. We're getting both. Each country, company and person is making the choice that makes sense where they stand, and the sum is a disaster nobody chose.</p>
+<p class="dp">it has a name. and people have escaped it before.</p>
+<a class="cta">The whole page in five lines ↓</a>
+</div><div class="pic earth"><img src="earth.jpg" alt="The Earth, small, in a field of black (from Earthrise, Apollo 8, 1968)"><small>one planet. everyone on it.</small></div></div>
+<div class="sec"><h4>Same game, bigger number</h4><p>Add players and it gets harder: you can't see who skipped, you'll never meet most of them, and your own effort makes no visible difference.</p>
+<ul class="scale" style="list-style:none;padding:0;margin:0"><li><b>4</b><span>flatmates and the washing-up</span></li><li><b>200</b><span>households and the street's litter</span></li><li><b>10,000</b><span>boats and a shared fishery</span></li><li><b>8 bn</b><span>people and the climate</span></li></ul></div>
+</div>
+<div class="meta">
+<div><h5>Colour</h5><div class="sw"><span style="background:#0c0c0b;color:#eee">#0c0c0b</span><span style="background:#fafaf8">#fafaf8</span><span style="background:#ffd84d">#ffd84d</span><span style="background:#8a8984;color:#fff">#8a8984</span></div></div>
+<div><h5>Type</h5><p>Headlines in Archivo at its widest (125%) and semibold, to echo the Whole Earth lettering. Source Serif for the standfirst. Plex Mono for the aside and the one caption in the black.</p></div>
+<div><h5>Signature</h5><p>Numbers that grow with the scale, standing on one line: 4 is small, 8 bn is huge and sits on the one yellow rule.</p></div>
+<div><h5>Says / risk / draws on</h5><p><b>Says:</b> this is about the whole planet, calmly. <b>Risk:</b> a half-screen of black with a tiny Earth is a bold use of space, and some will read it as empty; wide type takes room on phones. <b>Draws on:</b> Whole Earth Catalog, Earthrise, sshhole's yellow on black.</p></div>
+</div>
+</section>
+
+<!-- B -->
+<section class="spec">
+<h3>B. Arntz</h3>
+<p class="one">Energy and plain facts: ochre and black, flat and heavy, like a 1930s picture-statistics poster. The trap is drawn as one figure repeated: everyone in the same position. Earthrise stays as the mark and closes the page.</p>
+<div class="fr B">
+<div class="nav"><span class="wm"><i></i>collectiveaction.fyi</span><span class="lk"><span>Climate</span><span>AI race</span><span>Arms race</span><span>Course</span><span>Wiki</span></span><span class="sr"></span></div>
+<div class="hero"><div class="t">
+<p class="hl">Everyone's being rational. <em>That's the trap.</em></p>
+<p class="sf">Nobody wants a hotter planet or a reckless race to build AI. We're getting both. Each country, company and person is making the choice that makes sense where they stand, and the sum is a disaster nobody chose.</p>
+<p class="dp">it has a name. and people have escaped it before.</p>
+<a class="cta">The whole page in five lines ↓</a>
+</div><div class="pic fig"><svg viewBox="0 0 270 136" role="img" aria-label="Five identical black figures standing in a row"><g fill="#171510"><use href="#man" x="0" y="0" width="54" height="136"/><use href="#man" x="54" y="0" width="54" height="136"/><use href="#man" x="108" y="0" width="54" height="136"/><use href="#man" x="162" y="0" width="54" height="136"/><use href="#man" x="216" y="0" width="54" height="136"/></g></svg></div></div>
+<div class="sec"><h4>Same game, bigger number</h4><p>Add players and it gets harder: you can't see who skipped, you'll never meet most of them, and your own effort makes no visible difference.</p>
+<ul class="scale" style="list-style:none;padding:0;margin:0">
+<li><svg viewBox="0 0 88 56" aria-hidden="true"><g fill="#171510"><use href="#man" x="0" width="22" height="55"/><use href="#man" x="22" width="22" height="55"/><use href="#man" x="44" width="22" height="55"/><use href="#man" x="66" width="22" height="55"/></g></svg><b>4</b><span>flatmates and the washing-up</span></li>
+<li><svg viewBox="0 0 88 56" aria-hidden="true"><defs><pattern id="pb1" width="8.8" height="22.4" patternUnits="userSpaceOnUse"><use href="#man" width="8.8" height="22.4"/></pattern></defs><rect width="88" height="56" fill="url(#pb1)"/></svg><b>200</b><span>households and the street's litter</span></li>
+<li><svg viewBox="0 0 88 56" aria-hidden="true"><defs><pattern id="pb2" width="3.3" height="8.4" patternUnits="userSpaceOnUse"><use href="#man" width="3.3" height="8.4"/></pattern></defs><rect width="88" height="56" fill="url(#pb2)"/></svg><b>10,000</b><span>boats and a shared fishery</span></li>
+<li><svg viewBox="0 0 88 56" aria-hidden="true"><defs><pattern id="pb3" width="1.1" height="2.75" patternUnits="userSpaceOnUse"><use href="#man" width="1.1" height="2.75"/></pattern></defs><rect width="88" height="56" fill="url(#pb3)"/></svg><b>8 bn</b><span>people and the climate</span></li>
+</ul></div>
+</div>
+<div class="meta">
+<div><h5>Colour</h5><div class="sw"><span style="background:#d6a12b">#d6a12b</span><span style="background:#171510;color:#eee">#171510</span><span style="background:#fbfaf5">#fbfaf5</span><span style="background:#8a6512;color:#fff">#8a6512</span></div></div>
+<div><h5>Type</h5><p>Archivo black and condensed (70%), big and tight, as today. Source Serif for reading, Plex Mono for the aside. The "trap" words knocked out of a black bar.</p></div>
+<div><h5>Signature</h5><p>The repeated figure: four people, then a crowd, then a fine texture at 8 bn where you can no longer see the person. The scale becomes a picture you can read in a second.</p></div>
+<div><h5>Says / risk / draws on</h5><p><b>Says:</b> it's about all of us, and it can be counted. <b>Risk:</b> ochre plus figures can tip into retro pastiche; the figures need drawing well. <b>Draws on:</b> Arntz and Neurath's Isotype, posters, the trap as a crowd.</p></div>
+</div>
+</section>
+
+<h2>Recommendation and what I need</h2>
 <ol class="qs">
-<li>Which of these pull you, and which don't? A word on each is enough.</li>
-<li>Is the feel right: "plain about the trap, steady about the way out"?<span class="rec">If you don't answer, I'll go with it.</span></li>
-<li>Anything to look at that's missing? I can widen the board in any direction before naming directions.</li>
+<li>Pick a direction, or a blend.<span class="rec">I recommend <b>A, Whole Earth</b>: it takes the two things you loved most (the 1969 cover's tiny Earth and its lettering), puts yellow on black in place of the blood red, and drops the blue. B is the bolder alternative if you want a poster; its figure could also come into A for the scale section once it's drawn properly.</span></li>
+<li>The "way out". Neither direction gives it a colour of its own: the escapes are shown by layout and pictures instead (for A, sections that move from black to daylight paper).<span class="rec">If you want a second colour, I'll try one inside the chosen direction.</span></li>
 </ol>
+
 </main>
 <footer class="w"><p class="small">Gerd Arntz pictogram, photographed at Museum Marienthal by Herzi Pinki, CC BY-SA 4.0, via Wikimedia Commons. Whole Earth Catalog cover: public domain, via Wikimedia Commons. Site screenshots taken 4 December 2026. Brief: projects/2601-collective-action-explainer/design/brief.md in the collective-action repo.</p></footer>
 </body>

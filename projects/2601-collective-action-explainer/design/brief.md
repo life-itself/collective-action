@@ -34,7 +34,7 @@ In pictures: one big picture and plain words, like a newspaper front page, not a
 
 ## Fixed
 
-- Earthrise photo (hero and logo), the warm/cool colours `#c8412a` / `#2a6a9e`, the fonts Archivo, Source Serif 4, IBM Plex Mono.
+- Earthrise photo (hero and logo), the fonts Archivo, Source Serif 4, IBM Plex Mono. (Colours were fixed; reopened by Rufus 2026-12-04, see below.)
 - The copy (this is a design job, not a rewrite).
 - Flowershow: `layout: plain` pages with raw HTML in `<div class="xp">`, no scripts in `.md`, CSS in `custom.css`. The navbar and footer are Flowershow's, styled from CSS and `config.json`.
 - No site sidebar plus page TOC on these pages.
@@ -58,3 +58,15 @@ In pictures: one big picture and plain words, like a newspaper front page, not a
 
 - Feel phrase: "plain about the trap, steady about the way out". Default: use it unless Rufus has a better one.
 - Wisdom and AI as a model: take its use of the width, leave its look (caps serif, cream).
+
+## Rufus's reaction to the mood board (2026-12-04)
+
+Decisions, in his words where they matter:
+
+- Agrees with the board analysis overall ("generally I agree with your analysis of the mood board").
+- **Evolution of Trust: out.** "intentionally very playful and kind of a bit almost childlike". Not the style.
+- **Whole Earth Catalog and Gerd Arntz: in.** "these have real energy to them". Whole Earth: "I even really like the font... it's just beautiful", though it looks "like a typewriter... something's a bit off", and he's unsure whether to copy it.
+- **sshhole: take the two halves, not the black terminal look.** AI 2027 "also has kind of the two halves".
+- **Colours must change.** "the blue is horrible... the blue doesn't work". The red: "I kind of like the red... very strong, very almost like blood. It's maybe a bit intense." Think of a site style the way sshhole had yellow on black.
+
+So the fixed list loses the warm/cool hex values: colour is now open. Fonts and Earthrise stay.
