@@ -1,13 +1,13 @@
 {
   "title": "Collective Action",
   "description": "Nobody wants a hotter planet or an AI race, and we're getting both. Why sensible choices add up to disasters nobody chose, and how people have got out before.",
-  "logo": "/assets/earthrise-mark.png",
+  "logo": "/assets/arntz/mark.png",
   "favicon": "/assets/favicon.png",
   "showBacklinks": true,
   "showToc": true,
   "enableSearch": true,
   "enableRss": true,
-  "showBuiltWithButton": true,
+  "showBuiltWithButton": false,
   "showEditLink": true,
   "contentExclude": [
     "SHARING.md",

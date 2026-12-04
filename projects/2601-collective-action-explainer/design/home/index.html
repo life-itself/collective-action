@@ -105,7 +105,7 @@ td.cw{background:var(--och-2);padding-left:8px}
 .esc p{font-size:16.5px;margin:0}
 .tag{display:inline-block;margin-bottom:8px;font:600 13px/1 var(--mono);background:var(--ink);color:var(--och);padding:5px 7px}
 .esc-s{padding-top:0}
-.joined{display:block;width:100%;max-width:900px;height:auto;margin:0 0 clamp(40px,6vw,80px);padding-top:clamp(48px,7vw,96px)}
+.joined{display:block;width:100%;max-width:1000px;height:auto;margin:0 0 clamp(40px,6vw,80px);padding-top:clamp(48px,7vw,96px)}
 .moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin:0 0 28px}
 .moves>div{border-top:8px solid var(--ink);padding-top:14px}
 .moves p{margin:0;font-size:17px}
@@ -161,10 +161,11 @@ footer .wm{color:#fff}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="man" viewBox="0 0 24 60"><rect x="6" y="2" width="12" height="5" rx="1.5"/><rect x="6" y="6" width="16" height="2"/><rect x="7.5" y="9" width="9" height="9" rx="3"/><rect x="7" y="20" width="10" height="22"/><rect x="2.8" y="20" width="3.4" height="20" rx="1"/><rect x="17.8" y="20" width="3.4" height="20" rx="1"/><rect x="7" y="42.8" width="4.6" height="17.2"/><rect x="12.4" y="42.8" width="4.6" height="17.2"/></symbol>
+<symbol id="woman" viewBox="0 0 24 60"><circle cx="6.6" cy="10.5" r="2.7"/><rect x="7.2" y="5.5" width="10" height="7" rx="3.5"/><rect x="7.5" y="8.5" width="9" height="9.5" rx="4"/><rect x="7.6" y="20" width="8.8" height="13"/><path d="M7.6 33.6h8.8l2.6 13.4H5z"/><rect x="2.8" y="20" width="3.4" height="20" rx="1"/><rect x="17.8" y="20" width="3.4" height="20" rx="1"/><rect x="8.4" y="47.6" width="3" height="12.4"/><rect x="12.6" y="47.6" width="3" height="12.4"/></symbol>
 <symbol id="bust" viewBox="0 0 24 24"><rect x="4" y="2" width="14" height="6" rx="2"/><rect x="4" y="7" width="19" height="2.4"/><rect x="5.5" y="10.5" width="11" height="10" rx="3.5"/></symbol>
 <symbol id="m1" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><use href="#man" x="10" y="3" width="12" height="26" fill="#171510"/></symbol>
 <symbol id="m2" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#171510"/><use href="#man" x="10" y="3" width="12" height="26" fill="#d6a12b"/></symbol>
-<symbol id="m3" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><g fill="#171510"><use href="#man" x="2" y="7" width="9.4" height="21"/><use href="#man" x="11.3" y="7" width="9.4" height="21"/><use href="#man" x="20.6" y="7" width="9.4" height="21"/></g></symbol>
+<symbol id="m3" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><g fill="#171510"><use href="#man" x="2.2" y="5" width="9.2" height="22.5"/><use href="#woman" x="11.4" y="5" width="9.2" height="22.5"/><use href="#man" x="20.6" y="5" width="9.2" height="22.5"/></g></symbol>
 <symbol id="m4" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><g fill="#171510"><use href="#man" x="3" y="5" width="11" height="24"/><use href="#man" x="18" y="5" width="11" height="24"/><rect x="11.8" y="20.6" width="8.4" height="2"/></g></symbol>
 <symbol id="m5" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#d6a12b"/><use href="#bust" x="4" y="5" width="24" height="24" fill="#171510"/></symbol>
 <symbol id="m6" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#171510"/><text x="16" y="23.5" text-anchor="middle" font-family="Archivo" font-weight="900" font-stretch="70%" font-size="21" fill="#d6a12b" style="font-stretch:70%">ca</text></symbol>
@@ -174,7 +175,7 @@ footer .wm{color:#fff}
 </defs></svg>
 
 <header class="nav"><div class="w">
-<a class="wm" href="#"><svg class="mk ic" viewBox="0 0 32 32"><use class="mkuse" href="#m1"/></svg>collectiveaction.fyi</a>
+<a class="wm" href="#"><svg class="mk ic" viewBox="0 0 32 32"><use class="mkuse" href="#m3"/></svg>collectiveaction.fyi</a>
 <nav class="links" aria-label="Main"><a href="#">Climate</a><a href="#">AI race</a><a href="#">Arms race</a><a href="#">Course</a><a href="#">Wiki</a></nav>
 <span class="srch">Search…<kbd>⌘K</kbd></span>
 <span class="menu">Menu</span>
@@ -206,9 +207,9 @@ footer .wm{color:#fff}
 <div class="hd"><div><h2>Three disasters nobody chose</h2><p>A battlefield, a fishery and the internet. Watch for what they have in common.</p></div></div>
 <div class="bd">
 <ol class="led">
-<li><div class="yr">2014<small>Mosul</small></div><div><h3><a href="#">About 1,500 fighters take a city from an army many times their size</a></h3><p>The soldiers weren't cowards. Each saw others leaving, took off his uniform and went too.</p><p class="why"><b>Made sense:</b> nobody wants to be the last one standing.</p></div><div class="res">fell</div></li>
-<li><div class="yr">1992<small>Newfoundland</small></div><div><h3><a href="#">A fishery worked for five centuries is closed</a></h3><p>Cod had fed the coast for generations. Every boat reasoned the same way, and the fish ran out. Some 30,000 people lost their work overnight.</p><p class="why"><b>Made sense:</b> the fish I leave, someone else takes.</p></div><div class="res">closed</div></li>
-<li><div class="yr">2014<small>Heartbleed</small></div><div><h3><a href="#">A bug exposes much of the internet</a></h3><p>The security software much of the web relied on was kept going by about one full-time developer and $2,000 a year in donations. Every big company used it.</p><p class="why"><b>Made sense:</b> why pay for something you already get free?</p></div><div class="res">broke</div></li>
+<li><div class="yr">2014<small>Mosul</small></div><div><h3><a href="https://collectiveaction.fyi/course/0-intro">About 1,500 fighters take a city from an army many times their size</a></h3><p>The soldiers weren't cowards. Each saw others leaving, took off his uniform and went too.</p><p class="why"><b>Made sense:</b> nobody wants to be the last one standing.</p></div><div class="res">fell</div></li>
+<li><div class="yr">1992<small>Newfoundland</small></div><div><h3><a href="https://collectiveaction.fyi/course/1-basics">A fishery worked for five centuries is closed</a></h3><p>Cod had fed the coast for generations. Every boat reasoned the same way, and the fish ran out. Some 30,000 people lost their work overnight.</p><p class="why"><b>Made sense:</b> the fish I leave, someone else takes.</p></div><div class="res">closed</div></li>
+<li><div class="yr">2014<small>Heartbleed</small></div><div><h3><a href="https://collectiveaction.fyi/Volunteer's%20dilemma">A bug exposes much of the internet</a></h3><p>The security software much of the web relied on was kept going by about one full-time developer and $2,000 a year in donations. Every big company used it.</p><p class="why"><b>Made sense:</b> why pay for something you already get free?</p></div><div class="res">broke</div></li>
 </ol>
 <p>Nobody in those stories was stupid, and nobody wanted the ending. That's the shape. It has a name.</p>
 </div>
@@ -251,16 +252,16 @@ footer .wm{color:#fff}
 </div>
 </div></section>
 
-<section class="tint esc-s"><div class="w"><svg class="joined" viewBox="0 0 270 70" role="img" aria-label="Five figures standing in a row, joined hand to hand"><g fill="#171510"><use href="#man" x="0" width="28" height="70"/><use href="#man" x="60" width="28" height="70"/><use href="#man" x="120" width="28" height="70"/><use href="#man" x="180" width="28" height="70"/><use href="#man" x="240" width="28" height="70"/><rect x="23" y="44" width="42" height="3"/><rect x="83" y="44" width="42" height="3"/><rect x="143" y="44" width="42" height="3"/><rect x="203" y="44" width="42" height="3"/></g></svg></div><div class="w row">
+<section class="tint esc-s"><div class="w"><svg class="joined" viewBox="0 0 310 60" role="img" aria-label="Twelve men and women standing in a row, holding hands"><g fill="#171510"><use href="#man" x="0" width="24" height="60"/><rect x="20.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#woman" x="26" width="24" height="60"/><rect x="46.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#man" x="52" width="24" height="60"/><rect x="72.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#man" x="78" width="24" height="60"/><rect x="98.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#woman" x="104" width="24" height="60"/><rect x="124.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#man" x="130" width="24" height="60"/><rect x="150.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#woman" x="156" width="24" height="60"/><rect x="176.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#woman" x="182" width="24" height="60"/><rect x="202.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#man" x="208" width="24" height="60"/><rect x="228.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#woman" x="234" width="24" height="60"/><rect x="254.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#man" x="260" width="24" height="60"/><rect x="280.6" y="36.2" width="8.6" height="3.4" rx="1"/><use href="#man" x="286" width="24" height="60"/></g></svg></div><div class="w row">
 <div class="hd"><div><h2>People have got out before</h2><p>Six escapes, from one village to the whole planet.</p></div></div>
 <div class="bd">
 <div class="esc">
-<div><span class="tag">centuries</span><h3><a href="#">Törbel, 1517</a></h3><p>A Swiss village sharing one mountain pasture made a rule: nobody sends up more cows than they can feed through the winter on their own hay. Grass eaten is hard to see. Cows and hay are not.</p></div>
-<div><span class="tag">held</span><h3><a href="#">The trenches, 1915–16</a></h3><p>On quiet stretches of the Western Front, enemy units learned to shoot to miss, because they'd be facing each other again tomorrow. It took orders from high command to stop it.</p></div>
-<div><span class="tag">stopped</span><h3><a href="#">A bank run, 2007</a></h3><p>Queues round the block outside Northern Rock. The government guaranteed every deposit and the queues went home.</p></div>
-<div><span class="tag">holding</span><h3><a href="#">The nuclear test ban, 1963</a></h3><p>Three nuclear powers, two of them bitter rivals, banned the tests each could detect from home. None has tested in the open air since.</p></div>
-<div><span class="tag">recovering</span><h3><a href="#">The ozone hole, 1987</a></h3><p>A treaty with a trade-ban stick, and a cheap substitute made by the same firms. The ozone layer is on track to recover.</p></div>
-<div><span class="tag">gone</span><h3><a href="#">Smallpox, 1980</a></h3><p>It killed perhaps 300 million people in the twentieth century. The US and the Soviet Union worked together to wipe it out, in the middle of the Cold War.</p></div>
+<div><span class="tag">centuries</span><h3><a href="https://collectiveaction.fyi/course/2-village-toolkit#törbel-1517">Törbel, 1517</a></h3><p>A Swiss village sharing one mountain pasture made a rule: nobody sends up more cows than they can feed through the winter on their own hay. Grass eaten is hard to see. Cows and hay are not.</p></div>
+<div><span class="tag">held</span><h3><a href="https://collectiveaction.fyi/course/2-village-toolkit#live-and-let-live">The trenches, 1915–16</a></h3><p>On quiet stretches of the Western Front, enemy units learned to shoot to miss, because they'd be facing each other again tomorrow. It took orders from high command to stop it.</p></div>
+<div><span class="tag">stopped</span><h3><a href="https://collectiveaction.fyi/Stag%20hunt">A bank run, 2007</a></h3><p>Queues round the block outside Northern Rock. The government guaranteed every deposit and the queues went home.</p></div>
+<div><span class="tag">holding</span><h3><a href="https://collectiveaction.fyi/course/7-planetary-jump#3-weve-done-it-before">The nuclear test ban, 1963</a></h3><p>Three nuclear powers, two of them bitter rivals, banned the tests each could detect from home. None has tested in the open air since.</p></div>
+<div><span class="tag">recovering</span><h3><a href="https://collectiveaction.fyi/course/5-modernitys-try#montreal">The ozone hole, 1987</a></h3><p>A treaty with a trade-ban stick, and a cheap substitute made by the same firms. The ozone layer is on track to recover.</p></div>
+<div><span class="tag">gone</span><h3><a href="https://collectiveaction.fyi/course/7-planetary-jump#3-weve-done-it-before">Smallpox, 1980</a></h3><p>It killed perhaps 300 million people in the twentieth century. The US and the Soviet Union worked together to wipe it out, in the middle of the Cold War.</p></div>
 </div>
 <p>These were the doable ones: few players, cheating you could see, a stick, a cheap way out. But each of them looked impossible until it happened.</p>
 </div>
@@ -294,11 +295,11 @@ footer .wm{color:#fff}
 </main>
 
 <footer><div class="w">
-<div><a class="wm" href="#"><svg class="mk ic" viewBox="0 0 32 32"><use class="mkuse" href="#m1"/></svg>collectiveaction.fyi</a></div>
+<div><a class="wm" href="#"><svg class="mk ic" viewBox="0 0 32 32"><use class="mkuse" href="#m3"/></svg>collectiveaction.fyi</a></div>
 <div>
 <p class="aka">you may know it as: tragedy of the commons · free-rider problem · prisoner's dilemma · coordination failure · Moloch</p>
 <p>Look things up in the wiki: <a href="#">the many names for the same problem</a> · <a href="#">real cases, sorted by kind of trap</a> · <a href="#">Elinor Ostrom on governing the commons</a> · <a href="#">reading list</a> · <a href="#">all pages</a></p>
-<p>By Rufus Pollock and <a href="#">Life Itself</a>. Sources for every claim are on the pages each case links to.</p>
+<p>By Rufus Pollock of <a href="https://seedsofrenaissance.org">Seeds of Renaissance Research</a> and <a href="https://lifeitself.org">Life Itself</a>.</p>
 </div>
 </div></footer>
 
@@ -306,14 +307,14 @@ footer .wm{color:#fff}
 <div class="g" id="gb"><span>Body font (reading text)</span></div>
 <div class="g" id="gn"><span>Navbar and wordmark font</span></div>
 <div class="g" id="gm"><span>Mark (logo and favicon)</span></div>
-<div class="rec">My picks: Newsreader body · Jost nav · mark 1. Jost is a Futura revival, and Futura was the Isotype lettering.</div>
+<div class="rec">Chosen: Newsreader body · Jost nav · three people in the navbar · head and cap (2nd) as favicon.</div>
 </div></details>
 
 <script>
 {
 const B=[['Source Serif 4 (now)','"Source Serif 4",Georgia,serif'],['IBM Plex Serif','"IBM Plex Serif",Georgia,serif'],['Newsreader','"Newsreader",Georgia,serif'],['Literata','"Literata",Georgia,serif'],['Jost (sans)','"Jost",system-ui,sans-serif'],['IBM Plex Sans','"IBM Plex Sans",system-ui,sans-serif']];
 const N=[['Jost','"Jost",system-ui,sans-serif','600','-.005em','100%'],['Archivo condensed','"Archivo",sans-serif','800','0','80%'],['IBM Plex Sans','"IBM Plex Sans",sans-serif','600','-.01em','100%'],['IBM Plex Mono','"IBM Plex Mono",monospace','500','-.02em','100%']];
-const M=['m1','m2','m3','m4','m5','m6'];
+const M=['m3','m5','m1','m2','m4','m6'];
 const r=document.documentElement.style;
 function grp(id,items,label,apply,start){const g=document.getElementById(id);items.forEach((it,i)=>{const b=document.createElement('button');b.type='button';label(b,it,i);b.addEventListener('click',()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');apply(it,i)});b.setAttribute('aria-pressed',i===start?'true':'false');g.appendChild(b)});apply(items[start],start)}
 grp('gb',B,(b,it)=>{b.textContent=it[0];b.style.fontFamily=it[1]},it=>r.setProperty('--body',it[1]),2);
