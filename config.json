@@ -1,8 +1,8 @@
 {
   "title": "Collective Action",
   "description": "Nobody wants a hotter planet or an AI race, and we're getting both. Why sensible choices add up to disasters nobody chose, and how people have got out before.",
-  "logo": "/assets/stag.jpg",
-  "favicon": "/assets/stag.jpg",
+  "logo": "/assets/mark.svg",
+  "favicon": "/assets/mark.svg",
   "showBacklinks": true,
   "showToc": true,
   "enableSearch": true,
@@ -21,8 +21,23 @@
   ],
   "social": [
     {
-      "label": "GitHub",
+      "label": "github",
+      "name": "GitHub",
       "href": "https://github.com/life-itself/collective-action"
+    },
+    {
+      "label": "x",
+      "name": "Rufus Pollock on X",
+      "href": "https://x.com/rufuspollock"
+    },
+    {
+      "label": "substack",
+      "name": "Seeds of Renaissance Research on Substack",
+      "href": "https://sorresearch.substack.com/"
+    },
+    {
+      "name": "Seeds of Renaissance Research",
+      "href": "https://research.seedsofrenaissance.org/"
     }
   ],
   "nav": {
@@ -64,5 +79,58 @@
     "/course/5b-what-did-the-lifting/assets",
     "/course/6-planetary-leap/assets"
   ],
-  "head": "<script defer src=\"/js/house.js\"></script>"
+  "head": "<script defer src=\"/js/house.js\"></script>",
+  "siteName": "Collective Action",
+  "footer": {
+    "navigation": [
+      {
+        "title": "Collective action",
+        "links": [
+          {
+            "name": "Climate",
+            "href": "/climate"
+          },
+          {
+            "name": "AI race",
+            "href": "/ai"
+          },
+          {
+            "name": "Course",
+            "href": "/course"
+          },
+          {
+            "name": "Wiki",
+            "href": "/wiki"
+          }
+        ]
+      },
+      {
+        "title": "Also from us",
+        "links": [
+          {
+            "name": "Seeds of Renaissance Research",
+            "href": "https://research.seedsofrenaissance.org/"
+          },
+          {
+            "name": "Research on Substack",
+            "href": "https://sorresearch.substack.com/"
+          },
+          {
+            "name": "Wisdom and AI",
+            "href": "https://wisdomandai.org/"
+          },
+          {
+            "name": "The Incendiaries",
+            "href": "https://incendiaries.substack.com/"
+          }
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "from": "/why",
+      "to": "/"
+    }
+  ]
 }

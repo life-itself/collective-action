@@ -296,3 +296,6 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .xp-home .ways.grid2{grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
 .xp-home .ways.grid3{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
 .xp-home .issues{grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+
+/* Navbar: links sit on the right, next to search and socials (Rufus, 2026-12-04). */
+.site-navbar-links-container{margin-left:auto}

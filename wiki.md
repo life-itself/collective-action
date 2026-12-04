@@ -9,9 +9,7 @@ These are among the most consequential questions of our time. The opportunities 
 
 Yet we consistently fall short. Individually rational choices aggregate into collectively irrational outcomes. Shared resources get depleted. Global agreements collapse. Technologies race ahead of governance. The gap between what *could* be achieved through cooperation and what *is* achieved is one of the great tragedies of human organisation.
 
-![[assets/stag.jpg]]
-
-*The [[Stag hunt]] and [[Prisoner's Dilemma]] are classic stories of the benefits of cooperation and why it can fail*
+The [[Stag hunt]] and the [[Prisoner's Dilemma]] are the classic stories of what cooperation can win, and why it fails.
 
 This knowledge base explores both the opportunity and the failure. It will include game theory, economics, political science, and history and many examples. What are the cultures, worldviews and structures that make cooperation possible? What undermine it, and what are some of the possible things we can do to help make cooperation more likely?
 
