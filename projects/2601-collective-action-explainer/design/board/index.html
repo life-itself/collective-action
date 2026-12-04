@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>collectiveaction.fyi design brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..650;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE plain working brief, the site's own type and colours
+   IDEA a printed design board: big pictures, one line of take/leave each
+   PICTURE the screenshots themselves, large
+   COLOUR AND TYPE site palette: ink #16212b on #f5f6f4, warm #c8412a, cool #2a6a9e; Archivo + Source Serif 4 + Plex Mono
+   LAYOUT 1100px board, one or two pictures across, stacking on phones */
+:root{color-scheme:light dark;--bg:light-dark(#f5f6f4,#11161b);--ink:light-dark(#16212b,#e8ecef);--mut:light-dark(#5b6670,#9aa5af);--rule:light-dark(#d9ddd9,#2a333b);--warm:light-dark(#c8412a,#ff7356);--cool:light-dark(#2a6a9e,#7fb3e0);--card:light-dark(#fff,#182028)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.w{max-width:1160px;margin:0 auto;padding:0 max(4vw,16px)}
+header{padding:56px 0 24px;border-bottom:1px solid var(--rule)}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:80%;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-weight:900;font-size:clamp(34px,5vw,52px);text-wrap:balance}
+h2{font-weight:800;font-size:clamp(26px,3.4vw,36px);margin:56px 0 8px}
+h3{font-weight:800;font-size:21px;margin:0 0 4px}
+.lede{font-size:20px;max-width:44rem;margin:14px 0 0}
+.feel{font-family:Archivo,sans-serif;font-stretch:85%;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:28px 0 8px}
+.feel b{color:var(--warm);font-weight:800}.feel i{font-style:normal;color:var(--cool);font-weight:800}
+p{margin:0 0 12px;max-width:44rem}
+.small{font-size:15px;color:var(--mut)}
+ul.notes{max-width:44rem;padding-left:1.2em;margin:8px 0}
+ul.notes li{margin:4px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 32px;margin-top:20px}
+.ref{margin:0}
+.ref img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:4px;background:#000}
+.ref .tl{margin-top:10px;font-size:16px}
+.ref .tl div{margin:3px 0}
+.ref .k{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:500}
+.take .k{color:var(--cool)}.leave .k{color:var(--warm)}
+.full{margin-top:24px}
+.before{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:20px}
+.before img{width:100%;height:auto;display:block;border:1px solid var(--rule);border-radius:4px}
+.stackimg{display:grid;gap:20px}
+.issues{display:grid;gap:14px;margin-top:16px;max-width:52rem}
+.issue{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:14px 18px}
+.issue b{font-family:Archivo,sans-serif;font-stretch:90%}
+.qs{counter-reset:q;list-style:none;padding:0;margin:16px 0;max-width:52rem}
+.qs li{counter-increment:q;padding:14px 0;border-top:1px solid var(--rule)}
+.qs li::before{content:counter(q) ". ";font-family:Archivo,sans-serif;font-weight:800;color:var(--warm)}
+.qs .rec{display:block;color:var(--mut);font-size:15px;margin-top:4px}
+footer{margin:64px 0 48px;padding-top:16px;border-top:1px solid var(--rule)}
+a{color:var(--cool)}
+@media(max-width:700px){.before{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>collectiveaction.fyi: home page and site frame</h1>
+<p class="lede">Design brief and first mood board. Stage 1 of the design cycle: pictures to react to, not options to pick. Directions come after your reaction.</p>
+<p class="feel">Feel, to confirm: <b>plain about the trap</b>, <i>steady about the way out</i>.</p>
+<p><b>In pictures:</b> one big picture and plain words, like a newspaper front page, not a pamphlet.</p>
+<ul class="notes">
+<li><b>Plain.</b> Says the hard thing flatly, like a good newspaper graphic. No doom, no campaign urgency.</li>
+<li><b>Grave, not grim.</b> Earthrise sets the scale: one planet, everyone on it. The page doesn't shout over it.</li>
+<li><b>Two colours with jobs.</b> Warm red is the trap, cool blue is the way out. Nothing else is coloured.</li>
+<li><b>A little wry.</b> The lowercase deadpan aside stays.</li>
+</ul>
+<p class="small">Not: a campaign site, a doom site, a docs wiki (sidebar left, contents right), a startup landing page (card triads, gradients, tracked-caps labels), parchment and caps serif.</p>
+<p class="small">Fixed: the Earthrise photo, the warm/cool colours, Archivo + Source Serif 4 + IBM Plex Mono, the copy, Flowershow's frame (navbar and footer styled by CSS only).</p>
+</div></header>
+
+<main class="w">
+<h2>Before: the live site today</h2>
+<p>Measured at 1440 wide. These are what to fix:</p>
+<div class="issues">
+<div class="issue"><b>Half the screen is margin.</b> The reading text is a 704px column starting 368px in, so about half of a laptop screen is blank paper for most of the page. The column itself is a good line length (about 65 characters). The fix is to give the other half a job, not to widen the text.</div>
+<div class="issue"><b>Navbar links sit mid-bar.</b> Their container stops at x = 819, so "right-aligned" links end in the middle, with a gap before search and the icons. A one-line CSS fix, whichever direction we pick.</div>
+<div class="issue"><b>It already has the tics we want to avoid.</b> Three "READ →" cards in tracked capitals, a row of numbers (4 / 200 / 10,000 / 8 bn) set small and timid, and the "Built with Flowershow" badge over the content.</div>
+<div class="issue"><b>Three widths, no grid.</b> Full-width bands, a 1024px wrap and a 704px centred column don't line up with each other, so the page has no structure across the width.</div>
+</div>
+<div class="before">
+<div class="stackimg"><img src="before-top.jpg" alt="Live home page at 1440 wide: Earthrise hero"><img src="before-mid.jpg" alt="Live home page further down: narrow centred column in a warm band with wide empty margins"></div>
+<img src="before-phone.jpg" alt="Live home page on a phone, 390 wide">
+</div>
+<p class="small" style="margin-top:12px">The phone view mostly works: one column with the hero on top. Desktop is the problem.</p>
+<div class="two"><figure class="ref"><img src="mockup.jpg" alt="The original 30 November mockup: black condensed headline with 'trap.' in red, mono nav on the right">
+<div class="tl"><h3>Also before: your 30 November mockup</h3><div class="take"><span class="k">keep →</span> what you liked: heavy black Archivo with the one red word, mono links at the right of a thin top bar, plain grey ground.</div><div class="leave"><span class="k">leave →</span> one 44rem strip as the whole page at desktop width. Right for an article, too thin for a front door.</div></div></figure></div>
+
+<h2>Mood board</h2>
+<p>Six references and one anti-reference. Pictures to react to, not options. Each has one thing to take and one to leave.</p>
+
+<div class="two">
+<figure class="ref"><img src="ai2027.jpg" alt="AI 2027 scrolled down: text column and a big grid of squares comparing compute on the left, the live status panel on the right">
+<div class="tl"><h3>AI 2027</h3><div class="take"><span class="k">take →</span> the reading column sits left at a good measure, a big plain figure (squares for compute) breaks out of it, and the right third holds a panel that stays put and updates as you read.</div><div class="leave"><span class="k">leave →</span> the dashboard's tiny type and density.</div></div></figure>
+<figure class="ref"><img src="sshhole.jpg" alt="sshhole.com: the name and two short paragraphs on the left, a terminal on the right">
+<div class="tl"><h3>sshhole.com (the original model)</h3><div class="take"><span class="k">take →</span> a first screen in two halves: the paradox in two sentences on the left, the thing itself on the right. The deadpan aside under it.</div><div class="leave"><span class="k">leave →</span> the dark terminal look; it's a hacker's page.</div></div></figure>
+<figure class="ref"><img src="wisdom.jpg" alt="Wisdom and AI: large caps title and lede left, a big painting right, four question cards below">
+<div class="tl"><h3>Wisdom and AI (ours)</h3><div class="take"><span class="k">take →</span> the first screen fills the width: headline and lede on one side, a big picture on the other.</div><div class="leave"><span class="k">leave →</span> caps serif on cream reads "wisdom", not "trap" (the vibe you weren't sure of), and the row of four cards.</div></div></figure>
+<figure class="ref"><img src="wec.jpg" alt="Whole Earth Catalog, fall 1969: a small Earth in a field of black, one line of type above">
+<div class="tl"><h3>Whole Earth Catalog, fall 1969</h3><div class="take"><span class="k">take →</span> one small Earth in a field of black and a single line of type. The scale makes the point, the same lineage as Earthrise.</div><div class="leave"><span class="k">leave →</span> the type is an afterthought; our headline has to hit.</div></div></figure>
+<figure class="ref"><img src="arntz.jpg" alt="Gerd Arntz, 1931: five identical black figures of unemployed men standing in a row on ochre">
+<div class="tl"><h3>Gerd Arntz, "the unemployed", 1931 (for Otto Neurath's Isotype)</h3><div class="take"><span class="k">take →</span> the same figure repeated says "everyone is in the same position". Flat, heavy, one colour. Our 4 → 8 bn scale and "each player" could be drawn this way.</div><div class="leave"><span class="k">leave →</span> the ochre; ours would be ink with the trap red.</div></div></figure>
+<figure class="ref"><img src="trust.jpg" alt="The Evolution of Trust by Nicky Case: hand-drawn title ringed by a network of small identical characters">
+<div class="tl"><h3>The Evolution of Trust (Nicky Case)</h3><div class="take"><span class="k">take →</span> the closest peer: the same game-theory trap, explained plainly with wit. Many identical small players, linked, around one title: the subject drawn as a picture.</div><div class="leave"><span class="k">leave →</span> the hand-drawn, game-like look and the play button; you've ruled out explorables.</div></div></figure>
+</div>
+
+<h2>Anti-reference</h2>
+<div class="two">
+<figure class="ref"><img src="docs-anti.jpg" alt="Docusaurus docs: sidebar on the left, contents on the right, the page in a strip between">
+<div class="tl"><h3>The docs layout (Docusaurus)</h3><div class="leave"><span class="k">leave →</span> sidebar left, contents right, the page squeezed in between. You've said no to this. Also avoid the startup tics: three cards in a row, gradients, tracked capitals.</div></div></figure>
+</div>
+
+<h2>What I need from you</h2>
+<ol class="qs">
+<li>Which of these pull you, and which don't? A word on each is enough.</li>
+<li>Is the feel right: "plain about the trap, steady about the way out"?<span class="rec">If you don't answer, I'll go with it.</span></li>
+<li>Anything to look at that's missing? I can widen the board in any direction before naming directions.</li>
+</ol>
+</main>
+<footer class="w"><p class="small">Gerd Arntz pictogram, photographed at Museum Marienthal by Herzi Pinki, CC BY-SA 4.0, via Wikimedia Commons. Whole Earth Catalog cover: public domain, via Wikimedia Commons. Site screenshots taken 4 December 2026. Brief: projects/2601-collective-action-explainer/design/brief.md in the collective-action repo.</p></footer>
+</body>
+</html>
