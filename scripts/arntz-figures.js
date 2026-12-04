@@ -25,15 +25,21 @@ write('scale-200.svg', svg(88, 56, `<defs>${pat('p', 8.8, 22)}</defs><g fill="${
 write('scale-10000.svg', svg(88, 56, `<defs>${pat('p', 3.3, 8.25)}</defs><g fill="${INK}"><rect width="88" height="56" fill="url(#p)"/></g>`));
 write('scale-8bn.svg', svg(88, 56, `<defs>${pat('p', 1.1, 2.75)}</defs><g fill="${INK}"><rect width="88" height="56" fill="url(#p)"/></g>`));
 
-// The way out: men and women holding hands.
+// The way out: men and women holding hands. Arms reach out and down; neighbours' hands meet in one clasp.
+const MAN_BODY = '<rect x="6" y="2" width="12" height="5" rx="1.5"/><rect x="6" y="6" width="16" height="2"/><rect x="7.5" y="9" width="9" height="9" rx="3"/><rect x="7" y="20" width="10" height="22" rx="1"/><rect x="7" y="42.8" width="4.6" height="17.2"/><rect x="12.4" y="42.8" width="4.6" height="17.2"/>';
+const WOMAN_BODY = '<circle cx="6.6" cy="10.5" r="2.7"/><rect x="7.2" y="5.5" width="10" height="7" rx="3.5"/><rect x="7.5" y="8.5" width="9" height="9.5" rx="4"/><rect x="7.6" y="20" width="8.8" height="13" rx="1"/><path d="M7.6 33.6h8.8l2.6 13.4H5z"/><rect x="8.4" y="47.6" width="3" height="12.4"/><rect x="12.6" y="47.6" width="3" height="12.4"/>';
 const seq = 'MWMMWMWWMWMM';
-const S = 26;
-let body = '';
+const S = 30; // figure pitch; hands meet halfway between bodies
+const HY = 35; // hand height
+let body = '', arms = '';
 [...seq].forEach((c, i) => {
-  body += use(c === 'M' ? 'm' : 'w', i * S, 0, 24, 60);
-  if (i < seq.length - 1) body += `<rect x="${i * S + 20.6}" y="36.2" width="8.6" height="3.4" rx="1"/>`;
+  const x = i * S + 4;
+  body += `<g transform="translate(${x} 0)">${c === 'M' ? MAN_BODY : WOMAN_BODY}</g>`;
+  arms += `<line x1="${x + 8.6}" y1="22" x2="${x + 12 - S / 2}" y2="${HY}"/><line x1="${x + 15.4}" y1="22" x2="${x + 12 + S / 2}" y2="${HY}"/>`;
 });
-write('joined.svg', svg((seq.length - 1) * S + 24, 60, `<g fill="${INK}">${body}</g>`, 'Twelve men and women standing in a row, holding hands'));
+const clasps = [...Array(seq.length + 1)].map((_, i) => `<circle cx="${i * S + 4 + 12 - S / 2}" cy="${HY}" r="2.4"/>`).join('');
+const JW = seq.length * S + 8;
+write('joined.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${4 + 12 - S / 2 - 3} 0 ${JW - (4 + 12 - S / 2 - 3) - 2} 60" role="img" aria-label="Twelve men and women in a row, holding hands"><g fill="${INK}">${body}${clasps}</g><g stroke="${INK}" stroke-width="3.6" stroke-linecap="round">${arms}</g></svg>\n`);
 
 // Marks: three people (navbar logo) and head and cap (favicon).
 write('mark.svg', svg(32, 32, `<rect width="32" height="32" rx="6" fill="${OCHRE}"/><g fill="${INK}">${use('m', 2.2, 5, 9.2, 22.5)}${use('w', 11.4, 5, 9.2, 22.5)}${use('m', 20.6, 5, 9.2, 22.5)}</g>`));

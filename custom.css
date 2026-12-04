@@ -346,6 +346,11 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .ca .res{text-align:right;font:900 22px/1 var(--disp);font-stretch:72%}
 .ca .defs{padding:clamp(56px,8vw,112px) 0;border-top:10px solid var(--ink)}
 .ca .def{font:900 clamp(34px,4.6vw,64px)/1.02 var(--disp);font-stretch:72%;max-width:22ch;text-wrap:balance}
+.ca .aka-big{font-size:20px;line-height:1.5;max-width:44rem;margin-top:24px}
+.ca .aka-big+.aka-big{margin-top:12px}
+.ca p a:not(.btn){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
+.ca p a:not(.btn):hover{text-decoration-color:currentColor}
+.ca .qs3 a,.ca .iss a{text-decoration:none}
 .ca .scale{list-style:none;margin:8px 0 28px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .ca .scale li{border-top:3px solid var(--ink);padding-top:12px;margin:0}
 .ca .scale img{width:100%;margin-bottom:10px}
@@ -381,6 +386,31 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .ca .ca-foot{padding:48px 0 56px;font-size:16px}
 .ca .ca-foot .aka{font:14px/1.6 var(--mono);color:var(--mut)}
 .ca .ca-foot .bd>p{margin-bottom:12px}
+/* Course landing (course/README.md): Earthrise hero, a facts strip, chapters as a numbered list. */
+.ca .ca-earth{background:#000 url(/assets/hero/earthrise.jpg) no-repeat 70% 100%/cover;color:#f4f0e6}
+.ca .ca-earth .ca-w{min-height:min(72vh,620px)}
+.ca .ca-earth h1{color:#fbfaf5}
+.ca .ca-earth .lede{color:#e6e1d4;font-style:italic}
+.ca .kick{font:600 15px/1.2 var(--nav);letter-spacing:.01em;margin:0 0 16px;color:var(--och)}
+.ca .btn.och{background:var(--och);color:var(--ink)}
+.ca .btn.och:hover{background:#e7b33a;color:var(--ink)}
+.ca .ca-facts{border-bottom:2px solid var(--ink);padding:28px 0}
+.ca .ca-facts .ca-w{display:flex;flex-wrap:wrap;align-items:center;gap:20px 40px}
+.ca .ca-facts dl{flex:1 1 40rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 28px;margin:0}
+.ca .ca-facts dt{font:600 13px/1.2 var(--nav);color:var(--mut);margin:0 0 4px}
+.ca .ca-facts dd{margin:0;font-size:16px;line-height:1.4}
+.ca .ca-facts dd a{text-decoration:underline;text-underline-offset:3px}
+.ca .chap{list-style:none;margin:0 0 32px;padding:0;border-top:3px solid var(--ink)}
+.ca .chap li{margin:0}
+.ca .chap a{display:grid;grid-template-columns:3.5rem minmax(0,1fr);gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.ca .chap a:hover{background:#fff6dc}
+.ca .chap .n{font:900 40px/1 var(--disp);font-stretch:70%}
+.ca .chap b{display:block;font:800 22px/1.2 var(--disp);font-stretch:85%;margin-bottom:4px}
+.ca .chap span span,.ca .chap a>span:last-child{font-size:17px}
+.ca blockquote.q{margin:0 0 28px;padding:0 0 0 20px;border-left:6px solid var(--och);max-width:40rem}
+.ca blockquote.q p{font-size:20px;line-height:1.5;font-style:italic;margin:0 0 6px}
+.ca blockquote.q cite{font:600 15px var(--nav);font-style:normal}
+.ca ul.five li::before{content:"–"}
 @media(max-width:860px){
 .ca-hero .ca-w{grid-template-columns:1fr;min-height:0;gap:0}
 .ca-t{padding:40px 0 8px}
@@ -396,5 +426,8 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .ca .iss span{grid-column:1}
 .ca .iss i{grid-row:1;grid-column:2}
 .ca .esc,.ca .moves{grid-template-columns:1fr}
+.ca .ca-facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ca .ca-earth{background-size:auto 70%;background-position:80% 0}
+.ca .ca-earth .ca-t{padding-top:180px}
 .ca table{min-width:0}.ca thead{display:none}.ca tr{display:grid;padding:10px 0;border-bottom:1px solid var(--rule)}.ca th,.ca td{border:0;padding:2px 0;width:auto}.ca td::before{content:attr(data-l) ": ";font:800 15px var(--disp);font-stretch:85%}.ca td.cw{background:none;padding-left:0}
 }

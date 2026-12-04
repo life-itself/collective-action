@@ -11,7 +11,7 @@ showEditLink: false
 <div class="ca-t">
 <h1>Everyone's being rational. <span class="trap">That's the trap.</span></h1>
 <p class="lede">Nobody wants a hotter planet or a reckless race to build AI. We're getting both. But fools and villains don't explain it. Each country, company and person is making the choice that makes sense where they stand, and the sum of those choices is a disaster nobody chose.</p>
-<p class="dp">it has a name. and people have escaped it before.</p>
+<p class="dp">it's called a collective action problem. and people have escaped it before.</p>
 <a class="btn" href="#five">The whole page in five lines ↓</a>
 </div>
 <div class="ca-fig"><img src="/assets/arntz/row.svg" alt="Five identical figures standing in a row"></div>
@@ -37,7 +37,7 @@ showEditLink: false
 <p>Nobody in those stories was stupid, and nobody wanted the ending. The pattern has a name.</p>
 </div>
 </div></section>
-<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p></div></section>
+<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p><p class="aka-big">You may know it as the <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a>, the <a href="/Governing%20the%20commons">tragedy of the commons</a>, the free-rider problem, a race to the bottom, a multipolar trap or <a href="/Names%20of%20collective%20action%20problems">Moloch</a>. <a href="/Names%20of%20collective%20action%20problems">Same problem, many names</a>.</p><p class="aka-big">Collective action is also the way out: people acting together, on purpose, and making it stick. That's the other half of this site.</p></div></section>
 <section id="scale" class="band"><div class="ca-w ca-row">
 <div class="hd"><div><h2>Same game, bigger number</h2><p>Start with a shared kitchen. Everyone wants it clean; nobody wants to be the one who always cleans. With four flatmates you can talk it through, notice who skips, and nag. It mostly works.</p></div></div>
 <div class="bd">
@@ -110,10 +110,10 @@ showEditLink: false
 </div>
 </div></section>
 <section class="ca-foot"><div class="ca-w ca-row">
-<div class="hd"><div><p class="aka">you may know it as: tragedy of the commons · free-rider problem · prisoner's dilemma · coordination failure · Moloch</p></div></div>
+<div class="hd"><div><p class="aka">collectiveaction.fyi</p></div></div>
 <div class="bd">
 <p>Look things up in the wiki: <a href="/Names%20of%20collective%20action%20problems">the many names for the same problem</a> · <a href="/Cases%20on%20the%20pattern%20map">real cases, sorted by kind of trap</a> · <a href="/Governing%20the%20commons">Elinor Ostrom on governing the commons</a> · <a href="/Collective%20action%20bibliography">reading list</a> · <a href="/wiki">all pages</a></p>
-<p>By Rufus Pollock of <a href="https://seedsofrenaissance.org">Seeds of Renaissance Research</a> and <a href="https://lifeitself.org">Life Itself</a>.</p>
+<p>By <a href="https://rufuspollock.com">Rufus Pollock</a> of <a href="https://seedsofrenaissance.org">Seeds of Renaissance Research</a> and <a href="https://lifeitself.org">Life Itself</a>.</p>
 </div>
 </div></section>
 </div>

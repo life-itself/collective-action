@@ -4,7 +4,7 @@ description: "A knowledge base on realising opportunities for coordination and c
 ---
 
 ![Hobbes's Leviathan (1651): a giant whose body is made of people](/assets/hero/leviathan.jpg)
-*The frontispiece of Hobbes's* Leviathan *(1651): a giant whose body is made of people. Collective action in one picture.*
+*The frontispiece of Hobbes's* Leviathan *(1651): a giant whose body is made of people.*
 
 When groups of people — or nations, or organisations — could all be better off by working together, why do they so often fail to do so? And when coordination *is* possible, what makes it happen?
 
