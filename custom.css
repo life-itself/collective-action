@@ -505,3 +505,12 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .ca tbody th{width:auto;padding-bottom:4px}
 .ca tr{gap:2px}
 }
+/* ── Arms race page (arms-race.md), 2026-12-04: Hiroshima photo hero in the topic-page pattern. ── */
+.ca .ca-bomb{--cr:"Hiroshima, 6 August 1945 · US National Archives";color:#f1f0ec;background-image:linear-gradient(to top,rgb(6 6 6/.97) 0,rgb(6 6 6/.85) 32%,rgb(6 6 6/.3) 66%,rgb(6 6 6/.05) 100%),linear-gradient(to right,rgb(6 6 6/.8) 0,rgb(6 6 6/.5) 40%,rgb(6 6 6/0) 70%),url(/assets/hero/hiroshima.jpg);background-position:50% 30%}
+.ca .ca-bomb h1{color:#fbfaf5}
+.ca .ca-bomb .lede{color:#e8e6e0}
+.ca .ca-bomb .dp{color:#c4c1b9}
+@media (max-width:860px){
+.ca .ca-bomb{background-image:linear-gradient(to top,rgb(6 6 6/.97) 0,rgb(6 6 6/.92) 58%,rgb(6 6 6/.6) 76%,rgb(6 6 6/.1) 95%),url(/assets/hero/hiroshima.jpg);background-position:50% 0}
+.ca .ca-bomb .ca-t{padding-top:260px}
+}
