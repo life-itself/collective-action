@@ -52,8 +52,8 @@
         "href": "/ai"
       },
       {
-        "label": "Arms race",
-        "href": "/arms-race"
+        "href": "/arms-race",
+        "name": "Arms race"
       },
       {
         "name": "Course",
