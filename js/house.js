@@ -54,58 +54,7 @@
     on(window, 'scroll', () => { if (pop && Math.abs(scrollY - scrollStart) > innerHeight / 3) close(); }, { passive: true });
     off.push(close);
 
-    // Contents: needs three or more headings.
-    const heads = [...prose.querySelectorAll('h2[id], h3[id]')].filter(h => !h.closest('.footnotes, [data-callout]'));
-    if (heads.length >= 3) {
-      const level = h => (h.tagName === 'H2' ? 0 : 1);
-      const label = h => h.textContent.trim();
-      const rail = document.createElement('nav');
-      rail.className = 'rail'; rail.setAttribute('aria-label', 'Contents');
-      rail.innerHTML = '<ol class="ticks" aria-hidden="true"></ol><div class="outline"><ol></ol></div>';
-      const ticks = rail.querySelector('.ticks'), list = rail.querySelector('.outline ol');
-      const inline = document.createElement('details');
-      inline.className = 'inline-toc';
-      inline.innerHTML = '<summary>Contents</summary><ol></ol>';
-      heads.forEach(h => {
-        const t = document.createElement('li'); t.dataset.level = level(h); t.append(document.createElement('span')); ticks.append(t);
-        const li = document.createElement('li'); li.dataset.level = level(h);
-        const b = document.createElement('button');
-        b.innerHTML = '<span class="t"></span><span class="x"></span>';
-        b.querySelector('.x').textContent = label(h);
-        b.addEventListener('click', () => h.scrollIntoView({ behavior: 'smooth' }));
-        li.append(b); list.append(li);
-        const il = document.createElement('li'); il.dataset.level = level(h);
-        const ia = document.createElement('a'); ia.href = '#' + h.id; ia.textContent = label(h);
-        il.append(ia); inline.querySelector('ol').append(il);
-      });
-      document.body.append(rail);
-      (document.querySelector('.page-header') || prose).append(inline);
-      off.push(() => { rail.remove(); inline.remove(); });
-
-      const place = () => {
-        const box = prose.getBoundingClientRect();
-        const side = document.querySelector('.site-sidebar');
-        const edge = side && side.offsetWidth ? side.getBoundingClientRect().right : 0;
-        const roomy = box.left - edge >= 90;   // room for the ticks beside the text
-        rail.hidden = !roomy;
-        inline.hidden = roomy;
-        rail.style.left = (edge ? edge + 16 : 16) + 'px';   // far left, as in the Claude viewer (past the sidebar if there is one)
-      };
-      const update = () => {
-        const top = prose.getBoundingClientRect().top;
-        rail.style.top = Math.max(84, top) + 'px';   // level with the text, then stick under the navbar
-        let current = 0;
-        heads.forEach((h, i) => { if (h.getBoundingClientRect().top <= 110) current = i; });
-        if (innerHeight + scrollY >= document.documentElement.scrollHeight - 8) current = heads.length - 1;
-        [ticks.children, list.children].forEach(items => [...items].forEach((li, i) => {
-          li.toggleAttribute('data-current', i === current);
-          li.toggleAttribute('data-read', i < current);
-        }));
-      };
-      on(window, 'scroll', update, { passive: true });
-      on(window, 'resize', () => { place(); update(); });
-      place(); update();
-    }
+    // Contents: Flowershow's own right-hand panel (the tick rail was dropped 2026-12-04, Rufus).
     return () => off.forEach(f => f());
   }
 
