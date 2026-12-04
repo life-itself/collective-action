@@ -7,7 +7,7 @@ showToc: false
 showEditLink: false
 ---
 <div class="xp xp-home">
-<div class="hero"><div class="wrap">
+<div class="hero photo ph-earthrise"><div class="wrap">
 <div class="eyebrow">collective action</div>
 <h1>Everyone's being rational. <em>That's the trap.</em></h1>
 <p class="lede">Nobody wants a hotter planet or a reckless race to build AI. We're getting both, and you're right to be angry about it. But fools and villains don't explain it. Each country, company and person is making the choice that makes sense where they stand, and the sum of those choices is a disaster nobody chose.</p>

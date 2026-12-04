@@ -7,7 +7,7 @@ showToc: false
 showEditLink: false
 ---
 <div class="xp">
-<div class="hero"><div class="wrap">
+<div class="hero photo ph-moloch"><div class="wrap">
 <div class="eyebrow">collective action / ai</div>
 <h1>It's not madness. It's a <em>trap.</em></h1>
 <p class="lede">The people building the most powerful AI say it could go badly wrong. Then they build it faster. Both are true because no lab and no country can afford to slow down alone, and the sum of those sensible choices is a race almost nobody would choose.</p>

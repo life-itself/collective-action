@@ -3,6 +3,9 @@ title: "The wiki"
 description: "A knowledge base on realising opportunities for coordination and collective action - and understanding why it can be hard"
 ---
 
+![Hobbes's Leviathan (1651): a giant whose body is made of people](/assets/hero/leviathan.jpg)
+*The frontispiece of Hobbes's* Leviathan *(1651): a giant whose body is made of people. Collective action in one picture.*
+
 When groups of people — or nations, or organisations — could all be better off by working together, why do they so often fail to do so? And when coordination *is* possible, what makes it happen?
 
 These are among the most consequential questions of our time. The opportunities for collective action are vast: agreements that could prevent catastrophic wars, institutions that could stabilise a changing climate, governance structures that could ensure powerful technologies benefit everyone rather than destabilise the world. The gains from cooperation are real and often enormous.

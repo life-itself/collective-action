@@ -111,7 +111,8 @@
 
   function check() {
     const prose = document.querySelector('.rendered-mdx:not(.is-plain)');
-    if (!prose || prose.dataset.house) return;
+    if (!prose) { cleanup(); cleanup = () => {}; return; }   // landing pages (layout: plain): drop any rail left from the last page
+    if (prose.dataset.house) return;
     cleanup();
     prose.dataset.house = '1';
     cleanup = setup(prose);

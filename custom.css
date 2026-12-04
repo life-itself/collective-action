@@ -299,3 +299,23 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 
 /* Navbar: links sit on the right, next to search and socials (Rufus, 2026-12-04). */
 .site-navbar-links-container{justify-content:flex-end;margin-right:1.25rem}
+
+/* Photo heroes: the photo sits at the top of the hero and fades into black; the headline starts below the subject. Add "photo ph-<name>" to the page's .hero div. --ph-r is the image's height/width; --ph-top is where the text starts, as a fraction of the image width. Credit comes from ::after. */
+.xp .hero.photo{--w:min(100vw,1440px);position:relative;color:#eef1f4;background-color:#05070a;background-image:linear-gradient(to bottom,rgba(5,7,10,0) 0,rgba(5,7,10,0) 30%,rgba(5,7,10,.6) 50%,rgba(5,7,10,.88) 68%,#05070a 100%),var(--ph);background-size:var(--w) calc(var(--w)*var(--ph-r));background-position:top center;background-repeat:no-repeat}
+.xp .hero.photo .wrap{padding-top:calc(var(--w)*var(--ph-top))}
+.xp .hero.photo h1{color:#f6f2ec}
+.xp .hero.photo h1 em{color:#ff7356}
+.xp .hero.photo .lede{color:#e3e7eb}
+.xp .hero.photo .eyebrow,.xp .hero.photo .deadpan{color:#aeb8c2}
+.xp .hero.photo .tldr{color:var(--xp-ink)}
+.xp .hero.photo::after{content:var(--ph-credit,"");position:absolute;right:.75rem;bottom:.4rem;font-family:var(--xp-mono);font-size:.7rem;color:rgba(255,255,255,.5)}
+.xp .ph-earthrise{--ph:url(/assets/hero/earthrise.jpg);--ph-r:.6375;--ph-top:.33;--ph-credit:"Earthrise, Apollo 8, 1968 · NASA"}
+.xp .ph-hiroshima{--ph:url(/assets/hero/hiroshima.jpg);--ph-r:.625;--ph-top:.3;--ph-credit:"Hiroshima, 6 August 1945 · US National Archives"}
+.xp .ph-moloch{--ph:url(/assets/hero/moloch.jpg);--ph-r:.625;--ph-top:.26;--ph-credit:"Moloch, from Metropolis (1927)"}
+@media (max-width:700px){.xp .hero.photo{--w:170vw}}
+/* Logo: the Earthrise photo needs rounding. */
+.site-navbar img[alt="Logo"]{border-radius:6px}
+/* Wide landing layout, centred: the reading column sits in the middle; grids of parallel items span the full width. */
+.xp-home .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,var(--xp-read)) minmax(0,1fr)}
+.xp-home .wrap>*{grid-column:2}
+.xp-home .wrap>:is(.issues,.qs,.ways){grid-column:1/-1}

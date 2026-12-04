@@ -7,7 +7,7 @@ showToc: false
 showEditLink: false
 ---
 <div class="xp">
-<div class="hero"><div class="wrap">
+<div class="hero photo ph-hiroshima"><div class="wrap">
 <div class="eyebrow">collective action / arms races</div>
 <h1>It's not aggression. It's a <em>trap.</em></h1>
 <p class="lede">At the peak, the world held about 70,000 nuclear warheads, enough to end civilisation many times over. Nobody wanted that number. Each side built because the other might, and the sum of those careful choices was a world one mistake away from the end.</p>
