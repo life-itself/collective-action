@@ -522,16 +522,3 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .ca .route p{font-size:17px}
 @media (max-width:860px){.ca .route li{grid-template-columns:2rem minmax(0,1fr);gap:4px 12px}.ca .route li::before{font-size:30px}}
 
-/* Sidebar: Flowershow labels chapter folders by folder name (0-intro); show the chapter titles instead. Update if a chapter is renamed. */
-.site-tree-item-text[href="/course/0-intro"], .site-tree-item-text[href="/course/1-basics"], .site-tree-item-text[href="/course/2-village-toolkit"], .site-tree-item-text[href="/course/3-manufactured-tribe"], .site-tree-item-text[href="/course/4-strangers-and-states"], .site-tree-item-text[href="/course/5-modernitys-try"], .site-tree-item-text[href="/course/6-how-change-happens"], .site-tree-item-text[href="/course/7-planetary-jump"] { font-size: 0 !important; }
-.site-tree-item-text[href="/course/0-intro"]::after, .site-tree-item-text[href="/course/1-basics"]::after, .site-tree-item-text[href="/course/2-village-toolkit"]::after, .site-tree-item-text[href="/course/3-manufactured-tribe"]::after, .site-tree-item-text[href="/course/4-strangers-and-states"]::after, .site-tree-item-text[href="/course/5-modernitys-try"]::after, .site-tree-item-text[href="/course/6-how-change-happens"]::after, .site-tree-item-text[href="/course/7-planetary-jump"]::after { font-size: 14px; }
-.site-tree-item-text[href="/course/0-intro"]::after { content: "0. Intro and motivation"; }
-.site-tree-item-text[href="/course/1-basics"]::after { content: "1. The basics"; }
-.site-tree-item-text[href="/course/2-village-toolkit"]::after { content: "2. The village toolkit"; }
-.site-tree-item-text[href="/course/3-manufactured-tribe"]::after { content: "3. The manufactured tribe"; }
-.site-tree-item-text[href="/course/4-strangers-and-states"]::after { content: "4. Strangers and states"; }
-.site-tree-item-text[href="/course/5-modernitys-try"]::after { content: "5. Modernity's try"; }
-.site-tree-item-text[href="/course/6-how-change-happens"]::after { content: "6. How change happens"; }
-.site-tree-item-text[href="/course/7-planetary-jump"]::after { content: "7. The planetary jump"; }
-.site-tree-item-text[href="/course"] { font-size: 0 !important; }
-.site-tree-item-text[href="/course"]::after { content: "About the course"; font-size: 14px; }
