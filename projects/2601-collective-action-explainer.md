@@ -1,9 +1,30 @@
 ---
 title: Collective Action Explainer
+type: project
 description: A linkable, compelling explainer that reframes "we failed on climate" as a hard but solvable collective action problem.
 created: 2026-11-30
-status: in-progress
-phase: shaping
+owner: rufus
+status: done
+completed: 2026-12-07
+resolution: fixed
+phase: closed
+parent: courses
+url: https://collectiveaction.fyi
+done_when:
+  - item: "Must give Rufus one URL he can post in a reply, which is compelling on its own (Rufus, 2026-11-30)"
+    status: done
+    checked: 2026-12-07
+    evidence: "[collectiveaction.fyi](https://collectiveaction.fyi/) and [/climate](https://collectiveaction.fyi/climate) live; Rufus judged the project done (7 Dec 2026)"
+  - item: "A root one-pager on collective action, with issue sub-pages (Rufus, 2026-11-30)"
+    status: done
+    checked: 2026-12-07
+    evidence: "Home page plus [/climate](https://collectiveaction.fyi/climate), [/ai](https://collectiveaction.fyi/ai) and [/arms-race](https://collectiveaction.fyi/arms-race), all load"
+  - item: "The whole wiki and course move to collectiveaction.fyi (Rufus, 2026-12-03)"
+    status: done
+    checked: 2026-12-07
+    evidence: "[/course](https://collectiveaction.fyi/course) loads; collective-action.seedsofrenaissance.org/course redirects (301) to the same path"
+status_notes:
+  - "2026-12-07 — Closed: Rufus says it is done. done_when taken from Rufus's criterion and decisions in the body. Kept separate from 2655, not merged (Rufus)."
 tags:
   - collective-action
   - climate
