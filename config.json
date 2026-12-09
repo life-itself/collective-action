@@ -8,6 +8,10 @@
   "enableSearch": true,
   "enableRss": true,
   "showBuiltWithButton": false,
+  "umami": {
+    "websiteId": "cffa096b-d689-4aae-b4c7-e7afe1fafacf",
+    "src": "https://umami.lifeitself.org/script.js"
+  },
   "showEditLink": true,
   "contentExclude": [
     "SHARING.md",
