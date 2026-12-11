@@ -33,7 +33,7 @@ showEditLink: false
 <p>Yes, some leaders were reckless, and some were aggressors. But the race ran under Truman and Stalin, Kennedy and Khrushchev, democracies and dictatorships, mostly led by people who feared war more than anyone. When the same failure keeps happening with different people in charge, look for the structure underneath. It has a name.</p>
 </div>
 </div></section>
-<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p><p class="aka-big">You may know it as an arms race, a security dilemma, the <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a>, brinkmanship or <a href="/Moloch">Moloch</a>. <a href="/Names%20of%20collective%20action%20problems">They're the same family.</a></p></div></section>
+<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off if everyone did their part, but each of us does better by leaving it to the others, or loses by going first.</p><p class="aka-big">You may know it as an arms race, a security dilemma, the <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a>, brinkmanship or <a href="/Moloch">Moloch</a>. <a href="/Names%20of%20collective%20action%20problems">They're the same family.</a></p></div></section>
 <section id="story"><div class="ca-w ca-row">
 <div class="hd"><div><h2>How careful people built 70,000 bombs</h2><p>Each step made sense to the people who took it, at home. Watch the number on the right: nuclear warheads in the world's stockpiles.</p></div></div>
 <div class="bd">

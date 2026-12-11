@@ -19,7 +19,7 @@ showEditLink: false
 <section id="five"><div class="ca-w ca-row">
 <div class="hd"><div><h2>In short</h2></div></div>
 <div class="bd"><ol class="five">
-<li><span>We'd all be better off acting together. But each of us does better going it alone, or can't afford to go first.</span></li>
+<li><span>We'd all be better off if everyone did their part. But each of us does better by leaving it to the others, or loses by going first.</span></li>
 <li><span>That's a collective action problem. Climate is arguably the biggest one we've ever tried to solve.</span></li>
 <li><span>It's why climate deals keep failing, whoever is in charge.</span></li>
 <li><span>We've escaped smaller traps, like the hole in the ozone layer. This one is already loosening.</span></li>
@@ -33,7 +33,7 @@ showEditLink: false
 <p>But it has happened under left and right, in rich countries and poor ones, for three decades, with leaders who said they wanted to fix it. When the same failure keeps happening with different people in charge, look for the structure underneath. It has a name.</p>
 </div>
 </div></section>
-<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p><p class="aka-big">You may know it as the tragedy of the commons, the free-rider problem, the <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a> or Moloch. <a href="/Names%20of%20collective%20action%20problems">They're the same family.</a></p></div></section>
+<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off if everyone did their part, but each of us does better by leaving it to the others, or loses by going first.</p><p class="aka-big">You may know it as the tragedy of the commons, the free-rider problem, the <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a> or Moloch. <a href="/Names%20of%20collective%20action%20problems">They're the same family.</a></p></div></section>
 <section id="story"><div class="ca-w ca-row">
 <div class="hd"><div><h2>How sensible choices add up to 2°C</h2><p>Each step made sense to the people who took it, at home. Watch the number on the right: CO₂ in the air, in parts per million.</p></div></div>
 <div class="bd">

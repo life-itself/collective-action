@@ -33,7 +33,7 @@ showEditLink: false
 <p>But hypocrisy doesn't explain why it happens in every lab, in the US and in China, including labs founded by people worried about exactly this. When the same failure keeps happening with different people in charge, look for the structure underneath. It has a name.</p>
 </div>
 </div></section>
-<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p><p class="aka-big">You may know it as an arms race, a race to the bottom, the <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a>, a multipolar trap or <a href="/Moloch">Moloch</a>. <a href="/Names%20of%20collective%20action%20problems">They're the same family.</a></p></div></section>
+<section class="defs"><div class="ca-w"><p class="def">A collective action problem: we'd all be better off if everyone did their part, but each of us does better by leaving it to the others, or loses by going first.</p><p class="aka-big">You may know it as an arms race, a race to the bottom, the <a href="/Prisoner's%20Dilemma">prisoner's dilemma</a>, a multipolar trap or <a href="/Moloch">Moloch</a>. <a href="/Names%20of%20collective%20action%20problems">They're the same family.</a></p></div></section>
 <section id="story"><div class="ca-w ca-row">
 <div class="hd"><div><h2>How careful people built a race</h2><p>Each step made sense to the people who took it, where they stood. Watch the number on the right: what the biggest tech firms spend each year, in billions of dollars.</p></div></div>
 <div class="bd">

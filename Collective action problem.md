@@ -17,9 +17,10 @@ showEditLink: false
 <div class="ca-fig"><img src="/assets/arntz/row.svg" alt="Five identical figures standing in a row"></div>
 </div></div>
 <section id="definition"><div class="ca-w ca-row">
-<div class="hd"><div><h2>Definition</h2><p>One sentence in plain English, then the precise version.</p></div></div>
+<div class="hd"><div><h2>Definition</h2><p>One line, then plain English, then the precise version.</p></div></div>
 <div class="bd">
-<p><b>In plain English:</b> we'd all be better off acting together, but each of us does better going it alone, or can't afford to go first.</p>
+<p><b>In one line:</b> each of us doing what's best for ourselves leaves all of us worse off.</p>
+<p><b>In plain English:</b> we'd all be better off if everyone did their part, but each of us does better by leaving it to the others, or loses by going first.</p>
 <p><b>Precisely:</b> a collective action problem is a situation with several decision-makers in which the choices that are individually rational for each (each doing the best they can given what the others do) produce an outcome that is <i>Pareto-inferior</i>: there is another available outcome that leaves at least one of them better off and none worse off (in the classic cases, all of them better off). In game-theory terms, play settles where everyone is worse off than at some other outcome, and nobody can get there by changing their own choice alone. In the prisoner's dilemma that is the only equilibrium. In the stag hunt it is the safe equilibrium. In chicken it is the mixed equilibrium, where both sides sometimes refuse to give way and sometimes crash.</p>
 <p>The short form in the social dilemmas literature is that individual rationality leads to collective irrationality (Kollock 1998). The classic statement is Mancur Olson's, from the first pages of <i>The Logic of Collective Action</i>:</p>
 <blockquote class="q"><p>unless the number of individuals in a group is quite small, or unless there is coercion or some other special device to make individuals act in their common interest, rational, self-interested individuals will not act to achieve their common or group interests.</p><cite>Mancur Olson, The Logic of Collective Action (1965), p. 2</cite></blockquote>
