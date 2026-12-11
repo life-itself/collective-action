@@ -1,7 +1,7 @@
 ---
-title: "Climate: it's not stupidity, it's a trap"
+title: "Climate change is a collective action problem. There are ways out."
 description: "Why climate deals keep failing, whoever is in charge, and what could work: climate as a collective action problem."
-image: /assets/og-climate.png
+image: /assets/og-climate.png?v=2
 layout: plain
 showToc: false
 showEditLink: false
@@ -10,7 +10,7 @@ showEditLink: false
 <div class="ca-hero ca-full ca-fire"><div class="ca-w">
 <div class="ca-t">
 <p class="kick">Climate · a collective action problem</p>
-<h1>It's not stupidity. <span class="trap">It's a trap.</span></h1>
+<h1>Climate is a trap. <span class="trap">There's a way out.</span></h1>
 <p class="lede">For 34 years almost every government has agreed that climate change is dangerous. For 34 years emissions have kept rising. Both are true because each country is making a choice that makes sense where it stands, and the sum of those choices is a disaster.</p>
 <p class="dp">yes, really. and yes, traps like this have been escaped before.</p>
 <a class="btn och" href="#out">Skip to the way out ↓</a>

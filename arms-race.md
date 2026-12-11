@@ -1,7 +1,7 @@
 ---
-title: "Arms races: it's not aggression, it's a trap"
+title: "Arms races are a collective action problem. There are ways out."
 description: "Why rivals pile up weapons nobody wants to use, how the nuclear arms race was partly escaped, and what could work now that the deals are lapsing: the arms race as a collective action problem."
-image: /assets/og-arms-race.png
+image: /assets/og-arms-race.png?v=2
 layout: plain
 showToc: false
 showEditLink: false
@@ -10,7 +10,7 @@ showEditLink: false
 <div class="ca-hero ca-full ca-bomb"><div class="ca-w">
 <div class="ca-t">
 <p class="kick">Arms races · a collective action problem</p>
-<h1>It's not aggression. <span class="trap">It's a trap.</span></h1>
+<h1>The arms race is a trap. <span class="trap">There's a way out.</span></h1>
 <p class="lede">At the peak, the world held about 70,000 nuclear warheads, enough to end civilisation many times over. Nobody wanted that number. Each side built because the other might, and the sum of those careful choices was a world one mistake away from the end.</p>
 <p class="dp">yes, really. and this is the trap we've escaped furthest.</p>
 <a class="btn och" href="#out">Skip to the way out ↓</a>

@@ -1,7 +1,7 @@
 ---
-title: "The AI race: it's not madness, it's a trap"
+title: "The AI race is a collective action problem. There are ways out."
 description: "Why the people building AI keep racing even as they warn it could go badly wrong, and what could work: the AI race as a collective action problem."
-image: /assets/og-ai.png
+image: /assets/og-ai.png?v=2
 layout: plain
 showToc: false
 showEditLink: false
@@ -10,8 +10,8 @@ showEditLink: false
 <div class="ca-hero ca-full ca-dc"><div class="ca-w">
 <div class="ca-t">
 <p class="kick">The AI race · a collective action problem</p>
-<h1>It's not madness. <span class="trap">It's a trap.</span></h1>
-<p class="lede">The people building the most powerful AI say it could go badly wrong. Then they build it faster. Both are true because no lab and no country can afford to slow down alone, and the sum of those sensible choices is a race almost nobody would choose.</p>
+<h1>The AI race is a trap. <span class="trap">There's a way out.</span></h1>
+<p class="lede">The people building the most powerful AI say it could go badly wrong. Then they build it faster. Part of that is ego and money. Part is that whoever slows down alone hands the lead to a rival, so nobody goes first. The result is a race almost nobody would choose.</p>
 <p class="dp">yes, really. and yes, we've slowed races like this before.</p>
 <a class="btn och" href="#out">Skip to the way out ↓</a>
 </div>
@@ -20,7 +20,7 @@ showEditLink: false
 <div class="hd"><div><h2>In short</h2></div></div>
 <div class="bd"><ol class="five">
 <li><span>Almost everyone at the frontier says we should go carefully. Each keeps racing, because slowing down alone just hands the lead to a rival.</span></li>
-<li><span>That's a collective action problem: we'd all be better off going carefully together, but nobody can afford to go first.</span></li>
+<li><span>That's a collective action problem: we'd all be better off going carefully together, but nobody wants to go first.</span></li>
 <li><span>It's why pause letters, safety pledges and summits keep giving way, whoever is in charge.</span></li>
 <li><span>It should be easier than climate: few players, and the chips can be counted. We've slowed arms races before.</span></li>
 <li><span>The way out is seeing what the others are doing, and a deal that makes slowing down safe. More blame won't do it.</span></li>
