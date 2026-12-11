@@ -1,7 +1,7 @@
 ---
 title: "Collective action problem: definition, types and examples"
 description: "What a collective action problem is, precisely: individually rational choices that add up to an outcome worse for everyone. The payoff conditions, the main types (prisoner's dilemma, stag hunt, chicken), what makes them hard, and how groups solve them."
-image: /assets/og-home.png?v=2
+image: /assets/og-home.png
 layout: plain
 showToc: false
 showEditLink: false

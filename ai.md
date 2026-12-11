@@ -12,7 +12,7 @@ showEditLink: false
 <p class="kick">The AI race · a collective action problem</p>
 <h1>The AI race is a trap. <span class="trap">There's a way out.</span></h1>
 <p class="lede">The people building the most powerful AI say it could go badly wrong. Then they build it faster. Part of that is ego and money. Part is that whoever slows down alone hands the lead to a rival, so nobody goes first. The result is a race almost nobody would choose.</p>
-<p class="dp">yes, really. and yes, we've slowed races like this before.</p>
+<p class="dp">And we've found a way out of races like this before.</p>
 <a class="btn och" href="#out">Skip to the way out ↓</a>
 </div>
 </div></div>

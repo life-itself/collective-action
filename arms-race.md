@@ -12,7 +12,7 @@ showEditLink: false
 <p class="kick">Arms races · a collective action problem</p>
 <h1>The arms race is a trap. <span class="trap">There's a way out.</span></h1>
 <p class="lede">At the peak, the world held about 70,000 nuclear warheads, enough to end civilisation many times over. Nobody wanted that number. Each side built because the other might, and the sum of those careful choices was a world one mistake away from the end.</p>
-<p class="dp">yes, really. and this is the trap we've escaped furthest.</p>
+<p class="dp">And this is the trap we've got furthest out of.</p>
 <a class="btn och" href="#out">Skip to the way out ↓</a>
 </div>
 </div></div>

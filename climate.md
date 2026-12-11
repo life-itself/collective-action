@@ -12,7 +12,7 @@ showEditLink: false
 <p class="kick">Climate · a collective action problem</p>
 <h1>Climate is a trap. <span class="trap">There's a way out.</span></h1>
 <p class="lede">For 34 years almost every government has agreed that climate change is dangerous. For 34 years emissions have kept rising. Both are true because each country is making a choice that makes sense where it stands, and the sum of those choices is a disaster.</p>
-<p class="dp">yes, really. and yes, traps like this have been escaped before.</p>
+<p class="dp">And we've found a way out of traps like this before.</p>
 <a class="btn och" href="#out">Skip to the way out ↓</a>
 </div>
 </div></div>
