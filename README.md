@@ -1,7 +1,7 @@
 ---
 title: "Collective action problems: everyone's being rational, that's the trap"
 description: "Nobody wants a hotter planet or an AI race, and we're getting both. Why sensible choices add up to disasters nobody chose, and how people have got out before."
-image: /assets/og-home.png?v=2
+image: /assets/og-home.png
 layout: plain
 showToc: false
 showEditLink: false

@@ -1,7 +1,7 @@
 ---
 title: "The AI race is a collective action problem. There are ways out."
 description: "Why the people building AI keep racing even as they warn it could go badly wrong, and what could work: the AI race as a collective action problem."
-image: /assets/og-ai.png?v=2
+image: /assets/og-ai-2.png
 layout: plain
 showToc: false
 showEditLink: false

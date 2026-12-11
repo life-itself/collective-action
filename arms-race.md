@@ -1,7 +1,7 @@
 ---
 title: "Arms races are a collective action problem. There are ways out."
 description: "Why rivals pile up weapons nobody wants to use, how the nuclear arms race was partly escaped, and what could work now that the deals are lapsing: the arms race as a collective action problem."
-image: /assets/og-arms-race.png
+image: /assets/og-arms-race-2.png
 layout: plain
 showToc: false
 showEditLink: false

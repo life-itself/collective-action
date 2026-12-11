@@ -1,7 +1,7 @@
 ---
 title: "Climate change is a collective action problem. There are ways out."
 description: "Why climate deals keep failing, whoever is in charge, and what could work: climate as a collective action problem."
-image: /assets/og-climate.png?v=2
+image: /assets/og-climate-2.png
 layout: plain
 showToc: false
 showEditLink: false
