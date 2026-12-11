@@ -82,3 +82,13 @@ The two rules that matter most from that skill:
 1. **Minimum effective edit.** Change only what has a named defect.
 2. **A match is not a licence.** A banned word is evidence, not a verdict —
    check the protections before cutting.
+
+## Headlines and taglines
+
+From Rufus, 2026-12-11, on the landing pages:
+
+- **No "It's not X. It's Y."** The inversion reads as AI. Say the positive claim: "The AI race is a trap. There's a way out."
+- **No paired-noun flourishes** ("removes the reason and the excuse") and no "yes, really. and yes, …" deadpan lines.
+- **Don't take actors' word that they can't act.** Write "nobody goes first" or "nobody wants to go first", not "nobody can afford to". Both are true: a real trap, and ego and money.
+- **Say the way out plainly.** "We got partway out" is weak; "there's a way out" or "we've found a way out of races like this before".
+- **Search title and headline can differ.** Headline short ("… is a trap. There's a way out."); `title:` spells it out ("… is a collective action problem. There are ways out.").
