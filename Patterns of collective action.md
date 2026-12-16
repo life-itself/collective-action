@@ -63,7 +63,7 @@ Next to the patterns rather than part of them. Each item is placed as a pattern,
 
 | Item | Placement |
 |---|---|
-| [[Principal-agent problem]] (moral hazard, adverse selection) | Adjacent: two parties, not a group. A cause once a group delegates monitoring |
+| [[Principal-agent problem]] (moral hazard, adverse selection) | Adjacent: two parties, not a group. A cause once a group delegates monitoring. Where the principal is the whole public, controlling the agent is itself a collective action problem: [[Principal-agent problem in government]] |
 | [[Moral hazard in teams]] | Pattern: a battle line inside an organization |
 | [[Second-order free-rider problem]] | Pattern, one level up: who punishes, who supplies the rules |
 | [[Hold-up problem]], [[Commitment problem]] | Causes |

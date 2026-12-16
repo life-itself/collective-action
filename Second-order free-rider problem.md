@@ -20,7 +20,7 @@ Following Bates, Ostrom (p. 42) calls obtaining new rules "a second-order collec
 A **pattern**, recurring one level up: usually a battle line among the would-be punishers. It shows up wherever a remedy depends on someone bearing a cost for the group:
 
 - The public-goods experiment with a punishment option: punishing is costly to the punisher.
-- Supplying a monitor or ruler turns it into a [[Principal-agent problem]]: who monitors the monitor.
+- Supplying a monitor or ruler turns it into a [[Principal-agent problem]]: who monitors the monitor. In a democracy the citizens who would do the monitoring face the free-rider problem again: [[Principal-agent problem in government]].
 
 ## How groups get round it
 

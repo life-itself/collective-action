@@ -20,6 +20,7 @@ Every mechanism here has a scale at which it stops working. Arranged roughly by 
 Where observation and punishment fail, something else has to carry the load.
 
 - [[The state]] and [[Thomas Hobbes]] — [[Churchill on war as the human default]] — [[Bauer et al on war and cooperation]] — [[Kemp on conflict and in-group cooperation]]
+- [[Principal-agent problem]] and [[Principal-agent problem in government]] — who watches the enforcer, and why citizens tend to leave it to each other
 - [[Coase theorem]], [[Pigouvian tax]], [[Property rights]] — changing the payoffs
 - [[Thomas Schelling]], [[Focal point]], [[Credible commitment]]
 - [[Polycentricity]]

@@ -54,9 +54,27 @@ These are the sources for sorting collective action problems into types. They fe
 
 ## Incentives and mechanism design
 
-- Laffont, Jean-Jacques, and David Martimort. 2002. *The Theory of Incentives: The Principal-Agent Model.* Princeton University Press. Textbook on contracting under asymmetric information. Read in part: pp. 13–14 and 23–24, including the free-rider problem among several agents.
+- Laffont, Jean-Jacques, and David Martimort. 2002. *The Theory of Incentives: The Principal-Agent Model.* Princeton University Press. Textbook on contracting under asymmetric information. Read in part in the authors' February 2001 draft, whose page numbers are the ones cited here: pp. 11–14 and 23–24, including the free-rider problem among several agents.
 - Holmström, Bengt. 1982. "Moral Hazard in Teams." *Bell Journal of Economics* 13(2): 324–340. Shows that with a budget-balanced sharing rule, team members under-supply effort. Used as the prisoner's dilemma inside an organization. Not yet read here.
 - Alchian, Armen A., and Harold Demsetz. 1972. "Production, Information Costs, and Economic Organization." *American Economic Review* 62(5): 777–795. The argument that team output can't be split by contribution, which creates a role for a monitor. Not yet read here; known through Ostrom (1990), p. 221, n. 13.
+- Jensen, Michael C., and William H. Meckling. 1976. "Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure." *Journal of Financial Economics* 3(4): 305–360. Standard definition of an agency relationship and of agency costs. Read in part: pp. 308–309. See [[Principal-agent problem]].
+- Smith, Adam. 1776. *An Inquiry into the Nature and Causes of the Wealth of Nations.* [Project Gutenberg text](https://www.gutenberg.org/ebooks/3300). Book V, ch. 1, pt. 3 has the early statement of the agency problem in joint-stock companies. Only that passage read here.
+
+## Government as agent
+
+Sources for [[Principal-agent problem in government]].
+
+- Downs, Anthony. 1957. *An Economic Theory of Democracy.* Harper. Source of rational ignorance. Not read at first hand for this point; p. 246 is quoted from Martinelli.
+- Martinelli, César. 2006. "Would Rational Voters Acquire Costly Information?" *Journal of Economic Theory* 129(1): 225–251. A model in which each voter learns almost nothing but, under certain conditions, the election still follows the majority's interest. Read in part: abstract and introduction of the [2003 working paper](https://www.wallis.rochester.edu/assets/pdf/conference10/rational7.pdf).
+- McCubbins, Mathew D., and Thomas Schwartz. 1984. "Congressional Oversight Overlooked: Police Patrols versus Fire Alarms." *American Journal of Political Science* 28(1): 165–179. Why legislatures rely on complaints rather than inspections. Read in part: pp. 166–169, 172, 175.
+- Miller, Gary J., and Terry M. Moe. 1983. "Bureaucrats, Legislators, and the Size of Government." *American Political Science Review* 77(2): 297–322. Critique of Niskanen's budget-maximizing bureaucrat. Read in part: pp. 297–298.
+- Niskanen, William A. 1971. *Bureaucracy and Representative Government.* Aldine-Atherton. The budget-maximizing model. Not read here; known through Miller and Moe.
+- Olken, Benjamin A. 2007. "Monitoring Corruption: Evidence from a Field Experiment in Indonesia." *Journal of Political Economy* 115(2): 200–249. Audits against grassroots monitoring in 608 villages, with suggestive evidence of free riding in monitoring. Read in part: introduction and conclusion.
+- Persson, Anna, Bo Rothstein, and Jan Teorell. 2013. "Why Anticorruption Reforms Fail: Systemic Corruption as a Collective Action Problem." *Governance* 26(3): 449–471. Read in part in the 2010 version, "The Failure of Anti-Corruption Policies", [QoG Working Paper 2010:19](https://www.gu.se/sites/default/files/2020-05/2010_19_Persson_Rothstein_Teorell.pdf), pp. 1–6. The published article was not read.
+- Marquette, Heather, and Caryn Peiffer. 2015. ["Collective Action and Systemic Corruption."](https://baselgovernance.org/sites/default/files/2019-02/collectiveactionandsystemiccorruption.pdf) Paper for the ECPR Joint Sessions, Warsaw. Argues the two theories of corruption are complementary. Read in part. A later version appeared in *Governance* 31(3): 499–514. The exchange with Persson and colleagues continued in *Governance* 32(4), 2019: 799–820 (not read).
+- Ferraz, Claudio, and Frederico Finan. 2008. "Exposing Corrupt Politicians: The Effects of Brazil's Publicly Released Audits on Electoral Outcomes." *Quarterly Journal of Economics* 123(2): 703–745. Not read here; known through the [J-PAL summary](https://www.povertyactionlab.org/evaluation/politicians-publicly-released-audits-corruption-and-electoral-outcomes-brazil).
+- Dunning, Thad, and others. 2019. "Voter Information Campaigns and Political Accountability: Cumulative Findings from a Preregistered Meta-Analysis of Coordinated Trials." *Science Advances* 5(7): eaaw2612. [Open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC6609214). Read in part: abstract and main results.
+- Acemoglu, Daron, and James A. Robinson. 2019. *The Narrow Corridor: States, Societies, and the Fate of Liberty.* Penguin Press. Society's capacity to act collectively as the check on the state. Read in part for this: a passage in ch. 2.
 
 ## Cooperation and evolution
 
