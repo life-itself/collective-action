@@ -23,7 +23,7 @@ Interestingly Wikipedia https://en.wikipedia.org/wiki/Stag_hunt mentions that th
 
 > In addition to the example suggested by Rousseau, David Hume provides a series of examples that are stag hunts. One example addresses two individuals who must row a boat. If both choose to row they can successfully move the boat. However, if one doesn't, the other wastes his effort. Hume's second example involves two neighbors wishing to drain a meadow. If they both work to drain it they will be successful, but if either fails to do his part the meadow will not be drained.
 
-Hume's meadow is also read the other way: Laffont and Martimort (*The Theory of Incentives*, 2002, p. 23) cite it as an early statement of the free-rider problem. Which reading is right depends on whether one neighbor's work drains part of the meadow (closer to a [[Prisoner's Dilemma]]) or none of it.
+Hume's meadow is also read the other way: Laffont and Martimort (*The Theory of Incentives*, 2002; p. 23 of the February 2001 draft) cite it as an early statement of the free-rider problem. Which reading is right depends on whether one neighbor's work drains part of the meadow (closer to a [[Prisoner's Dilemma]]) or none of it.
 
 ## Ordinal matrix
 
