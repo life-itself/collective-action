@@ -310,6 +310,13 @@ body { font-family: var(--serif); color: var(--ink); background: var(--paper); f
 .site-navbar-search-container { flex: 0 0 auto; }
 .search-button { font-family: var(--nav); }
 .site-footer { font-family: var(--nav); }
+/* Seeds of Renaissance Research (2026-12-16): the last "social" link in config.json, shown as their mark and name on its own row instead of Flowershow's globe icon. On every page. */
+.site-footer-social-links { flex-wrap: wrap; }
+.site-footer-social-link[href="https://seedsofrenaissance.org/research"] { flex: 0 0 100%; margin: 12px 0 0; display: flex; align-items: center; gap: 12px; color: var(--ink); font-size: 16px; font-weight: 500; line-height: 1.3; }
+.site-footer-social-link[href="https://seedsofrenaissance.org/research"] svg { display: none; }
+.site-footer-social-link[href="https://seedsofrenaissance.org/research"]::before { content: ""; flex: none; width: 64px; height: 64px; background: url(/assets/seeds-of-renaissance-mark.png) center / contain no-repeat; }
+.site-footer-social-link[href="https://seedsofrenaissance.org/research"]::after { content: "Seeds of Renaissance Research"; }
+.site-footer-social-link[href="https://seedsofrenaissance.org/research"]:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ── Home page (README.md, <div class="ca">), 2026-12-04, direction "Arntz": ochre and ink on paper; Archivo 900 condensed headlines; Isotype figures in assets/arntz/ (scripts/arntz-figures.js). Section titles in a left third, text in the right two thirds; the hero, definition, men-as-numbers and joined figures break out. ── */
 .ca{--och:#d6a12b;--och-2:#f2e2b6;--ink:#171510;--paper:#fbfaf5;--mut:#5f5a4f;--rule:#d9d3c3;--disp:"Archivo","Arial Narrow",sans-serif;background:var(--paper);color:var(--ink);font:18px/1.6 var(--serif);overflow-x:clip}
